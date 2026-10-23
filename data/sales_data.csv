@@ -1,0 +1,1501 @@
+order_id,order_date,customer_id,product_id,product_name,category,brand,region,sales_channel,customer_segment,quantity,unit_price,discount_pct,revenue,cost,profit,payment_method
+ORD01488,2025-01-01,C0341,P010,Headphones,Electronics,Brand5,Central,Marketplace,Consumer,1,74.99,0.15,63.74,37.0,26.74,Net Banking
+ORD01409,2025-01-01,C0135,P002,Mechanical Keyboard,Accessories,Brand2,West,Online,Consumer,1,79.99,0.1,71.99,42.0,29.99,Cash on Delivery
+ORD01482,2025-01-01,C0153,P001,Wireless Mouse,Accessories,Brand1,East,Marketplace,Corporate,3,34.99,0.1,94.47,55.5,38.97,Card
+ORD00845,2025-01-02,C0296,P008,Backpack,Lifestyle,Brand3,East,Online,Small Business,1,59.99,0.0,59.99,28.0,31.99,Cash on Delivery
+ORD00901,2025-01-02,C0133,P001,Wireless Mouse,Accessories,Brand1,South,Retail Store,Consumer,1,34.99,0.0,34.99,18.5,16.49,Card
+ORD01237,2025-01-02,C0154,P007,Water Bottle,Lifestyle,Brand2,South,Online,Corporate,1,19.99,0.0,19.99,8.0,11.99,Cash on Delivery
+ORD00381,2025-01-02,C0389,P005,Notebook Set,Stationery,Brand5,West,Marketplace,Small Business,2,9.99,0.1,17.98,7.0,10.98,Net Banking
+ORD00846,2025-01-02,C0291,P004,Laptop Stand,Office,Brand4,South,Retail Store,Consumer,1,44.99,0.0,44.99,21.0,23.99,Cash on Delivery
+ORD01294,2025-01-02,C0184,P007,Water Bottle,Lifestyle,Brand2,West,Online,Small Business,1,19.99,0.0,19.99,8.0,11.99,UPI
+ORD00773,2025-01-02,C0024,P004,Laptop Stand,Office,Brand4,East,Retail Store,Consumer,2,44.99,0.05,85.48,42.0,43.48,Cash on Delivery
+ORD00104,2025-01-03,C0062,P004,Laptop Stand,Office,Brand4,West,Marketplace,Consumer,3,44.99,0.0,134.97,63.0,71.97,Cash on Delivery
+ORD00575,2025-01-03,C0353,P009,HD Webcam,Electronics,Brand4,Central,Online,Small Business,1,64.99,0.05,61.74,31.0,30.74,Card
+ORD01190,2025-01-03,C0399,P012,Phone Charger,Electronics,Brand2,East,Retail Store,Consumer,2,17.99,0.1,32.38,14.0,18.38,Card
+ORD00465,2025-01-03,C0179,P010,Headphones,Electronics,Brand5,Central,Online,Consumer,4,74.99,0.0,299.96,148.0,151.96,Card
+ORD00707,2025-01-03,C0316,P002,Mechanical Keyboard,Accessories,Brand2,Central,Marketplace,Corporate,1,79.99,0.0,79.99,42.0,37.99,Cash on Delivery
+ORD01279,2025-01-03,C0143,P005,Notebook Set,Stationery,Brand5,West,Marketplace,Small Business,2,9.99,0.15,16.98,7.0,9.98,Net Banking
+ORD01070,2025-01-04,C0063,P012,Phone Charger,Electronics,Brand2,Central,Online,Consumer,4,17.99,0.2,57.57,28.0,29.57,Net Banking
+ORD00303,2025-01-04,C0274,P006,Desk Lamp,Office,Brand1,East,Online,Consumer,2,34.99,0.05,66.48,32.0,34.48,Net Banking
+ORD01175,2025-01-04,C0035,P012,Phone Charger,Electronics,Brand2,East,Online,Small Business,1,17.99,0.1,16.19,7.0,9.19,Net Banking
+ORD00801,2025-01-05,C0271,P004,Laptop Stand,Office,Brand4,North,Marketplace,Small Business,2,44.99,0.0,89.98,42.0,47.98,Net Banking
+ORD00790,2025-01-05,C0091,P005,Notebook Set,Stationery,Brand5,West,Online,Small Business,2,9.99,0.05,18.98,7.0,11.98,Cash on Delivery
+ORD00410,2025-01-06,C0137,P012,Phone Charger,Electronics,Brand2,North,Online,Corporate,4,17.99,0.0,71.96,28.0,43.96,Net Banking
+ORD00839,2025-01-06,C0341,P001,Wireless Mouse,Accessories,Brand1,Central,Retail Store,Small Business,5,34.99,0.15,148.71,92.5,56.21,Cash on Delivery
+ORD01038,2025-01-06,C0241,P006,Desk Lamp,Office,Brand1,North,Marketplace,Small Business,2,34.99,0.0,69.98,32.0,37.98,Cash on Delivery
+ORD01121,2025-01-06,C0062,P011,Monitor Arm,Office,Brand1,Central,Marketplace,Small Business,5,84.99,0.0,424.95,195.0,229.95,Net Banking
+ORD00889,2025-01-06,C0092,P012,Phone Charger,Electronics,Brand2,North,Retail Store,Consumer,8,17.99,0.0,143.92,56.0,87.92,Cash on Delivery
+ORD00478,2025-01-07,C0141,P005,Notebook Set,Stationery,Brand5,East,Marketplace,Corporate,2,9.99,0.0,19.98,7.0,12.98,UPI
+ORD00415,2025-01-07,C0276,P004,Laptop Stand,Office,Brand4,South,Retail Store,Corporate,2,44.99,0.0,89.98,42.0,47.98,UPI
+ORD01366,2025-01-07,C0131,P001,Wireless Mouse,Accessories,Brand1,North,Online,Small Business,3,34.99,0.1,94.47,55.5,38.97,Card
+ORD00233,2025-01-08,C0019,P009,HD Webcam,Electronics,Brand4,Central,Retail Store,Consumer,2,64.99,0.0,129.98,62.0,67.98,Net Banking
+ORD00300,2025-01-08,C0236,P007,Water Bottle,Lifestyle,Brand2,North,Marketplace,Corporate,1,19.99,0.0,19.99,8.0,11.99,UPI
+ORD00540,2025-01-08,C0225,P006,Desk Lamp,Office,Brand1,North,Online,Consumer,2,34.99,0.15,59.48,32.0,27.48,Cash on Delivery
+ORD00821,2025-01-09,C0298,P002,Mechanical Keyboard,Accessories,Brand2,North,Online,Corporate,3,79.99,0.1,215.97,126.0,89.97,Card
+ORD01167,2025-01-09,C0045,P003,USB-C Hub,Accessories,Brand3,West,Online,Consumer,2,49.99,0.05,94.98,48.0,46.98,UPI
+ORD00170,2025-01-09,C0280,P009,HD Webcam,Electronics,Brand4,North,Online,Small Business,10,64.99,0.05,617.4,310.0,307.4,Net Banking
+ORD00272,2025-01-09,C0223,P005,Notebook Set,Stationery,Brand5,South,Retail Store,Corporate,2,9.99,0.1,17.98,7.0,10.98,UPI
+ORD00369,2025-01-09,C0314,P001,Wireless Mouse,Accessories,Brand1,Central,Retail Store,Consumer,1,34.99,0.0,34.99,18.5,16.49,Cash on Delivery
+ORD01180,2025-01-10,C0310,P005,Notebook Set,Stationery,Brand5,West,Retail Store,Corporate,2,9.99,0.2,15.98,7.0,8.98,Cash on Delivery
+ORD01399,2025-01-10,C0322,P010,Headphones,Electronics,Brand5,East,Marketplace,Small Business,2,74.99,0.0,149.98,74.0,75.98,Card
+ORD00429,2025-01-10,C0277,P003,USB-C Hub,Accessories,Brand3,Central,Retail Store,Corporate,1,49.99,0.15,42.49,24.0,18.49,Net Banking
+ORD00454,2025-01-10,C0062,P006,Desk Lamp,Office,Brand1,West,Retail Store,Small Business,1,34.99,0.15,29.74,16.0,13.74,Cash on Delivery
+ORD01493,2025-01-11,C0292,P003,USB-C Hub,Accessories,Brand3,Central,Online,Small Business,1,49.99,0.0,49.99,24.0,25.99,Card
+ORD01300,2025-01-11,C0215,P005,Notebook Set,Stationery,Brand5,East,Online,Consumer,1,9.99,0.05,9.49,3.5,5.99,Card
+ORD00830,2025-01-11,C0321,P002,Mechanical Keyboard,Accessories,Brand2,South,Retail Store,Corporate,5,79.99,0.05,379.95,210.0,169.95,Net Banking
+ORD00138,2025-01-12,C0106,P008,Backpack,Lifestyle,Brand3,West,Online,Small Business,1,59.99,0.0,59.99,28.0,31.99,UPI
+ORD00385,2025-01-12,C0068,P008,Backpack,Lifestyle,Brand3,East,Online,Consumer,3,59.99,0.05,170.97,84.0,86.97,Card
+ORD00787,2025-01-12,C0381,P011,Monitor Arm,Office,Brand1,West,Online,Consumer,1,84.99,0.15,72.24,39.0,33.24,Card
+ORD00147,2025-01-13,C0341,P005,Notebook Set,Stationery,Brand5,North,Retail Store,Small Business,1,9.99,0.05,9.49,3.5,5.99,UPI
+ORD00663,2025-01-13,C0354,P005,Notebook Set,Stationery,Brand5,West,Marketplace,Corporate,10,9.99,0.05,94.91,35.0,59.91,Net Banking
+ORD00117,2025-01-14,C0135,P010,Headphones,Electronics,Brand5,East,Online,Small Business,1,74.99,0.0,74.99,37.0,37.99,Cash on Delivery
+ORD01446,2025-01-14,C0112,P002,Mechanical Keyboard,Accessories,Brand2,North,Marketplace,Small Business,1,79.99,0.1,71.99,42.0,29.99,Net Banking
+ORD00970,2025-01-14,C0241,P003,USB-C Hub,Accessories,Brand3,West,Marketplace,Corporate,1,49.99,0.1,44.99,24.0,20.99,Net Banking
+ORD00844,2025-01-14,C0268,P009,HD Webcam,Electronics,Brand4,South,Marketplace,Small Business,4,64.99,0.05,246.96,124.0,122.96,Card
+ORD00328,2025-01-14,C0261,P012,Phone Charger,Electronics,Brand2,Central,Retail Store,Small Business,1,17.99,0.15,15.29,7.0,8.29,Cash on Delivery
+ORD01266,2025-01-14,C0222,P007,Water Bottle,Lifestyle,Brand2,South,Marketplace,Small Business,2,19.99,0.1,35.98,16.0,19.98,Card
+ORD00870,2025-01-15,C0108,P003,USB-C Hub,Accessories,Brand3,East,Online,Corporate,4,49.99,0.0,199.96,96.0,103.96,Net Banking
+ORD01240,2025-01-15,C0185,P005,Notebook Set,Stationery,Brand5,South,Online,Consumer,1,9.99,0.2,7.99,3.5,4.49,Cash on Delivery
+ORD01452,2025-01-15,C0237,P007,Water Bottle,Lifestyle,Brand2,North,Retail Store,Corporate,2,19.99,0.0,39.98,16.0,23.98,UPI
+ORD00902,2025-01-16,C0265,P007,Water Bottle,Lifestyle,Brand2,East,Online,Small Business,5,19.99,0.0,99.95,40.0,59.95,Net Banking
+ORD01019,2025-01-16,C0265,P002,Mechanical Keyboard,Accessories,Brand2,North,Marketplace,Consumer,1,79.99,0.05,75.99,42.0,33.99,Net Banking
+ORD01099,2025-01-16,C0321,P012,Phone Charger,Electronics,Brand2,Central,Marketplace,Consumer,5,17.99,0.15,76.46,35.0,41.46,Card
+ORD00562,2025-01-16,C0319,P007,Water Bottle,Lifestyle,Brand2,West,Retail Store,Small Business,8,19.99,0.1,143.93,64.0,79.93,UPI
+ORD00817,2025-01-16,C0298,P002,Mechanical Keyboard,Accessories,Brand2,North,Marketplace,Consumer,4,79.99,0.0,319.96,168.0,151.96,Card
+ORD00250,2025-01-16,C0351,P009,HD Webcam,Electronics,Brand4,East,Marketplace,Corporate,8,64.99,0.0,519.92,248.0,271.92,Net Banking
+ORD00056,2025-01-16,C0213,P002,Mechanical Keyboard,Accessories,Brand2,North,Retail Store,Consumer,2,79.99,0.05,151.98,84.0,67.98,Card
+ORD01110,2025-01-17,C0105,P010,Headphones,Electronics,Brand5,East,Online,Consumer,3,74.99,0.15,191.22,111.0,80.22,Cash on Delivery
+ORD00352,2025-01-17,C0107,P004,Laptop Stand,Office,Brand4,South,Retail Store,Consumer,1,44.99,0.0,44.99,21.0,23.99,Cash on Delivery
+ORD00811,2025-01-17,C0311,P004,Laptop Stand,Office,Brand4,East,Retail Store,Corporate,4,44.99,0.15,152.97,84.0,68.97,Cash on Delivery
+ORD00397,2025-01-17,C0065,P007,Water Bottle,Lifestyle,Brand2,North,Marketplace,Small Business,1,19.99,0.0,19.99,8.0,11.99,Card
+ORD01286,2025-01-18,C0064,P002,Mechanical Keyboard,Accessories,Brand2,North,Marketplace,Small Business,1,79.99,0.15,67.99,42.0,25.99,Cash on Delivery
+ORD01270,2025-01-18,C0206,P012,Phone Charger,Electronics,Brand2,Central,Retail Store,Small Business,4,17.99,0.1,64.76,28.0,36.76,Cash on Delivery
+ORD01463,2025-01-18,C0278,P012,Phone Charger,Electronics,Brand2,West,Online,Consumer,10,17.99,0.0,179.9,70.0,109.9,Net Banking
+ORD00574,2025-01-18,C0063,P005,Notebook Set,Stationery,Brand5,South,Online,Consumer,2,9.99,0.0,19.98,7.0,12.98,Net Banking
+ORD00848,2025-01-19,C0101,P010,Headphones,Electronics,Brand5,West,Retail Store,Consumer,1,74.99,0.1,67.49,37.0,30.49,UPI
+ORD01453,2025-01-19,C0311,P012,Phone Charger,Electronics,Brand2,East,Online,Small Business,1,17.99,0.15,15.29,7.0,8.29,Cash on Delivery
+ORD00584,2025-01-19,C0155,P009,HD Webcam,Electronics,Brand4,North,Retail Store,Corporate,10,64.99,0.0,649.9,310.0,339.9,UPI
+ORD00699,2025-01-19,C0174,P007,Water Bottle,Lifestyle,Brand2,North,Retail Store,Consumer,1,19.99,0.05,18.99,8.0,10.99,Net Banking
+ORD01464,2025-01-19,C0231,P001,Wireless Mouse,Accessories,Brand1,Central,Marketplace,Consumer,1,34.99,0.1,31.49,18.5,12.99,Card
+ORD00887,2025-01-20,C0252,P012,Phone Charger,Electronics,Brand2,West,Retail Store,Consumer,1,17.99,0.05,17.09,7.0,10.09,Cash on Delivery
+ORD00898,2025-01-20,C0120,P004,Laptop Stand,Office,Brand4,West,Online,Consumer,3,44.99,0.0,134.97,63.0,71.97,Cash on Delivery
+ORD00546,2025-01-20,C0378,P012,Phone Charger,Electronics,Brand2,North,Retail Store,Consumer,3,17.99,0.0,53.97,21.0,32.97,Cash on Delivery
+ORD01267,2025-01-21,C0314,P005,Notebook Set,Stationery,Brand5,West,Online,Small Business,5,9.99,0.1,44.96,17.5,27.46,UPI
+ORD00858,2025-01-21,C0239,P003,USB-C Hub,Accessories,Brand3,South,Marketplace,Small Business,2,49.99,0.0,99.98,48.0,51.98,Net Banking
+ORD01026,2025-01-21,C0105,P004,Laptop Stand,Office,Brand4,North,Marketplace,Small Business,8,44.99,0.05,341.92,168.0,173.92,UPI
+ORD01021,2025-01-21,C0021,P006,Desk Lamp,Office,Brand1,West,Online,Small Business,1,34.99,0.0,34.99,16.0,18.99,Card
+ORD00542,2025-01-21,C0199,P011,Monitor Arm,Office,Brand1,South,Retail Store,Small Business,1,84.99,0.0,84.99,39.0,45.99,UPI
+ORD00150,2025-01-22,C0168,P011,Monitor Arm,Office,Brand1,North,Online,Corporate,1,84.99,0.05,80.74,39.0,41.74,UPI
+ORD01136,2025-01-22,C0089,P001,Wireless Mouse,Accessories,Brand1,East,Marketplace,Small Business,1,34.99,0.0,34.99,18.5,16.49,UPI
+ORD01351,2025-01-23,C0263,P003,USB-C Hub,Accessories,Brand3,North,Marketplace,Consumer,10,49.99,0.15,424.92,240.0,184.92,Cash on Delivery
+ORD01470,2025-01-23,C0119,P008,Backpack,Lifestyle,Brand3,North,Marketplace,Corporate,1,59.99,0.2,47.99,28.0,19.99,Card
+ORD01411,2025-01-23,C0368,P002,Mechanical Keyboard,Accessories,Brand2,South,Retail Store,Consumer,1,79.99,0.05,75.99,42.0,33.99,Card
+ORD00619,2025-01-23,C0313,P007,Water Bottle,Lifestyle,Brand2,North,Online,Corporate,2,19.99,0.1,35.98,16.0,19.98,Cash on Delivery
+ORD00036,2025-01-24,C0339,P001,Wireless Mouse,Accessories,Brand1,North,Online,Corporate,2,34.99,0.0,69.98,37.0,32.98,Net Banking
+ORD00279,2025-01-24,C0044,P004,Laptop Stand,Office,Brand4,North,Retail Store,Corporate,3,44.99,0.15,114.72,63.0,51.72,UPI
+ORD01456,2025-01-24,C0392,P012,Phone Charger,Electronics,Brand2,Central,Retail Store,Small Business,2,17.99,0.1,32.38,14.0,18.38,Cash on Delivery
+ORD00387,2025-01-25,C0287,P008,Backpack,Lifestyle,Brand3,South,Retail Store,Corporate,1,59.99,0.0,59.99,28.0,31.99,Cash on Delivery
+ORD01035,2025-01-25,C0084,P010,Headphones,Electronics,Brand5,North,Retail Store,Small Business,1,74.99,0.05,71.24,37.0,34.24,Net Banking
+ORD00518,2025-01-25,C0109,P009,HD Webcam,Electronics,Brand4,West,Retail Store,Small Business,1,64.99,0.15,55.24,31.0,24.24,UPI
+ORD01362,2025-01-25,C0167,P012,Phone Charger,Electronics,Brand2,East,Marketplace,Corporate,1,17.99,0.2,14.39,7.0,7.39,Card
+ORD00045,2025-01-25,C0326,P003,USB-C Hub,Accessories,Brand3,Central,Online,Corporate,8,49.99,0.1,359.93,192.0,167.93,UPI
+ORD00899,2025-01-26,C0174,P004,Laptop Stand,Office,Brand4,East,Online,Small Business,2,44.99,0.05,85.48,42.0,43.48,Net Banking
+ORD01022,2025-01-27,C0389,P001,Wireless Mouse,Accessories,Brand1,North,Retail Store,Consumer,2,34.99,0.0,69.98,37.0,32.98,Net Banking
+ORD00659,2025-01-27,C0085,P010,Headphones,Electronics,Brand5,Central,Retail Store,Consumer,2,74.99,0.0,149.98,74.0,75.98,Cash on Delivery
+ORD00069,2025-01-28,C0021,P011,Monitor Arm,Office,Brand1,East,Retail Store,Consumer,1,84.99,0.05,80.74,39.0,41.74,Cash on Delivery
+ORD01215,2025-01-28,C0373,P007,Water Bottle,Lifestyle,Brand2,East,Online,Small Business,2,19.99,0.0,39.98,16.0,23.98,Cash on Delivery
+ORD01253,2025-01-28,C0227,P007,Water Bottle,Lifestyle,Brand2,North,Retail Store,Consumer,1,19.99,0.1,17.99,8.0,9.99,UPI
+ORD01055,2025-01-28,C0202,P012,Phone Charger,Electronics,Brand2,North,Online,Corporate,4,17.99,0.0,71.96,28.0,43.96,Net Banking
+ORD00217,2025-01-29,C0106,P008,Backpack,Lifestyle,Brand3,South,Online,Consumer,3,59.99,0.05,170.97,84.0,86.97,Cash on Delivery
+ORD00127,2025-01-29,C0353,P007,Water Bottle,Lifestyle,Brand2,East,Marketplace,Corporate,10,19.99,0.0,199.9,80.0,119.9,Card
+ORD01027,2025-01-29,C0186,P006,Desk Lamp,Office,Brand1,North,Online,Consumer,1,34.99,0.15,29.74,16.0,13.74,Net Banking
+ORD01096,2025-01-30,C0158,P002,Mechanical Keyboard,Accessories,Brand2,Central,Retail Store,Small Business,2,79.99,0.0,159.98,84.0,75.98,UPI
+ORD00439,2025-01-30,C0188,P012,Phone Charger,Electronics,Brand2,East,Retail Store,Small Business,2,17.99,0.05,34.18,14.0,20.18,Net Banking
+ORD00431,2025-01-31,C0178,P002,Mechanical Keyboard,Accessories,Brand2,South,Retail Store,Consumer,2,79.99,0.0,159.98,84.0,75.98,Net Banking
+ORD01122,2025-01-31,C0104,P005,Notebook Set,Stationery,Brand5,North,Retail Store,Consumer,4,9.99,0.0,39.96,14.0,25.96,Net Banking
+ORD00246,2025-01-31,C0183,P012,Phone Charger,Electronics,Brand2,North,Online,Small Business,3,17.99,0.0,53.97,21.0,32.97,Net Banking
+ORD00678,2025-01-31,C0393,P006,Desk Lamp,Office,Brand1,East,Online,Consumer,1,34.99,0.1,31.49,16.0,15.49,Card
+ORD00280,2025-01-31,C0320,P009,HD Webcam,Electronics,Brand4,East,Marketplace,Small Business,5,64.99,0.1,292.45,155.0,137.45,Net Banking
+ORD01256,2025-01-31,C0306,P011,Monitor Arm,Office,Brand1,South,Retail Store,Consumer,3,84.99,0.1,229.47,117.0,112.47,Net Banking
+ORD01361,2025-01-31,C0182,P003,USB-C Hub,Accessories,Brand3,North,Marketplace,Consumer,1,49.99,0.1,44.99,24.0,20.99,Cash on Delivery
+ORD01328,2025-01-31,C0326,P012,Phone Charger,Electronics,Brand2,South,Retail Store,Small Business,2,17.99,0.05,34.18,14.0,20.18,Net Banking
+ORD00007,2025-02-01,C0156,P011,Monitor Arm,Office,Brand1,South,Online,Consumer,2,84.99,0.0,169.98,78.0,91.98,UPI
+ORD00196,2025-02-01,C0241,P009,HD Webcam,Electronics,Brand4,Central,Marketplace,Consumer,1,64.99,0.1,58.49,31.0,27.49,Card
+ORD00753,2025-02-01,C0333,P003,USB-C Hub,Accessories,Brand3,North,Online,Corporate,4,49.99,0.15,169.97,96.0,73.97,Cash on Delivery
+ORD00881,2025-02-01,C0017,P003,USB-C Hub,Accessories,Brand3,North,Marketplace,Corporate,3,49.99,0.0,149.97,72.0,77.97,UPI
+ORD00172,2025-02-02,C0348,P007,Water Bottle,Lifestyle,Brand2,East,Marketplace,Small Business,3,19.99,0.1,53.97,24.0,29.97,Cash on Delivery
+ORD00728,2025-02-02,C0159,P012,Phone Charger,Electronics,Brand2,Central,Online,Corporate,1,17.99,0.05,17.09,7.0,10.09,Card
+ORD00695,2025-02-02,C0254,P008,Backpack,Lifestyle,Brand3,West,Online,Corporate,5,59.99,0.0,299.95,140.0,159.95,Cash on Delivery
+ORD00001,2025-02-02,C0282,P007,Water Bottle,Lifestyle,Brand2,South,Retail Store,Small Business,3,19.99,0.2,47.98,24.0,23.98,Net Banking
+ORD00359,2025-02-03,C0239,P007,Water Bottle,Lifestyle,Brand2,West,Online,Small Business,1,19.99,0.1,17.99,8.0,9.99,UPI
+ORD00826,2025-02-03,C0386,P010,Headphones,Electronics,Brand5,East,Retail Store,Consumer,5,74.99,0.05,356.2,185.0,171.2,UPI
+ORD00133,2025-02-03,C0297,P002,Mechanical Keyboard,Accessories,Brand2,North,Retail Store,Small Business,5,79.99,0.0,399.95,210.0,189.95,Net Banking
+ORD00910,2025-02-03,C0171,P001,Wireless Mouse,Accessories,Brand1,East,Online,Corporate,4,34.99,0.05,132.96,74.0,58.96,Net Banking
+ORD00033,2025-02-03,C0096,P012,Phone Charger,Electronics,Brand2,South,Online,Corporate,1,17.99,0.05,17.09,7.0,10.09,Card
+ORD00243,2025-02-04,C0255,P006,Desk Lamp,Office,Brand1,Central,Marketplace,Small Business,2,34.99,0.1,62.98,32.0,30.98,Cash on Delivery
+ORD00674,2025-02-04,C0094,P010,Headphones,Electronics,Brand5,West,Online,Small Business,2,74.99,0.1,134.98,74.0,60.98,Net Banking
+ORD00977,2025-02-04,C0212,P007,Water Bottle,Lifestyle,Brand2,North,Marketplace,Corporate,2,19.99,0.15,33.98,16.0,17.98,UPI
+ORD00700,2025-02-04,C0398,P003,USB-C Hub,Accessories,Brand3,West,Online,Corporate,5,49.99,0.0,249.95,120.0,129.95,UPI
+ORD00951,2025-02-04,C0268,P011,Monitor Arm,Office,Brand1,East,Retail Store,Corporate,1,84.99,0.1,76.49,39.0,37.49,Cash on Delivery
+ORD00010,2025-02-04,C0329,P009,HD Webcam,Electronics,Brand4,North,Online,Consumer,1,64.99,0.0,64.99,31.0,33.99,UPI
+ORD00376,2025-02-04,C0346,P002,Mechanical Keyboard,Accessories,Brand2,South,Online,Small Business,1,79.99,0.0,79.99,42.0,37.99,Card
+ORD00581,2025-02-04,C0357,P010,Headphones,Electronics,Brand5,West,Retail Store,Small Business,1,74.99,0.15,63.74,37.0,26.74,UPI
+ORD00791,2025-02-04,C0282,P005,Notebook Set,Stationery,Brand5,East,Marketplace,Small Business,1,9.99,0.05,9.49,3.5,5.99,Net Banking
+ORD00087,2025-02-05,C0395,P010,Headphones,Electronics,Brand5,East,Online,Consumer,1,74.99,0.15,63.74,37.0,26.74,Card
+ORD00218,2025-02-05,C0058,P005,Notebook Set,Stationery,Brand5,Central,Marketplace,Small Business,1,9.99,0.0,9.99,3.5,6.49,Net Banking
+ORD00588,2025-02-06,C0212,P008,Backpack,Lifestyle,Brand3,East,Retail Store,Small Business,1,59.99,0.0,59.99,28.0,31.99,UPI
+ORD00891,2025-02-06,C0191,P006,Desk Lamp,Office,Brand1,East,Marketplace,Corporate,2,34.99,0.0,69.98,32.0,37.98,Card
+ORD01450,2025-02-07,C0079,P007,Water Bottle,Lifestyle,Brand2,North,Retail Store,Small Business,1,19.99,0.2,15.99,8.0,7.99,Card
+ORD00258,2025-02-07,C0158,P008,Backpack,Lifestyle,Brand3,West,Online,Consumer,2,59.99,0.0,119.98,56.0,63.98,Cash on Delivery
+ORD00580,2025-02-07,C0039,P002,Mechanical Keyboard,Accessories,Brand2,East,Marketplace,Small Business,3,79.99,0.1,215.97,126.0,89.97,Net Banking
+ORD01289,2025-02-07,C0248,P001,Wireless Mouse,Accessories,Brand1,Central,Retail Store,Small Business,3,34.99,0.0,104.97,55.5,49.47,Card
+ORD01359,2025-02-07,C0153,P009,HD Webcam,Electronics,Brand4,East,Online,Small Business,3,64.99,0.1,175.47,93.0,82.47,Cash on Delivery
+ORD01436,2025-02-07,C0103,P003,USB-C Hub,Accessories,Brand3,West,Online,Consumer,1,49.99,0.2,39.99,24.0,15.99,UPI
+ORD00171,2025-02-08,C0012,P010,Headphones,Electronics,Brand5,East,Online,Corporate,1,74.99,0.1,67.49,37.0,30.49,Cash on Delivery
+ORD00818,2025-02-08,C0077,P006,Desk Lamp,Office,Brand1,Central,Retail Store,Small Business,1,34.99,0.05,33.24,16.0,17.24,Net Banking
+ORD01166,2025-02-08,C0025,P007,Water Bottle,Lifestyle,Brand2,South,Online,Small Business,1,19.99,0.0,19.99,8.0,11.99,Net Banking
+ORD00583,2025-02-08,C0220,P004,Laptop Stand,Office,Brand4,West,Retail Store,Corporate,2,44.99,0.2,71.98,42.0,29.98,UPI
+ORD00460,2025-02-08,C0325,P003,USB-C Hub,Accessories,Brand3,East,Marketplace,Consumer,5,49.99,0.05,237.45,120.0,117.45,UPI
+ORD00516,2025-02-08,C0112,P004,Laptop Stand,Office,Brand4,West,Marketplace,Small Business,3,44.99,0.15,114.72,63.0,51.72,Net Banking
+ORD01272,2025-02-09,C0079,P001,Wireless Mouse,Accessories,Brand1,North,Retail Store,Corporate,1,34.99,0.0,34.99,18.5,16.49,Card
+ORD00480,2025-02-09,C0034,P010,Headphones,Electronics,Brand5,West,Marketplace,Small Business,1,74.99,0.05,71.24,37.0,34.24,Card
+ORD00322,2025-02-09,C0114,P010,Headphones,Electronics,Brand5,East,Marketplace,Consumer,2,74.99,0.0,149.98,74.0,75.98,Cash on Delivery
+ORD01227,2025-02-09,C0014,P002,Mechanical Keyboard,Accessories,Brand2,East,Retail Store,Corporate,1,79.99,0.0,79.99,42.0,37.99,Net Banking
+ORD00310,2025-02-09,C0059,P012,Phone Charger,Electronics,Brand2,West,Retail Store,Small Business,10,17.99,0.1,161.91,70.0,91.91,Cash on Delivery
+ORD01489,2025-02-10,C0183,P011,Monitor Arm,Office,Brand1,East,Marketplace,Consumer,3,84.99,0.0,254.97,117.0,137.97,UPI
+ORD01484,2025-02-10,C0216,P010,Headphones,Electronics,Brand5,West,Retail Store,Consumer,1,74.99,0.15,63.74,37.0,26.74,Net Banking
+ORD00808,2025-02-10,C0071,P002,Mechanical Keyboard,Accessories,Brand2,South,Marketplace,Corporate,1,79.99,0.05,75.99,42.0,33.99,Net Banking
+ORD01466,2025-02-10,C0106,P008,Backpack,Lifestyle,Brand3,North,Marketplace,Small Business,10,59.99,0.0,599.9,280.0,319.9,Card
+ORD01216,2025-02-11,C0070,P006,Desk Lamp,Office,Brand1,West,Marketplace,Corporate,2,34.99,0.05,66.48,32.0,34.48,UPI
+ORD00873,2025-02-11,C0370,P001,Wireless Mouse,Accessories,Brand1,Central,Online,Corporate,8,34.99,0.1,251.93,148.0,103.93,Net Banking
+ORD00120,2025-02-11,C0314,P012,Phone Charger,Electronics,Brand2,Central,Retail Store,Consumer,8,17.99,0.0,143.92,56.0,87.92,Cash on Delivery
+ORD01321,2025-02-11,C0342,P007,Water Bottle,Lifestyle,Brand2,West,Marketplace,Consumer,5,19.99,0.1,89.95,40.0,49.95,Net Banking
+ORD00501,2025-02-11,C0303,P011,Monitor Arm,Office,Brand1,East,Online,Corporate,1,84.99,0.05,80.74,39.0,41.74,Net Banking
+ORD00538,2025-02-12,C0208,P001,Wireless Mouse,Accessories,Brand1,West,Retail Store,Small Business,2,34.99,0.1,62.98,37.0,25.98,Card
+ORD00365,2025-02-12,C0007,P011,Monitor Arm,Office,Brand1,South,Retail Store,Consumer,4,84.99,0.0,339.96,156.0,183.96,UPI
+ORD01020,2025-02-12,C0321,P012,Phone Charger,Electronics,Brand2,Central,Retail Store,Consumer,2,17.99,0.0,35.98,14.0,21.98,Net Banking
+ORD00726,2025-02-12,C0369,P008,Backpack,Lifestyle,Brand3,West,Online,Small Business,2,59.99,0.05,113.98,56.0,57.98,Net Banking
+ORD00497,2025-02-13,C0362,P007,Water Bottle,Lifestyle,Brand2,North,Marketplace,Corporate,2,19.99,0.05,37.98,16.0,21.98,Card
+ORD00313,2025-02-13,C0120,P009,HD Webcam,Electronics,Brand4,Central,Retail Store,Consumer,2,64.99,0.1,116.98,62.0,54.98,UPI
+ORD00198,2025-02-13,C0395,P002,Mechanical Keyboard,Accessories,Brand2,North,Online,Corporate,1,79.99,0.1,71.99,42.0,29.99,Net Banking
+ORD01157,2025-02-13,C0137,P001,Wireless Mouse,Accessories,Brand1,East,Marketplace,Small Business,10,34.99,0.0,349.9,185.0,164.9,UPI
+ORD00863,2025-02-13,C0324,P012,Phone Charger,Electronics,Brand2,West,Marketplace,Corporate,4,17.99,0.0,71.96,28.0,43.96,Cash on Delivery
+ORD01050,2025-02-13,C0178,P002,Mechanical Keyboard,Accessories,Brand2,North,Online,Small Business,1,79.99,0.05,75.99,42.0,33.99,Net Banking
+ORD00946,2025-02-13,C0304,P011,Monitor Arm,Office,Brand1,South,Retail Store,Consumer,3,84.99,0.0,254.97,117.0,137.97,Card
+ORD00724,2025-02-13,C0194,P006,Desk Lamp,Office,Brand1,East,Retail Store,Small Business,5,34.99,0.05,166.2,80.0,86.2,Cash on Delivery
+ORD01343,2025-02-13,C0261,P010,Headphones,Electronics,Brand5,South,Online,Small Business,1,74.99,0.2,59.99,37.0,22.99,UPI
+ORD00778,2025-02-13,C0068,P001,Wireless Mouse,Accessories,Brand1,East,Retail Store,Small Business,2,34.99,0.0,69.98,37.0,32.98,Card
+ORD00386,2025-02-14,C0208,P003,USB-C Hub,Accessories,Brand3,North,Online,Small Business,1,49.99,0.0,49.99,24.0,25.99,Cash on Delivery
+ORD00418,2025-02-14,C0005,P006,Desk Lamp,Office,Brand1,South,Marketplace,Consumer,5,34.99,0.05,166.2,80.0,86.2,UPI
+ORD00784,2025-02-14,C0252,P010,Headphones,Electronics,Brand5,West,Retail Store,Small Business,3,74.99,0.1,202.47,111.0,91.47,UPI
+ORD00783,2025-02-14,C0149,P004,Laptop Stand,Office,Brand4,Central,Retail Store,Corporate,2,44.99,0.15,76.48,42.0,34.48,UPI
+ORD01238,2025-02-15,C0288,P003,USB-C Hub,Accessories,Brand3,North,Marketplace,Consumer,8,49.99,0.05,379.92,192.0,187.92,Net Banking
+ORD00874,2025-02-15,C0372,P005,Notebook Set,Stationery,Brand5,North,Retail Store,Corporate,3,9.99,0.0,29.97,10.5,19.47,Net Banking
+ORD00436,2025-02-15,C0361,P002,Mechanical Keyboard,Accessories,Brand2,South,Retail Store,Small Business,1,79.99,0.1,71.99,42.0,29.99,Cash on Delivery
+ORD01005,2025-02-16,C0186,P001,Wireless Mouse,Accessories,Brand1,Central,Retail Store,Corporate,3,34.99,0.2,83.98,55.5,28.48,Net Banking
+ORD00221,2025-02-16,C0077,P002,Mechanical Keyboard,Accessories,Brand2,North,Marketplace,Corporate,8,79.99,0.05,607.92,336.0,271.92,Cash on Delivery
+ORD00018,2025-02-16,C0318,P001,Wireless Mouse,Accessories,Brand1,West,Marketplace,Consumer,4,34.99,0.2,111.97,74.0,37.97,Cash on Delivery
+ORD00157,2025-02-16,C0105,P011,Monitor Arm,Office,Brand1,South,Online,Small Business,5,84.99,0.0,424.95,195.0,229.95,UPI
+ORD00759,2025-02-16,C0364,P001,Wireless Mouse,Accessories,Brand1,Central,Marketplace,Consumer,2,34.99,0.0,69.98,37.0,32.98,Card
+ORD00705,2025-02-17,C0275,P006,Desk Lamp,Office,Brand1,North,Retail Store,Consumer,5,34.99,0.0,174.95,80.0,94.95,Cash on Delivery
+ORD00434,2025-02-17,C0132,P012,Phone Charger,Electronics,Brand2,Central,Retail Store,Small Business,4,17.99,0.1,64.76,28.0,36.76,Card
+ORD00945,2025-02-17,C0093,P008,Backpack,Lifestyle,Brand3,North,Marketplace,Small Business,8,59.99,0.2,383.94,224.0,159.94,UPI
+ORD00074,2025-02-17,C0369,P010,Headphones,Electronics,Brand5,Central,Marketplace,Small Business,2,74.99,0.05,142.48,74.0,68.48,UPI
+ORD00948,2025-02-18,C0365,P008,Backpack,Lifestyle,Brand3,Central,Retail Store,Corporate,3,59.99,0.15,152.97,84.0,68.97,UPI
+ORD00443,2025-02-18,C0398,P011,Monitor Arm,Office,Brand1,North,Marketplace,Corporate,2,84.99,0.05,161.48,78.0,83.48,Net Banking
+ORD00670,2025-02-18,C0236,P012,Phone Charger,Electronics,Brand2,Central,Online,Small Business,2,17.99,0.15,30.58,14.0,16.58,Card
+ORD00414,2025-02-18,C0272,P010,Headphones,Electronics,Brand5,North,Retail Store,Consumer,3,74.99,0.0,224.97,111.0,113.97,Net Banking
+ORD01358,2025-02-19,C0312,P010,Headphones,Electronics,Brand5,West,Marketplace,Small Business,1,74.99,0.0,74.99,37.0,37.99,Cash on Delivery
+ORD00604,2025-02-19,C0046,P002,Mechanical Keyboard,Accessories,Brand2,North,Marketplace,Small Business,2,79.99,0.0,159.98,84.0,75.98,Card
+ORD01342,2025-02-19,C0134,P009,HD Webcam,Electronics,Brand4,South,Marketplace,Consumer,8,64.99,0.05,493.92,248.0,245.92,Card
+ORD00823,2025-02-19,C0278,P005,Notebook Set,Stationery,Brand5,North,Marketplace,Consumer,2,9.99,0.0,19.98,7.0,12.98,UPI
+ORD00721,2025-02-20,C0182,P012,Phone Charger,Electronics,Brand2,West,Retail Store,Consumer,1,17.99,0.0,17.99,7.0,10.99,Net Banking
+ORD01445,2025-02-20,C0399,P010,Headphones,Electronics,Brand5,East,Online,Corporate,1,74.99,0.2,59.99,37.0,22.99,Cash on Delivery
+ORD00682,2025-02-20,C0065,P003,USB-C Hub,Accessories,Brand3,South,Online,Small Business,3,49.99,0.1,134.97,72.0,62.97,Net Banking
+ORD00769,2025-02-21,C0033,P002,Mechanical Keyboard,Accessories,Brand2,South,Marketplace,Corporate,4,79.99,0.0,319.96,168.0,151.96,Card
+ORD01090,2025-02-21,C0065,P005,Notebook Set,Stationery,Brand5,North,Retail Store,Consumer,1,9.99,0.0,9.99,3.5,6.49,Card
+ORD00620,2025-02-21,C0063,P009,HD Webcam,Electronics,Brand4,East,Marketplace,Corporate,5,64.99,0.0,324.95,155.0,169.95,Net Banking
+ORD00306,2025-02-21,C0009,P001,Wireless Mouse,Accessories,Brand1,Central,Online,Consumer,1,34.99,0.0,34.99,18.5,16.49,UPI
+ORD00100,2025-02-21,C0371,P009,HD Webcam,Electronics,Brand4,East,Online,Consumer,1,64.99,0.15,55.24,31.0,24.24,Cash on Delivery
+ORD00329,2025-02-21,C0088,P008,Backpack,Lifestyle,Brand3,West,Retail Store,Corporate,3,59.99,0.1,161.97,84.0,77.97,Card
+ORD00241,2025-02-21,C0142,P006,Desk Lamp,Office,Brand1,North,Marketplace,Consumer,1,34.99,0.15,29.74,16.0,13.74,UPI
+ORD00118,2025-02-21,C0325,P007,Water Bottle,Lifestyle,Brand2,South,Retail Store,Consumer,2,19.99,0.05,37.98,16.0,21.98,Card
+ORD01187,2025-02-21,C0357,P003,USB-C Hub,Accessories,Brand3,Central,Marketplace,Corporate,3,49.99,0.2,119.98,72.0,47.98,Net Banking
+ORD00462,2025-02-21,C0129,P012,Phone Charger,Electronics,Brand2,East,Online,Corporate,2,17.99,0.15,30.58,14.0,16.58,Net Banking
+ORD00834,2025-02-22,C0042,P010,Headphones,Electronics,Brand5,West,Online,Small Business,4,74.99,0.05,284.96,148.0,136.96,UPI
+ORD01063,2025-02-22,C0279,P009,HD Webcam,Electronics,Brand4,South,Marketplace,Small Business,1,64.99,0.1,58.49,31.0,27.49,UPI
+ORD00408,2025-02-22,C0110,P002,Mechanical Keyboard,Accessories,Brand2,East,Retail Store,Consumer,1,79.99,0.0,79.99,42.0,37.99,UPI
+ORD00924,2025-02-22,C0145,P010,Headphones,Electronics,Brand5,West,Marketplace,Corporate,1,74.99,0.0,74.99,37.0,37.99,Cash on Delivery
+ORD00256,2025-02-22,C0320,P004,Laptop Stand,Office,Brand4,North,Marketplace,Consumer,3,44.99,0.15,114.72,63.0,51.72,UPI
+ORD00528,2025-02-22,C0082,P012,Phone Charger,Electronics,Brand2,East,Marketplace,Small Business,1,17.99,0.0,17.99,7.0,10.99,UPI
+ORD00752,2025-02-23,C0146,P007,Water Bottle,Lifestyle,Brand2,West,Retail Store,Small Business,1,19.99,0.05,18.99,8.0,10.99,UPI
+ORD00975,2025-02-23,C0153,P002,Mechanical Keyboard,Accessories,Brand2,North,Retail Store,Consumer,8,79.99,0.05,607.92,336.0,271.92,UPI
+ORD00522,2025-02-23,C0384,P008,Backpack,Lifestyle,Brand3,West,Marketplace,Small Business,2,59.99,0.1,107.98,56.0,51.98,Card
+ORD01104,2025-02-24,C0107,P007,Water Bottle,Lifestyle,Brand2,South,Online,Corporate,2,19.99,0.15,33.98,16.0,17.98,Net Banking
+ORD00938,2025-02-24,C0331,P009,HD Webcam,Electronics,Brand4,Central,Online,Corporate,10,64.99,0.0,649.9,310.0,339.9,Cash on Delivery
+ORD00457,2025-02-24,C0113,P007,Water Bottle,Lifestyle,Brand2,South,Online,Corporate,1,19.99,0.05,18.99,8.0,10.99,Cash on Delivery
+ORD00182,2025-02-25,C0141,P001,Wireless Mouse,Accessories,Brand1,North,Marketplace,Corporate,1,34.99,0.0,34.99,18.5,16.49,UPI
+ORD00390,2025-02-25,C0389,P006,Desk Lamp,Office,Brand1,Central,Retail Store,Corporate,2,34.99,0.0,69.98,32.0,37.98,Card
+ORD00357,2025-02-25,C0117,P005,Notebook Set,Stationery,Brand5,West,Online,Corporate,8,9.99,0.1,71.93,28.0,43.93,Net Banking
+ORD01481,2025-02-25,C0079,P009,HD Webcam,Electronics,Brand4,South,Online,Consumer,2,64.99,0.05,123.48,62.0,61.48,Cash on Delivery
+ORD00273,2025-02-25,C0338,P005,Notebook Set,Stationery,Brand5,West,Online,Consumer,1,9.99,0.1,8.99,3.5,5.49,Card
+ORD00058,2025-02-26,C0057,P010,Headphones,Electronics,Brand5,West,Marketplace,Corporate,10,74.99,0.15,637.41,370.0,267.41,UPI
+ORD01229,2025-02-26,C0267,P007,Water Bottle,Lifestyle,Brand2,West,Marketplace,Corporate,2,19.99,0.0,39.98,16.0,23.98,Cash on Delivery
+ORD00961,2025-02-26,C0192,P005,Notebook Set,Stationery,Brand5,West,Online,Consumer,3,9.99,0.15,25.47,10.5,14.97,UPI
+ORD00884,2025-02-26,C0084,P005,Notebook Set,Stationery,Brand5,Central,Online,Consumer,3,9.99,0.0,29.97,10.5,19.47,UPI
+ORD00536,2025-02-26,C0353,P011,Monitor Arm,Office,Brand1,North,Retail Store,Consumer,2,84.99,0.1,152.98,78.0,74.98,UPI
+ORD00533,2025-02-26,C0298,P002,Mechanical Keyboard,Accessories,Brand2,South,Online,Small Business,5,79.99,0.1,359.95,210.0,149.95,Cash on Delivery
+ORD01046,2025-02-26,C0224,P005,Notebook Set,Stationery,Brand5,Central,Marketplace,Small Business,1,9.99,0.0,9.99,3.5,6.49,UPI
+ORD01406,2025-02-26,C0128,P011,Monitor Arm,Office,Brand1,West,Online,Corporate,1,84.99,0.2,67.99,39.0,28.99,Cash on Delivery
+ORD00937,2025-02-27,C0257,P008,Backpack,Lifestyle,Brand3,North,Retail Store,Consumer,10,59.99,0.1,539.91,280.0,259.91,Net Banking
+ORD00847,2025-02-27,C0384,P004,Laptop Stand,Office,Brand4,South,Retail Store,Small Business,1,44.99,0.0,44.99,21.0,23.99,Cash on Delivery
+ORD00750,2025-02-27,C0174,P006,Desk Lamp,Office,Brand1,South,Retail Store,Corporate,1,34.99,0.1,31.49,16.0,15.49,Net Banking
+ORD00287,2025-02-28,C0182,P003,USB-C Hub,Accessories,Brand3,South,Retail Store,Corporate,2,49.99,0.15,84.98,48.0,36.98,Net Banking
+ORD00083,2025-02-28,C0376,P007,Water Bottle,Lifestyle,Brand2,East,Online,Corporate,4,19.99,0.0,79.96,32.0,47.96,UPI
+ORD00178,2025-02-28,C0292,P006,Desk Lamp,Office,Brand1,Central,Marketplace,Corporate,1,34.99,0.0,34.99,16.0,18.99,Cash on Delivery
+ORD01076,2025-03-01,C0135,P004,Laptop Stand,Office,Brand4,East,Marketplace,Corporate,1,44.99,0.1,40.49,21.0,19.49,Cash on Delivery
+ORD01487,2025-03-01,C0167,P009,HD Webcam,Electronics,Brand4,Central,Online,Corporate,2,64.99,0.1,116.98,62.0,54.98,Cash on Delivery
+ORD00041,2025-03-02,C0065,P006,Desk Lamp,Office,Brand1,West,Retail Store,Consumer,3,34.99,0.15,89.22,48.0,41.22,UPI
+ORD00187,2025-03-02,C0262,P006,Desk Lamp,Office,Brand1,North,Online,Consumer,2,34.99,0.05,66.48,32.0,34.48,Net Banking
+ORD00532,2025-03-02,C0102,P003,USB-C Hub,Accessories,Brand3,East,Retail Store,Corporate,1,49.99,0.1,44.99,24.0,20.99,Net Banking
+ORD00350,2025-03-02,C0007,P002,Mechanical Keyboard,Accessories,Brand2,East,Marketplace,Consumer,8,79.99,0.1,575.93,336.0,239.93,Cash on Delivery
+ORD01078,2025-03-02,C0382,P006,Desk Lamp,Office,Brand1,West,Marketplace,Corporate,3,34.99,0.05,99.72,48.0,51.72,Cash on Delivery
+ORD00623,2025-03-02,C0101,P007,Water Bottle,Lifestyle,Brand2,West,Online,Corporate,3,19.99,0.05,56.97,24.0,32.97,UPI
+ORD00168,2025-03-02,C0309,P009,HD Webcam,Electronics,Brand4,South,Marketplace,Consumer,2,64.99,0.05,123.48,62.0,61.48,Net Banking
+ORD00467,2025-03-02,C0096,P005,Notebook Set,Stationery,Brand5,East,Marketplace,Consumer,5,9.99,0.2,39.96,17.5,22.46,UPI
+ORD00703,2025-03-03,C0329,P001,Wireless Mouse,Accessories,Brand1,Central,Retail Store,Small Business,1,34.99,0.1,31.49,18.5,12.99,Card
+ORD00685,2025-03-03,C0273,P008,Backpack,Lifestyle,Brand3,West,Retail Store,Corporate,2,59.99,0.0,119.98,56.0,63.98,Cash on Delivery
+ORD00704,2025-03-04,C0034,P005,Notebook Set,Stationery,Brand5,West,Marketplace,Corporate,2,9.99,0.05,18.98,7.0,11.98,UPI
+ORD01433,2025-03-04,C0295,P002,Mechanical Keyboard,Accessories,Brand2,Central,Online,Small Business,2,79.99,0.0,159.98,84.0,75.98,Cash on Delivery
+ORD01193,2025-03-04,C0114,P011,Monitor Arm,Office,Brand1,East,Marketplace,Consumer,2,84.99,0.0,169.98,78.0,91.98,UPI
+ORD00262,2025-03-04,C0233,P005,Notebook Set,Stationery,Brand5,West,Marketplace,Corporate,2,9.99,0.05,18.98,7.0,11.98,Net Banking
+ORD01032,2025-03-05,C0179,P010,Headphones,Electronics,Brand5,West,Online,Small Business,1,74.99,0.0,74.99,37.0,37.99,Net Banking
+ORD00259,2025-03-05,C0227,P007,Water Bottle,Lifestyle,Brand2,South,Online,Small Business,2,19.99,0.0,39.98,16.0,23.98,Net Banking
+ORD00908,2025-03-05,C0154,P009,HD Webcam,Electronics,Brand4,West,Marketplace,Small Business,1,64.99,0.1,58.49,31.0,27.49,Cash on Delivery
+ORD00411,2025-03-05,C0055,P001,Wireless Mouse,Accessories,Brand1,East,Marketplace,Corporate,3,34.99,0.1,94.47,55.5,38.97,UPI
+ORD00544,2025-03-05,C0244,P009,HD Webcam,Electronics,Brand4,South,Online,Corporate,1,64.99,0.15,55.24,31.0,24.24,Card
+ORD01174,2025-03-06,C0142,P003,USB-C Hub,Accessories,Brand3,North,Retail Store,Small Business,3,49.99,0.0,149.97,72.0,77.97,Net Banking
+ORD00661,2025-03-06,C0008,P010,Headphones,Electronics,Brand5,West,Online,Consumer,5,74.99,0.0,374.95,185.0,189.95,Cash on Delivery
+ORD01405,2025-03-06,C0284,P008,Backpack,Lifestyle,Brand3,West,Retail Store,Small Business,10,59.99,0.05,569.9,280.0,289.9,Cash on Delivery
+ORD00761,2025-03-06,C0292,P001,Wireless Mouse,Accessories,Brand1,South,Retail Store,Corporate,2,34.99,0.0,69.98,37.0,32.98,Net Banking
+ORD00230,2025-03-06,C0249,P002,Mechanical Keyboard,Accessories,Brand2,East,Online,Consumer,3,79.99,0.1,215.97,126.0,89.97,Cash on Delivery
+ORD00251,2025-03-07,C0139,P012,Phone Charger,Electronics,Brand2,South,Online,Consumer,2,17.99,0.05,34.18,14.0,20.18,Net Banking
+ORD00349,2025-03-07,C0058,P007,Water Bottle,Lifestyle,Brand2,West,Online,Small Business,2,19.99,0.0,39.98,16.0,23.98,UPI
+ORD00392,2025-03-07,C0018,P003,USB-C Hub,Accessories,Brand3,South,Online,Consumer,1,49.99,0.1,44.99,24.0,20.99,UPI
+ORD00635,2025-03-08,C0096,P006,Desk Lamp,Office,Brand1,West,Marketplace,Corporate,1,34.99,0.15,29.74,16.0,13.74,Net Banking
+ORD00469,2025-03-08,C0245,P011,Monitor Arm,Office,Brand1,North,Online,Consumer,1,84.99,0.0,84.99,39.0,45.99,UPI
+ORD00023,2025-03-08,C0308,P003,USB-C Hub,Accessories,Brand3,North,Online,Corporate,1,49.99,0.15,42.49,24.0,18.49,Cash on Delivery
+ORD01106,2025-03-08,C0397,P010,Headphones,Electronics,Brand5,North,Online,Corporate,2,74.99,0.0,149.98,74.0,75.98,Cash on Delivery
+ORD00564,2025-03-08,C0219,P009,HD Webcam,Electronics,Brand4,West,Online,Corporate,1,64.99,0.0,64.99,31.0,33.99,Cash on Delivery
+ORD00912,2025-03-08,C0190,P001,Wireless Mouse,Accessories,Brand1,South,Marketplace,Small Business,2,34.99,0.0,69.98,37.0,32.98,Cash on Delivery
+ORD01432,2025-03-09,C0250,P009,HD Webcam,Electronics,Brand4,North,Marketplace,Consumer,1,64.99,0.0,64.99,31.0,33.99,Net Banking
+ORD00253,2025-03-10,C0097,P008,Backpack,Lifestyle,Brand3,East,Retail Store,Consumer,2,59.99,0.05,113.98,56.0,57.98,Card
+ORD01345,2025-03-10,C0127,P006,Desk Lamp,Office,Brand1,Central,Retail Store,Corporate,1,34.99,0.0,34.99,16.0,18.99,Net Banking
+ORD01326,2025-03-10,C0016,P011,Monitor Arm,Office,Brand1,South,Online,Corporate,5,84.99,0.2,339.96,195.0,144.96,Card
+ORD01178,2025-03-11,C0310,P011,Monitor Arm,Office,Brand1,Central,Online,Small Business,1,84.99,0.05,80.74,39.0,41.74,UPI
+ORD00072,2025-03-11,C0248,P005,Notebook Set,Stationery,Brand5,Central,Retail Store,Small Business,5,9.99,0.05,47.45,17.5,29.95,Net Banking
+ORD00888,2025-03-12,C0266,P012,Phone Charger,Electronics,Brand2,East,Marketplace,Small Business,1,17.99,0.0,17.99,7.0,10.99,UPI
+ORD00523,2025-03-12,C0203,P008,Backpack,Lifestyle,Brand3,South,Marketplace,Small Business,1,59.99,0.05,56.99,28.0,28.99,Cash on Delivery
+ORD01115,2025-03-12,C0006,P002,Mechanical Keyboard,Accessories,Brand2,East,Retail Store,Corporate,3,79.99,0.0,239.97,126.0,113.97,Cash on Delivery
+ORD01113,2025-03-12,C0360,P003,USB-C Hub,Accessories,Brand3,Central,Online,Consumer,4,49.99,0.0,199.96,96.0,103.96,Net Banking
+ORD00993,2025-03-13,C0030,P012,Phone Charger,Electronics,Brand2,West,Online,Consumer,3,17.99,0.0,53.97,21.0,32.97,UPI
+ORD00052,2025-03-13,C0159,P011,Monitor Arm,Office,Brand1,South,Marketplace,Small Business,8,84.99,0.0,679.92,312.0,367.92,UPI
+ORD00398,2025-03-13,C0252,P011,Monitor Arm,Office,Brand1,North,Retail Store,Small Business,2,84.99,0.0,169.98,78.0,91.98,UPI
+ORD00543,2025-03-13,C0371,P009,HD Webcam,Electronics,Brand4,North,Marketplace,Consumer,1,64.99,0.0,64.99,31.0,33.99,UPI
+ORD00838,2025-03-14,C0132,P010,Headphones,Electronics,Brand5,North,Retail Store,Small Business,5,74.99,0.15,318.71,185.0,133.71,Cash on Delivery
+ORD00426,2025-03-14,C0205,P002,Mechanical Keyboard,Accessories,Brand2,West,Online,Small Business,1,79.99,0.0,79.99,42.0,37.99,Net Banking
+ORD00102,2025-03-14,C0363,P009,HD Webcam,Electronics,Brand4,West,Online,Consumer,10,64.99,0.05,617.4,310.0,307.4,Cash on Delivery
+ORD00664,2025-03-15,C0097,P011,Monitor Arm,Office,Brand1,South,Marketplace,Consumer,5,84.99,0.0,424.95,195.0,229.95,Card
+ORD00224,2025-03-15,C0332,P009,HD Webcam,Electronics,Brand4,East,Marketplace,Small Business,1,64.99,0.0,64.99,31.0,33.99,Cash on Delivery
+ORD00872,2025-03-15,C0142,P010,Headphones,Electronics,Brand5,West,Marketplace,Consumer,2,74.99,0.05,142.48,74.0,68.48,Card
+ORD01364,2025-03-15,C0231,P008,Backpack,Lifestyle,Brand3,West,Retail Store,Corporate,1,59.99,0.0,59.99,28.0,31.99,Cash on Delivery
+ORD00339,2025-03-15,C0046,P003,USB-C Hub,Accessories,Brand3,East,Online,Consumer,3,49.99,0.05,142.47,72.0,70.47,UPI
+ORD00653,2025-03-15,C0322,P011,Monitor Arm,Office,Brand1,Central,Retail Store,Consumer,2,84.99,0.05,161.48,78.0,83.48,UPI
+ORD01085,2025-03-15,C0206,P005,Notebook Set,Stationery,Brand5,West,Online,Corporate,1,9.99,0.05,9.49,3.5,5.99,UPI
+ORD00009,2025-03-15,C0044,P011,Monitor Arm,Office,Brand1,Central,Online,Small Business,4,84.99,0.1,305.96,156.0,149.96,UPI
+ORD01474,2025-03-17,C0244,P012,Phone Charger,Electronics,Brand2,Central,Marketplace,Consumer,2,17.99,0.1,32.38,14.0,18.38,Cash on Delivery
+ORD00735,2025-03-18,C0388,P008,Backpack,Lifestyle,Brand3,West,Online,Small Business,2,59.99,0.1,107.98,56.0,51.98,Net Banking
+ORD01072,2025-03-18,C0241,P012,Phone Charger,Electronics,Brand2,West,Marketplace,Consumer,1,17.99,0.0,17.99,7.0,10.99,Card
+ORD00142,2025-03-20,C0202,P001,Wireless Mouse,Accessories,Brand1,North,Marketplace,Consumer,2,34.99,0.0,69.98,37.0,32.98,Cash on Delivery
+ORD01395,2025-03-20,C0352,P004,Laptop Stand,Office,Brand4,East,Retail Store,Consumer,8,44.99,0.1,323.93,168.0,155.93,UPI
+ORD00964,2025-03-21,C0262,P008,Backpack,Lifestyle,Brand3,Central,Marketplace,Corporate,2,59.99,0.0,119.98,56.0,63.98,Net Banking
+ORD00903,2025-03-21,C0104,P009,HD Webcam,Electronics,Brand4,South,Retail Store,Consumer,1,64.99,0.15,55.24,31.0,24.24,UPI
+ORD01355,2025-03-22,C0379,P009,HD Webcam,Electronics,Brand4,Central,Retail Store,Consumer,4,64.99,0.1,233.96,124.0,109.96,Net Banking
+ORD00363,2025-03-23,C0094,P011,Monitor Arm,Office,Brand1,Central,Retail Store,Consumer,8,84.99,0.05,645.92,312.0,333.92,Net Banking
+ORD01257,2025-03-23,C0364,P011,Monitor Arm,Office,Brand1,Central,Online,Corporate,10,84.99,0.05,807.4,390.0,417.4,UPI
+ORD00078,2025-03-24,C0131,P010,Headphones,Electronics,Brand5,South,Marketplace,Consumer,3,74.99,0.05,213.72,111.0,102.72,Card
+ORD00976,2025-03-24,C0064,P006,Desk Lamp,Office,Brand1,North,Marketplace,Corporate,4,34.99,0.0,139.96,64.0,75.96,Net Banking
+ORD00032,2025-03-24,C0292,P001,Wireless Mouse,Accessories,Brand1,East,Retail Store,Consumer,3,34.99,0.0,104.97,55.5,49.47,Card
+ORD00567,2025-03-25,C0034,P009,HD Webcam,Electronics,Brand4,West,Retail Store,Corporate,1,64.99,0.0,64.99,31.0,33.99,Card
+ORD00412,2025-03-25,C0158,P011,Monitor Arm,Office,Brand1,Central,Online,Consumer,1,84.99,0.0,84.99,39.0,45.99,UPI
+ORD00626,2025-03-26,C0104,P004,Laptop Stand,Office,Brand4,East,Retail Store,Small Business,4,44.99,0.0,179.96,84.0,95.96,Cash on Delivery
+ORD00486,2025-03-26,C0171,P010,Headphones,Electronics,Brand5,West,Online,Small Business,2,74.99,0.0,149.98,74.0,75.98,UPI
+ORD01479,2025-03-26,C0208,P004,Laptop Stand,Office,Brand4,Central,Online,Small Business,2,44.99,0.05,85.48,42.0,43.48,UPI
+ORD00326,2025-03-26,C0041,P011,Monitor Arm,Office,Brand1,Central,Retail Store,Small Business,2,84.99,0.0,169.98,78.0,91.98,UPI
+ORD01112,2025-03-26,C0235,P012,Phone Charger,Electronics,Brand2,South,Retail Store,Small Business,5,17.99,0.0,89.95,35.0,54.95,Cash on Delivery
+ORD01288,2025-03-27,C0107,P001,Wireless Mouse,Accessories,Brand1,East,Retail Store,Small Business,4,34.99,0.0,139.96,74.0,65.96,Cash on Delivery
+ORD00148,2025-03-27,C0107,P008,Backpack,Lifestyle,Brand3,North,Marketplace,Consumer,2,59.99,0.05,113.98,56.0,57.98,UPI
+ORD00637,2025-03-27,C0398,P007,Water Bottle,Lifestyle,Brand2,West,Retail Store,Consumer,3,19.99,0.2,47.98,24.0,23.98,UPI
+ORD01386,2025-03-27,C0134,P002,Mechanical Keyboard,Accessories,Brand2,East,Retail Store,Small Business,1,79.99,0.15,67.99,42.0,25.99,Net Banking
+ORD01291,2025-03-27,C0325,P012,Phone Charger,Electronics,Brand2,West,Marketplace,Consumer,2,17.99,0.0,35.98,14.0,21.98,Card
+ORD00719,2025-03-28,C0256,P004,Laptop Stand,Office,Brand4,South,Marketplace,Corporate,5,44.99,0.0,224.95,105.0,119.95,UPI
+ORD00327,2025-03-28,C0398,P002,Mechanical Keyboard,Accessories,Brand2,North,Online,Small Business,1,79.99,0.05,75.99,42.0,33.99,Card
+ORD00510,2025-03-28,C0089,P008,Backpack,Lifestyle,Brand3,Central,Online,Consumer,1,59.99,0.0,59.99,28.0,31.99,Net Banking
+ORD00566,2025-03-28,C0055,P007,Water Bottle,Lifestyle,Brand2,East,Online,Small Business,5,19.99,0.05,94.95,40.0,54.95,Card
+ORD01308,2025-03-28,C0152,P004,Laptop Stand,Office,Brand4,East,Online,Consumer,8,44.99,0.0,359.92,168.0,191.92,Cash on Delivery
+ORD01265,2025-03-29,C0141,P003,USB-C Hub,Accessories,Brand3,East,Retail Store,Consumer,1,49.99,0.1,44.99,24.0,20.99,Net Banking
+ORD00593,2025-03-29,C0286,P010,Headphones,Electronics,Brand5,North,Marketplace,Small Business,3,74.99,0.0,224.97,111.0,113.97,UPI
+ORD00854,2025-03-29,C0332,P006,Desk Lamp,Office,Brand1,West,Online,Small Business,1,34.99,0.0,34.99,16.0,18.99,Cash on Delivery
+ORD00384,2025-03-29,C0279,P011,Monitor Arm,Office,Brand1,Central,Marketplace,Small Business,1,84.99,0.1,76.49,39.0,37.49,Card
+ORD00097,2025-03-29,C0089,P008,Backpack,Lifestyle,Brand3,West,Online,Consumer,4,59.99,0.1,215.96,112.0,103.96,Cash on Delivery
+ORD01047,2025-03-29,C0059,P010,Headphones,Electronics,Brand5,Central,Retail Store,Consumer,1,74.99,0.0,74.99,37.0,37.99,UPI
+ORD00832,2025-03-29,C0226,P011,Monitor Arm,Office,Brand1,North,Online,Corporate,1,84.99,0.0,84.99,39.0,45.99,UPI
+ORD00189,2025-03-29,C0031,P012,Phone Charger,Electronics,Brand2,North,Online,Consumer,5,17.99,0.15,76.46,35.0,41.46,Cash on Delivery
+ORD01402,2025-03-30,C0090,P010,Headphones,Electronics,Brand5,West,Retail Store,Consumer,3,74.99,0.1,202.47,111.0,91.47,Cash on Delivery
+ORD01251,2025-03-30,C0321,P003,USB-C Hub,Accessories,Brand3,East,Marketplace,Corporate,10,49.99,0.0,499.9,240.0,259.9,UPI
+ORD01124,2025-03-30,C0032,P012,Phone Charger,Electronics,Brand2,East,Marketplace,Corporate,1,17.99,0.0,17.99,7.0,10.99,Card
+ORD00857,2025-03-31,C0312,P005,Notebook Set,Stationery,Brand5,Central,Online,Corporate,3,9.99,0.1,26.97,10.5,16.47,Net Banking
+ORD00119,2025-03-31,C0342,P002,Mechanical Keyboard,Accessories,Brand2,East,Marketplace,Consumer,2,79.99,0.0,159.98,84.0,75.98,Card
+ORD01013,2025-03-31,C0375,P012,Phone Charger,Electronics,Brand2,North,Retail Store,Small Business,1,17.99,0.0,17.99,7.0,10.99,Card
+ORD01107,2025-03-31,C0170,P007,Water Bottle,Lifestyle,Brand2,South,Marketplace,Corporate,2,19.99,0.0,39.98,16.0,23.98,Card
+ORD00989,2025-03-31,C0213,P007,Water Bottle,Lifestyle,Brand2,South,Marketplace,Small Business,1,19.99,0.1,17.99,8.0,9.99,Cash on Delivery
+ORD00831,2025-03-31,C0159,P001,Wireless Mouse,Accessories,Brand1,North,Marketplace,Small Business,3,34.99,0.0,104.97,55.5,49.47,Net Banking
+ORD01454,2025-03-31,C0034,P006,Desk Lamp,Office,Brand1,North,Retail Store,Small Business,4,34.99,0.0,139.96,64.0,75.96,Cash on Delivery
+ORD00315,2025-03-31,C0133,P011,Monitor Arm,Office,Brand1,North,Marketplace,Consumer,3,84.99,0.05,242.22,117.0,125.22,UPI
+ORD00508,2025-04-01,C0335,P002,Mechanical Keyboard,Accessories,Brand2,South,Retail Store,Corporate,8,79.99,0.0,639.92,336.0,303.92,Cash on Delivery
+ORD00925,2025-04-01,C0297,P005,Notebook Set,Stationery,Brand5,East,Retail Store,Consumer,1,9.99,0.1,8.99,3.5,5.49,UPI
+ORD00568,2025-04-02,C0268,P011,Monitor Arm,Office,Brand1,West,Marketplace,Consumer,2,84.99,0.05,161.48,78.0,83.48,Cash on Delivery
+ORD01413,2025-04-02,C0126,P006,Desk Lamp,Office,Brand1,North,Online,Consumer,1,34.99,0.1,31.49,16.0,15.49,Net Banking
+ORD00483,2025-04-02,C0339,P001,Wireless Mouse,Accessories,Brand1,West,Marketplace,Consumer,2,34.99,0.0,69.98,37.0,32.98,Card
+ORD00617,2025-04-02,C0038,P012,Phone Charger,Electronics,Brand2,South,Marketplace,Consumer,4,17.99,0.15,61.17,28.0,33.17,Net Banking
+ORD00696,2025-04-03,C0133,P010,Headphones,Electronics,Brand5,South,Online,Consumer,1,74.99,0.0,74.99,37.0,37.99,UPI
+ORD01307,2025-04-03,C0163,P004,Laptop Stand,Office,Brand4,South,Retail Store,Small Business,8,44.99,0.05,341.92,168.0,173.92,Net Banking
+ORD00919,2025-04-03,C0061,P004,Laptop Stand,Office,Brand4,North,Marketplace,Consumer,1,44.99,0.05,42.74,21.0,21.74,UPI
+ORD00933,2025-04-04,C0071,P002,Mechanical Keyboard,Accessories,Brand2,North,Retail Store,Corporate,3,79.99,0.0,239.97,126.0,113.97,Net Banking
+ORD00346,2025-04-04,C0260,P008,Backpack,Lifestyle,Brand3,Central,Retail Store,Small Business,4,59.99,0.1,215.96,112.0,103.96,Net Banking
+ORD01425,2025-04-04,C0378,P006,Desk Lamp,Office,Brand1,Central,Online,Consumer,2,34.99,0.0,69.98,32.0,37.98,Net Banking
+ORD01179,2025-04-05,C0339,P007,Water Bottle,Lifestyle,Brand2,South,Online,Corporate,3,19.99,0.05,56.97,24.0,32.97,UPI
+ORD00380,2025-04-06,C0167,P002,Mechanical Keyboard,Accessories,Brand2,South,Online,Corporate,1,79.99,0.0,79.99,42.0,37.99,Card
+ORD00211,2025-04-06,C0193,P005,Notebook Set,Stationery,Brand5,East,Marketplace,Small Business,2,9.99,0.0,19.98,7.0,12.98,Cash on Delivery
+ORD01297,2025-04-06,C0226,P011,Monitor Arm,Office,Brand1,South,Marketplace,Corporate,2,84.99,0.1,152.98,78.0,74.98,Card
+ORD00209,2025-04-07,C0166,P003,USB-C Hub,Accessories,Brand3,East,Marketplace,Corporate,2,49.99,0.1,89.98,48.0,41.98,UPI
+ORD01459,2025-04-07,C0252,P007,Water Bottle,Lifestyle,Brand2,West,Retail Store,Corporate,1,19.99,0.05,18.99,8.0,10.99,UPI
+ORD00206,2025-04-08,C0307,P011,Monitor Arm,Office,Brand1,Central,Marketplace,Consumer,1,84.99,0.15,72.24,39.0,33.24,Card
+ORD01429,2025-04-08,C0088,P003,USB-C Hub,Accessories,Brand3,North,Online,Corporate,1,49.99,0.05,47.49,24.0,23.49,Cash on Delivery
+ORD01261,2025-04-08,C0066,P002,Mechanical Keyboard,Accessories,Brand2,West,Online,Small Business,2,79.99,0.05,151.98,84.0,67.98,Cash on Delivery
+ORD00618,2025-04-08,C0162,P007,Water Bottle,Lifestyle,Brand2,East,Marketplace,Corporate,4,19.99,0.0,79.96,32.0,47.96,Card
+ORD00292,2025-04-08,C0067,P011,Monitor Arm,Office,Brand1,South,Marketplace,Small Business,1,84.99,0.15,72.24,39.0,33.24,Card
+ORD00890,2025-04-09,C0069,P011,Monitor Arm,Office,Brand1,East,Retail Store,Small Business,2,84.99,0.0,169.98,78.0,91.98,Cash on Delivery
+ORD01011,2025-04-09,C0230,P003,USB-C Hub,Accessories,Brand3,North,Online,Consumer,2,49.99,0.0,99.98,48.0,51.98,UPI
+ORD00744,2025-04-09,C0172,P002,Mechanical Keyboard,Accessories,Brand2,East,Online,Consumer,2,79.99,0.0,159.98,84.0,75.98,Net Banking
+ORD01123,2025-04-09,C0143,P002,Mechanical Keyboard,Accessories,Brand2,South,Online,Corporate,1,79.99,0.15,67.99,42.0,25.99,Cash on Delivery
+ORD00509,2025-04-09,C0371,P010,Headphones,Electronics,Brand5,South,Retail Store,Corporate,8,74.99,0.0,599.92,296.0,303.92,Card
+ORD00779,2025-04-09,C0256,P005,Notebook Set,Stationery,Brand5,North,Marketplace,Consumer,3,9.99,0.1,26.97,10.5,16.47,Net Banking
+ORD00216,2025-04-10,C0238,P011,Monitor Arm,Office,Brand1,West,Retail Store,Corporate,2,84.99,0.0,169.98,78.0,91.98,Cash on Delivery
+ORD00281,2025-04-11,C0246,P001,Wireless Mouse,Accessories,Brand1,North,Retail Store,Consumer,3,34.99,0.15,89.22,55.5,33.72,Card
+ORD01491,2025-04-11,C0269,P006,Desk Lamp,Office,Brand1,South,Marketplace,Small Business,2,34.99,0.0,69.98,32.0,37.98,UPI
+ORD00143,2025-04-11,C0068,P006,Desk Lamp,Office,Brand1,East,Online,Corporate,4,34.99,0.15,118.97,64.0,54.97,Net Banking
+ORD00505,2025-04-11,C0263,P010,Headphones,Electronics,Brand5,Central,Retail Store,Corporate,3,74.99,0.1,202.47,111.0,91.47,UPI
+ORD01322,2025-04-11,C0020,P010,Headphones,Electronics,Brand5,South,Retail Store,Small Business,3,74.99,0.1,202.47,111.0,91.47,UPI
+ORD00111,2025-04-12,C0205,P010,Headphones,Electronics,Brand5,South,Online,Corporate,3,74.99,0.0,224.97,111.0,113.97,Net Banking
+ORD00413,2025-04-12,C0226,P001,Wireless Mouse,Accessories,Brand1,East,Marketplace,Small Business,2,34.99,0.0,69.98,37.0,32.98,Net Banking
+ORD00950,2025-04-12,C0321,P003,USB-C Hub,Accessories,Brand3,Central,Retail Store,Consumer,5,49.99,0.0,249.95,120.0,129.95,Card
+ORD01192,2025-04-12,C0045,P008,Backpack,Lifestyle,Brand3,South,Online,Consumer,1,59.99,0.15,50.99,28.0,22.99,UPI
+ORD00039,2025-04-12,C0242,P009,HD Webcam,Electronics,Brand4,North,Online,Corporate,3,64.99,0.1,175.47,93.0,82.47,Card
+ORD00152,2025-04-13,C0388,P001,Wireless Mouse,Accessories,Brand1,East,Marketplace,Consumer,4,34.99,0.2,111.97,74.0,37.97,Card
+ORD00399,2025-04-13,C0219,P009,HD Webcam,Electronics,Brand4,East,Online,Small Business,3,64.99,0.05,185.22,93.0,92.22,Card
+ORD00314,2025-04-13,C0370,P006,Desk Lamp,Office,Brand1,Central,Online,Small Business,2,34.99,0.1,62.98,32.0,30.98,Net Banking
+ORD01028,2025-04-13,C0146,P012,Phone Charger,Electronics,Brand2,Central,Online,Consumer,3,17.99,0.0,53.97,21.0,32.97,UPI
+ORD00534,2025-04-14,C0054,P009,HD Webcam,Electronics,Brand4,West,Marketplace,Corporate,1,64.99,0.0,64.99,31.0,33.99,Net Banking
+ORD00814,2025-04-14,C0183,P001,Wireless Mouse,Accessories,Brand1,East,Marketplace,Small Business,1,34.99,0.2,27.99,18.5,9.49,Card
+ORD00573,2025-04-14,C0175,P005,Notebook Set,Stationery,Brand5,West,Retail Store,Small Business,1,9.99,0.05,9.49,3.5,5.99,Card
+ORD01209,2025-04-14,C0259,P009,HD Webcam,Electronics,Brand4,North,Marketplace,Consumer,5,64.99,0.05,308.7,155.0,153.7,UPI
+ORD01382,2025-04-14,C0110,P003,USB-C Hub,Accessories,Brand3,South,Marketplace,Corporate,1,49.99,0.05,47.49,24.0,23.49,Cash on Delivery
+ORD01410,2025-04-14,C0351,P005,Notebook Set,Stationery,Brand5,East,Retail Store,Corporate,1,9.99,0.0,9.99,3.5,6.49,Card
+ORD00299,2025-04-14,C0304,P006,Desk Lamp,Office,Brand1,South,Marketplace,Consumer,2,34.99,0.05,66.48,32.0,34.48,UPI
+ORD00450,2025-04-15,C0209,P004,Laptop Stand,Office,Brand4,East,Retail Store,Corporate,5,44.99,0.0,224.95,105.0,119.95,Net Banking
+ORD00660,2025-04-16,C0061,P005,Notebook Set,Stationery,Brand5,Central,Marketplace,Corporate,1,9.99,0.1,8.99,3.5,5.49,Card
+ORD00481,2025-04-16,C0191,P008,Backpack,Lifestyle,Brand3,Central,Online,Corporate,1,59.99,0.15,50.99,28.0,22.99,UPI
+ORD01483,2025-04-16,C0282,P010,Headphones,Electronics,Brand5,West,Online,Small Business,2,74.99,0.2,119.98,74.0,45.98,Card
+ORD00841,2025-04-16,C0388,P006,Desk Lamp,Office,Brand1,Central,Online,Small Business,8,34.99,0.0,279.92,128.0,151.92,Cash on Delivery
+ORD00096,2025-04-16,C0285,P002,Mechanical Keyboard,Accessories,Brand2,East,Retail Store,Consumer,1,79.99,0.05,75.99,42.0,33.99,Net Banking
+ORD01230,2025-04-16,C0001,P006,Desk Lamp,Office,Brand1,East,Online,Small Business,1,34.99,0.0,34.99,16.0,18.99,Card
+ORD00855,2025-04-16,C0151,P004,Laptop Stand,Office,Brand4,North,Marketplace,Corporate,2,44.99,0.0,89.98,42.0,47.98,Cash on Delivery
+ORD00495,2025-04-16,C0312,P010,Headphones,Electronics,Brand5,West,Marketplace,Corporate,2,74.99,0.1,134.98,74.0,60.98,Net Banking
+ORD00342,2025-04-17,C0395,P002,Mechanical Keyboard,Accessories,Brand2,Central,Online,Consumer,3,79.99,0.1,215.97,126.0,89.97,Card
+ORD01114,2025-04-17,C0236,P008,Backpack,Lifestyle,Brand3,North,Online,Corporate,2,59.99,0.1,107.98,56.0,51.98,Card
+ORD00271,2025-04-18,C0211,P005,Notebook Set,Stationery,Brand5,Central,Retail Store,Consumer,1,9.99,0.05,9.49,3.5,5.99,UPI
+ORD00796,2025-04-18,C0060,P010,Headphones,Electronics,Brand5,Central,Online,Small Business,1,74.99,0.1,67.49,37.0,30.49,Net Banking
+ORD00154,2025-04-18,C0106,P008,Backpack,Lifestyle,Brand3,South,Retail Store,Small Business,5,59.99,0.0,299.95,140.0,159.95,Net Banking
+ORD01451,2025-04-18,C0359,P001,Wireless Mouse,Accessories,Brand1,West,Online,Corporate,2,34.99,0.0,69.98,37.0,32.98,Cash on Delivery
+ORD00419,2025-04-19,C0267,P006,Desk Lamp,Office,Brand1,East,Retail Store,Consumer,5,34.99,0.15,148.71,80.0,68.71,Net Banking
+ORD01239,2025-04-19,C0160,P006,Desk Lamp,Office,Brand1,East,Online,Corporate,1,34.99,0.0,34.99,16.0,18.99,UPI
+ORD00638,2025-04-19,C0191,P001,Wireless Mouse,Accessories,Brand1,West,Retail Store,Consumer,2,34.99,0.0,69.98,37.0,32.98,UPI
+ORD01338,2025-04-19,C0349,P011,Monitor Arm,Office,Brand1,West,Online,Corporate,3,84.99,0.0,254.97,117.0,137.97,Card
+ORD00928,2025-04-20,C0348,P005,Notebook Set,Stationery,Brand5,South,Retail Store,Small Business,2,9.99,0.05,18.98,7.0,11.98,Cash on Delivery
+ORD00442,2025-04-20,C0280,P004,Laptop Stand,Office,Brand4,South,Marketplace,Corporate,3,44.99,0.1,121.47,63.0,58.47,Card
+ORD00353,2025-04-20,C0372,P006,Desk Lamp,Office,Brand1,South,Retail Store,Small Business,4,34.99,0.0,139.96,64.0,75.96,Net Banking
+ORD00971,2025-04-20,C0188,P011,Monitor Arm,Office,Brand1,West,Online,Consumer,1,84.99,0.15,72.24,39.0,33.24,Card
+ORD01316,2025-04-20,C0352,P002,Mechanical Keyboard,Accessories,Brand2,North,Online,Small Business,2,79.99,0.0,159.98,84.0,75.98,Card
+ORD01403,2025-04-20,C0345,P011,Monitor Arm,Office,Brand1,East,Marketplace,Corporate,1,84.99,0.0,84.99,39.0,45.99,Net Banking
+ORD01400,2025-04-20,C0295,P003,USB-C Hub,Accessories,Brand3,North,Retail Store,Consumer,1,49.99,0.15,42.49,24.0,18.49,UPI
+ORD00263,2025-04-20,C0234,P001,Wireless Mouse,Accessories,Brand1,Central,Online,Consumer,1,34.99,0.1,31.49,18.5,12.99,Card
+ORD01476,2025-04-21,C0018,P006,Desk Lamp,Office,Brand1,North,Online,Consumer,4,34.99,0.0,139.96,64.0,75.96,UPI
+ORD00307,2025-04-21,C0215,P001,Wireless Mouse,Accessories,Brand1,North,Online,Consumer,2,34.99,0.05,66.48,37.0,29.48,Card
+ORD01367,2025-04-21,C0389,P004,Laptop Stand,Office,Brand4,West,Marketplace,Corporate,2,44.99,0.0,89.98,42.0,47.98,Cash on Delivery
+ORD00802,2025-04-21,C0331,P002,Mechanical Keyboard,Accessories,Brand2,Central,Online,Small Business,2,79.99,0.0,159.98,84.0,75.98,Net Banking
+ORD00190,2025-04-21,C0023,P002,Mechanical Keyboard,Accessories,Brand2,East,Retail Store,Corporate,4,79.99,0.0,319.96,168.0,151.96,UPI
+ORD00136,2025-04-21,C0398,P007,Water Bottle,Lifestyle,Brand2,North,Retail Store,Corporate,1,19.99,0.0,19.99,8.0,11.99,Net Banking
+ORD00226,2025-04-22,C0048,P010,Headphones,Electronics,Brand5,South,Marketplace,Small Business,1,74.99,0.0,74.99,37.0,37.99,Card
+ORD01391,2025-04-22,C0212,P002,Mechanical Keyboard,Accessories,Brand2,North,Online,Small Business,5,79.99,0.0,399.95,210.0,189.95,UPI
+ORD01105,2025-04-22,C0320,P010,Headphones,Electronics,Brand5,East,Online,Small Business,8,74.99,0.15,509.93,296.0,213.93,Cash on Delivery
+ORD01155,2025-04-22,C0011,P011,Monitor Arm,Office,Brand1,South,Marketplace,Small Business,4,84.99,0.05,322.96,156.0,166.96,UPI
+ORD00952,2025-04-22,C0036,P011,Monitor Arm,Office,Brand1,North,Retail Store,Consumer,10,84.99,0.2,679.92,390.0,289.92,Cash on Delivery
+ORD01186,2025-04-23,C0103,P006,Desk Lamp,Office,Brand1,Central,Online,Consumer,10,34.99,0.05,332.41,160.0,172.41,Card
+ORD00239,2025-04-23,C0191,P001,Wireless Mouse,Accessories,Brand1,Central,Retail Store,Small Business,2,34.99,0.1,62.98,37.0,25.98,Card
+ORD00333,2025-04-24,C0330,P008,Backpack,Lifestyle,Brand3,West,Online,Consumer,2,59.99,0.05,113.98,56.0,57.98,Cash on Delivery
+ORD01060,2025-04-24,C0336,P008,Backpack,Lifestyle,Brand3,East,Online,Consumer,1,59.99,0.1,53.99,28.0,25.99,Card
+ORD00526,2025-04-24,C0271,P006,Desk Lamp,Office,Brand1,East,Online,Consumer,1,34.99,0.2,27.99,16.0,11.99,Net Banking
+ORD00400,2025-04-24,C0387,P005,Notebook Set,Stationery,Brand5,Central,Retail Store,Consumer,3,9.99,0.05,28.47,10.5,17.97,Card
+ORD00748,2025-04-25,C0355,P003,USB-C Hub,Accessories,Brand3,Central,Retail Store,Corporate,1,49.99,0.1,44.99,24.0,20.99,Card
+ORD01462,2025-04-25,C0394,P006,Desk Lamp,Office,Brand1,Central,Online,Small Business,2,34.99,0.0,69.98,32.0,37.98,Cash on Delivery
+ORD00749,2025-04-25,C0083,P002,Mechanical Keyboard,Accessories,Brand2,East,Marketplace,Small Business,1,79.99,0.0,79.99,42.0,37.99,UPI
+ORD01034,2025-04-25,C0368,P003,USB-C Hub,Accessories,Brand3,South,Marketplace,Consumer,3,49.99,0.1,134.97,72.0,62.97,UPI
+ORD00447,2025-04-25,C0186,P002,Mechanical Keyboard,Accessories,Brand2,South,Retail Store,Corporate,4,79.99,0.1,287.96,168.0,119.96,Net Banking
+ORD01014,2025-04-25,C0324,P010,Headphones,Electronics,Brand5,Central,Retail Store,Consumer,5,74.99,0.1,337.45,185.0,152.45,Card
+ORD00088,2025-04-25,C0304,P001,Wireless Mouse,Accessories,Brand1,Central,Online,Consumer,2,34.99,0.0,69.98,37.0,32.98,Card
+ORD00968,2025-04-26,C0346,P009,HD Webcam,Electronics,Brand4,East,Online,Small Business,1,64.99,0.0,64.99,31.0,33.99,Cash on Delivery
+ORD00799,2025-04-26,C0181,P003,USB-C Hub,Accessories,Brand3,South,Online,Corporate,3,49.99,0.0,149.97,72.0,77.97,Card
+ORD00368,2025-04-26,C0240,P010,Headphones,Electronics,Brand5,South,Online,Small Business,2,74.99,0.0,149.98,74.0,75.98,UPI
+ORD00338,2025-04-26,C0380,P004,Laptop Stand,Office,Brand4,East,Online,Small Business,1,44.99,0.0,44.99,21.0,23.99,UPI
+ORD01177,2025-04-26,C0058,P012,Phone Charger,Electronics,Brand2,West,Online,Small Business,3,17.99,0.05,51.27,21.0,30.27,Net Banking
+ORD00988,2025-04-26,C0238,P001,Wireless Mouse,Accessories,Brand1,Central,Online,Small Business,1,34.99,0.1,31.49,18.5,12.99,UPI
+ORD00309,2025-04-26,C0160,P002,Mechanical Keyboard,Accessories,Brand2,North,Marketplace,Consumer,1,79.99,0.2,63.99,42.0,21.99,Card
+ORD00554,2025-04-27,C0397,P012,Phone Charger,Electronics,Brand2,East,Retail Store,Corporate,10,17.99,0.2,143.92,70.0,73.92,Card
+ORD00525,2025-04-27,C0007,P001,Wireless Mouse,Accessories,Brand1,East,Marketplace,Consumer,3,34.99,0.0,104.97,55.5,49.47,Cash on Delivery
+ORD01435,2025-04-27,C0326,P010,Headphones,Electronics,Brand5,West,Retail Store,Small Business,1,74.99,0.15,63.74,37.0,26.74,UPI
+ORD00403,2025-04-27,C0323,P009,HD Webcam,Electronics,Brand4,Central,Retail Store,Small Business,1,64.99,0.15,55.24,31.0,24.24,Cash on Delivery
+ORD01439,2025-04-27,C0286,P011,Monitor Arm,Office,Brand1,North,Online,Corporate,1,84.99,0.05,80.74,39.0,41.74,Net Banking
+ORD00321,2025-04-28,C0053,P004,Laptop Stand,Office,Brand4,Central,Marketplace,Consumer,10,44.99,0.0,449.9,210.0,239.9,Net Banking
+ORD00595,2025-04-28,C0052,P002,Mechanical Keyboard,Accessories,Brand2,East,Retail Store,Small Business,1,79.99,0.1,71.99,42.0,29.99,Net Banking
+ORD00167,2025-04-28,C0098,P010,Headphones,Electronics,Brand5,South,Marketplace,Small Business,3,74.99,0.0,224.97,111.0,113.97,Cash on Delivery
+ORD01404,2025-04-28,C0101,P008,Backpack,Lifestyle,Brand3,North,Retail Store,Small Business,2,59.99,0.0,119.98,56.0,63.98,Net Banking
+ORD00607,2025-04-28,C0164,P010,Headphones,Electronics,Brand5,South,Marketplace,Corporate,1,74.99,0.05,71.24,37.0,34.24,Net Banking
+ORD01249,2025-04-29,C0355,P005,Notebook Set,Stationery,Brand5,South,Online,Small Business,2,9.99,0.1,17.98,7.0,10.98,Cash on Delivery
+ORD01388,2025-04-29,C0184,P001,Wireless Mouse,Accessories,Brand1,South,Marketplace,Corporate,4,34.99,0.15,118.97,74.0,44.97,Net Banking
+ORD00066,2025-04-29,C0087,P006,Desk Lamp,Office,Brand1,North,Online,Corporate,3,34.99,0.15,89.22,48.0,41.22,Net Banking
+ORD01095,2025-04-30,C0366,P004,Laptop Stand,Office,Brand4,North,Online,Consumer,4,44.99,0.0,179.96,84.0,95.96,Card
+ORD00646,2025-04-30,C0008,P006,Desk Lamp,Office,Brand1,Central,Retail Store,Small Business,1,34.99,0.05,33.24,16.0,17.24,Cash on Delivery
+ORD00632,2025-04-30,C0325,P012,Phone Charger,Electronics,Brand2,West,Retail Store,Consumer,1,17.99,0.0,17.99,7.0,10.99,Card
+ORD00254,2025-05-01,C0330,P005,Notebook Set,Stationery,Brand5,Central,Marketplace,Corporate,1,9.99,0.1,8.99,3.5,5.49,Net Banking
+ORD00077,2025-05-01,C0387,P007,Water Bottle,Lifestyle,Brand2,North,Retail Store,Small Business,1,19.99,0.2,15.99,8.0,7.99,Card
+ORD01145,2025-05-01,C0297,P006,Desk Lamp,Office,Brand1,West,Retail Store,Corporate,5,34.99,0.0,174.95,80.0,94.95,Net Banking
+ORD01030,2025-05-02,C0115,P007,Water Bottle,Lifestyle,Brand2,South,Online,Consumer,3,19.99,0.1,53.97,24.0,29.97,UPI
+ORD01494,2025-05-02,C0166,P011,Monitor Arm,Office,Brand1,Central,Marketplace,Small Business,4,84.99,0.0,339.96,156.0,183.96,UPI
+ORD00294,2025-05-02,C0174,P004,Laptop Stand,Office,Brand4,West,Marketplace,Small Business,5,44.99,0.0,224.95,105.0,119.95,Card
+ORD00487,2025-05-02,C0141,P010,Headphones,Electronics,Brand5,South,Marketplace,Consumer,8,74.99,0.1,539.93,296.0,243.93,Card
+ORD00738,2025-05-02,C0095,P004,Laptop Stand,Office,Brand4,Central,Retail Store,Small Business,2,44.99,0.05,85.48,42.0,43.48,Net Banking
+ORD01069,2025-05-02,C0028,P005,Notebook Set,Stationery,Brand5,South,Online,Corporate,3,9.99,0.15,25.47,10.5,14.97,Cash on Delivery
+ORD00371,2025-05-03,C0027,P001,Wireless Mouse,Accessories,Brand1,North,Retail Store,Consumer,3,34.99,0.0,104.97,55.5,49.47,Cash on Delivery
+ORD00169,2025-05-03,C0141,P007,Water Bottle,Lifestyle,Brand2,North,Marketplace,Small Business,5,19.99,0.1,89.95,40.0,49.95,Cash on Delivery
+ORD00199,2025-05-04,C0225,P005,Notebook Set,Stationery,Brand5,North,Online,Small Business,3,9.99,0.0,29.97,10.5,19.47,Card
+ORD01142,2025-05-04,C0317,P006,Desk Lamp,Office,Brand1,Central,Marketplace,Consumer,1,34.99,0.0,34.99,16.0,18.99,Cash on Delivery
+ORD01176,2025-05-04,C0288,P008,Backpack,Lifestyle,Brand3,South,Retail Store,Corporate,3,59.99,0.15,152.97,84.0,68.97,UPI
+ORD00627,2025-05-04,C0303,P004,Laptop Stand,Office,Brand4,South,Retail Store,Corporate,4,44.99,0.15,152.97,84.0,68.97,Cash on Delivery
+ORD01160,2025-05-05,C0336,P002,Mechanical Keyboard,Accessories,Brand2,East,Retail Store,Small Business,3,79.99,0.15,203.97,126.0,77.97,UPI
+ORD01330,2025-05-05,C0202,P002,Mechanical Keyboard,Accessories,Brand2,North,Marketplace,Small Business,5,79.99,0.05,379.95,210.0,169.95,UPI
+ORD00197,2025-05-06,C0046,P006,Desk Lamp,Office,Brand1,North,Online,Corporate,1,34.99,0.0,34.99,16.0,18.99,Card
+ORD00991,2025-05-06,C0034,P005,Notebook Set,Stationery,Brand5,North,Retail Store,Corporate,3,9.99,0.05,28.47,10.5,17.97,UPI
+ORD01357,2025-05-06,C0174,P007,Water Bottle,Lifestyle,Brand2,Central,Online,Corporate,2,19.99,0.05,37.98,16.0,21.98,Net Banking
+ORD01372,2025-05-06,C0205,P012,Phone Charger,Electronics,Brand2,West,Marketplace,Small Business,10,17.99,0.0,179.9,70.0,109.9,UPI
+ORD00139,2025-05-07,C0110,P003,USB-C Hub,Accessories,Brand3,North,Marketplace,Small Business,1,49.99,0.0,49.99,24.0,25.99,UPI
+ORD01407,2025-05-07,C0231,P008,Backpack,Lifestyle,Brand3,North,Online,Corporate,1,59.99,0.1,53.99,28.0,25.99,UPI
+ORD00268,2025-05-07,C0214,P006,Desk Lamp,Office,Brand1,East,Marketplace,Consumer,2,34.99,0.1,62.98,32.0,30.98,UPI
+ORD01236,2025-05-07,C0057,P002,Mechanical Keyboard,Accessories,Brand2,East,Online,Corporate,2,79.99,0.05,151.98,84.0,67.98,Card
+ORD01383,2025-05-07,C0227,P007,Water Bottle,Lifestyle,Brand2,Central,Online,Consumer,2,19.99,0.0,39.98,16.0,23.98,Net Banking
+ORD01312,2025-05-08,C0308,P004,Laptop Stand,Office,Brand4,North,Online,Corporate,2,44.99,0.0,89.98,42.0,47.98,Net Banking
+ORD01363,2025-05-09,C0229,P011,Monitor Arm,Office,Brand1,West,Marketplace,Corporate,4,84.99,0.05,322.96,156.0,166.96,Net Banking
+ORD00979,2025-05-09,C0313,P001,Wireless Mouse,Accessories,Brand1,West,Marketplace,Small Business,1,34.99,0.0,34.99,18.5,16.49,UPI
+ORD00044,2025-05-10,C0295,P007,Water Bottle,Lifestyle,Brand2,West,Online,Small Business,3,19.99,0.05,56.97,24.0,32.97,Cash on Delivery
+ORD00521,2025-05-11,C0206,P004,Laptop Stand,Office,Brand4,West,Online,Small Business,3,44.99,0.1,121.47,63.0,58.47,Card
+ORD00998,2025-05-12,C0018,P011,Monitor Arm,Office,Brand1,Central,Retail Store,Small Business,2,84.99,0.2,135.98,78.0,57.98,Card
+ORD00765,2025-05-12,C0160,P002,Mechanical Keyboard,Accessories,Brand2,Central,Retail Store,Consumer,3,79.99,0.0,239.97,126.0,113.97,Card
+ORD00301,2025-05-13,C0125,P001,Wireless Mouse,Accessories,Brand1,Central,Retail Store,Consumer,2,34.99,0.05,66.48,37.0,29.48,Net Banking
+ORD00746,2025-05-13,C0323,P010,Headphones,Electronics,Brand5,North,Marketplace,Small Business,1,74.99,0.0,74.99,37.0,37.99,UPI
+ORD00053,2025-05-13,C0294,P007,Water Bottle,Lifestyle,Brand2,Central,Online,Consumer,5,19.99,0.1,89.95,40.0,49.95,Net Banking
+ORD00194,2025-05-13,C0147,P005,Notebook Set,Stationery,Brand5,East,Online,Corporate,2,9.99,0.05,18.98,7.0,11.98,UPI
+ORD01052,2025-05-14,C0174,P004,Laptop Stand,Office,Brand4,Central,Marketplace,Corporate,5,44.99,0.05,213.7,105.0,108.7,Card
+ORD00630,2025-05-14,C0041,P004,Laptop Stand,Office,Brand4,Central,Retail Store,Consumer,8,44.99,0.0,359.92,168.0,191.92,Cash on Delivery
+ORD00063,2025-05-14,C0169,P003,USB-C Hub,Accessories,Brand3,West,Marketplace,Consumer,2,49.99,0.0,99.98,48.0,51.98,UPI
+ORD00201,2025-05-14,C0277,P004,Laptop Stand,Office,Brand4,West,Retail Store,Corporate,2,44.99,0.1,80.98,42.0,38.98,UPI
+ORD01360,2025-05-14,C0324,P006,Desk Lamp,Office,Brand1,North,Marketplace,Corporate,1,34.99,0.1,31.49,16.0,15.49,Cash on Delivery
+ORD01138,2025-05-14,C0165,P009,HD Webcam,Electronics,Brand4,North,Online,Small Business,4,64.99,0.0,259.96,124.0,135.96,Cash on Delivery
+ORD00628,2025-05-15,C0221,P008,Backpack,Lifestyle,Brand3,Central,Online,Corporate,3,59.99,0.0,179.97,84.0,95.97,Net Banking
+ORD01271,2025-05-15,C0360,P008,Backpack,Lifestyle,Brand3,West,Marketplace,Consumer,1,59.99,0.1,53.99,28.0,25.99,Card
+ORD00393,2025-05-15,C0200,P011,Monitor Arm,Office,Brand1,North,Marketplace,Corporate,1,84.99,0.0,84.99,39.0,45.99,UPI
+ORD00332,2025-05-16,C0245,P012,Phone Charger,Electronics,Brand2,North,Online,Corporate,4,17.99,0.15,61.17,28.0,33.17,Net Banking
+ORD01044,2025-05-16,C0195,P005,Notebook Set,Stationery,Brand5,East,Marketplace,Small Business,1,9.99,0.05,9.49,3.5,5.99,Card
+ORD00022,2025-05-16,C0334,P009,HD Webcam,Electronics,Brand4,West,Online,Consumer,3,64.99,0.0,194.97,93.0,101.97,Cash on Delivery
+ORD00909,2025-05-16,C0230,P006,Desk Lamp,Office,Brand1,East,Marketplace,Small Business,2,34.99,0.0,69.98,32.0,37.98,UPI
+ORD00068,2025-05-16,C0250,P008,Backpack,Lifestyle,Brand3,West,Marketplace,Small Business,1,59.99,0.1,53.99,28.0,25.99,Net Banking
+ORD01151,2025-05-16,C0399,P011,Monitor Arm,Office,Brand1,Central,Retail Store,Consumer,1,84.99,0.05,80.74,39.0,41.74,Card
+ORD00374,2025-05-17,C0002,P012,Phone Charger,Electronics,Brand2,West,Online,Corporate,2,17.99,0.15,30.58,14.0,16.58,UPI
+ORD00498,2025-05-17,C0103,P012,Phone Charger,Electronics,Brand2,West,Retail Store,Small Business,3,17.99,0.1,48.57,21.0,27.57,Card
+ORD01268,2025-05-17,C0138,P012,Phone Charger,Electronics,Brand2,Central,Retail Store,Corporate,1,17.99,0.2,14.39,7.0,7.39,UPI
+ORD00576,2025-05-17,C0247,P005,Notebook Set,Stationery,Brand5,East,Online,Corporate,1,9.99,0.0,9.99,3.5,6.49,Cash on Delivery
+ORD00770,2025-05-18,C0064,P012,Phone Charger,Electronics,Brand2,East,Online,Consumer,1,17.99,0.05,17.09,7.0,10.09,Card
+ORD00913,2025-05-18,C0027,P012,Phone Charger,Electronics,Brand2,North,Retail Store,Small Business,2,17.99,0.05,34.18,14.0,20.18,Net Banking
+ORD00379,2025-05-19,C0297,P009,HD Webcam,Electronics,Brand4,West,Retail Store,Corporate,5,64.99,0.15,276.21,155.0,121.21,Cash on Delivery
+ORD00634,2025-05-19,C0208,P005,Notebook Set,Stationery,Brand5,Central,Online,Corporate,4,9.99,0.0,39.96,14.0,25.96,Net Banking
+ORD01285,2025-05-20,C0065,P011,Monitor Arm,Office,Brand1,West,Online,Consumer,3,84.99,0.1,229.47,117.0,112.47,Net Banking
+ORD00758,2025-05-20,C0352,P008,Backpack,Lifestyle,Brand3,East,Online,Corporate,1,59.99,0.1,53.99,28.0,25.99,Card
+ORD00188,2025-05-20,C0028,P005,Notebook Set,Stationery,Brand5,North,Marketplace,Consumer,3,9.99,0.0,29.97,10.5,19.47,Card
+ORD01159,2025-05-21,C0032,P009,HD Webcam,Electronics,Brand4,West,Online,Small Business,4,64.99,0.0,259.96,124.0,135.96,UPI
+ORD01017,2025-05-21,C0041,P009,HD Webcam,Electronics,Brand4,Central,Online,Small Business,1,64.99,0.0,64.99,31.0,33.99,Net Banking
+ORD01468,2025-05-21,C0072,P003,USB-C Hub,Accessories,Brand3,South,Marketplace,Small Business,3,49.99,0.1,134.97,72.0,62.97,Card
+ORD00614,2025-05-21,C0383,P011,Monitor Arm,Office,Brand1,West,Marketplace,Small Business,1,84.99,0.2,67.99,39.0,28.99,UPI
+ORD01066,2025-05-22,C0364,P006,Desk Lamp,Office,Brand1,North,Marketplace,Consumer,10,34.99,0.0,349.9,160.0,189.9,Cash on Delivery
+ORD01385,2025-05-22,C0314,P005,Notebook Set,Stationery,Brand5,West,Marketplace,Small Business,3,9.99,0.0,29.97,10.5,19.47,Card
+ORD00094,2025-05-22,C0240,P001,Wireless Mouse,Accessories,Brand1,East,Online,Corporate,8,34.99,0.05,265.92,148.0,117.92,UPI
+ORD00809,2025-05-23,C0343,P004,Laptop Stand,Office,Brand4,South,Retail Store,Corporate,1,44.99,0.0,44.99,21.0,23.99,Net Banking
+ORD01173,2025-05-23,C0333,P011,Monitor Arm,Office,Brand1,South,Online,Small Business,2,84.99,0.0,169.98,78.0,91.98,Card
+ORD01283,2025-05-24,C0237,P010,Headphones,Electronics,Brand5,Central,Retail Store,Consumer,2,74.99,0.15,127.48,74.0,53.48,Cash on Delivery
+ORD00552,2025-05-24,C0261,P004,Laptop Stand,Office,Brand4,North,Retail Store,Consumer,1,44.99,0.05,42.74,21.0,21.74,Card
+ORD01352,2025-05-24,C0147,P005,Notebook Set,Stationery,Brand5,East,Online,Corporate,1,9.99,0.15,8.49,3.5,4.99,Cash on Delivery
+ORD01478,2025-05-24,C0103,P011,Monitor Arm,Office,Brand1,Central,Online,Small Business,1,84.99,0.15,72.24,39.0,33.24,Net Banking
+ORD01094,2025-05-24,C0352,P002,Mechanical Keyboard,Accessories,Brand2,West,Retail Store,Corporate,3,79.99,0.0,239.97,126.0,113.97,Net Banking
+ORD01320,2025-05-25,C0174,P009,HD Webcam,Electronics,Brand4,North,Online,Small Business,1,64.99,0.0,64.99,31.0,33.99,Cash on Delivery
+ORD01168,2025-05-26,C0109,P012,Phone Charger,Electronics,Brand2,East,Retail Store,Corporate,4,17.99,0.15,61.17,28.0,33.17,Card
+ORD00440,2025-05-26,C0173,P003,USB-C Hub,Accessories,Brand3,North,Marketplace,Consumer,4,49.99,0.15,169.97,96.0,73.97,Net Banking
+ORD01302,2025-05-27,C0196,P006,Desk Lamp,Office,Brand1,South,Online,Consumer,2,34.99,0.1,62.98,32.0,30.98,UPI
+ORD00027,2025-05-27,C0354,P004,Laptop Stand,Office,Brand4,North,Online,Consumer,2,44.99,0.2,71.98,42.0,29.98,Cash on Delivery
+ORD00957,2025-05-27,C0247,P011,Monitor Arm,Office,Brand1,East,Retail Store,Corporate,4,84.99,0.05,322.96,156.0,166.96,Cash on Delivery
+ORD00942,2025-05-28,C0063,P001,Wireless Mouse,Accessories,Brand1,Central,Marketplace,Consumer,8,34.99,0.1,251.93,148.0,103.93,Cash on Delivery
+ORD00585,2025-05-28,C0256,P002,Mechanical Keyboard,Accessories,Brand2,West,Marketplace,Small Business,4,79.99,0.15,271.97,168.0,103.97,Card
+ORD00164,2025-05-29,C0380,P007,Water Bottle,Lifestyle,Brand2,East,Online,Corporate,3,19.99,0.15,50.97,24.0,26.97,UPI
+ORD01131,2025-05-29,C0013,P012,Phone Charger,Electronics,Brand2,Central,Marketplace,Corporate,1,17.99,0.0,17.99,7.0,10.99,UPI
+ORD01340,2025-05-29,C0093,P012,Phone Charger,Electronics,Brand2,West,Retail Store,Corporate,4,17.99,0.1,64.76,28.0,36.76,Card
+ORD00687,2025-05-29,C0074,P004,Laptop Stand,Office,Brand4,Central,Marketplace,Consumer,5,44.99,0.1,202.46,105.0,97.46,Cash on Delivery
+ORD00373,2025-05-30,C0052,P008,Backpack,Lifestyle,Brand3,Central,Marketplace,Small Business,3,59.99,0.0,179.97,84.0,95.97,Net Banking
+ORD00163,2025-05-30,C0236,P003,USB-C Hub,Accessories,Brand3,West,Retail Store,Consumer,3,49.99,0.0,149.97,72.0,77.97,Cash on Delivery
+ORD01495,2025-05-30,C0166,P010,Headphones,Electronics,Brand5,North,Marketplace,Corporate,5,74.99,0.0,374.95,185.0,189.95,Card
+ORD00065,2025-05-30,C0353,P007,Water Bottle,Lifestyle,Brand2,West,Online,Consumer,4,19.99,0.0,79.96,32.0,47.96,Cash on Delivery
+ORD00962,2025-05-30,C0147,P003,USB-C Hub,Accessories,Brand3,West,Online,Small Business,1,49.99,0.1,44.99,24.0,20.99,Net Banking
+ORD00144,2025-05-30,C0323,P008,Backpack,Lifestyle,Brand3,East,Online,Corporate,1,59.99,0.15,50.99,28.0,22.99,Cash on Delivery
+ORD00907,2025-05-31,C0290,P005,Notebook Set,Stationery,Brand5,West,Retail Store,Corporate,3,9.99,0.15,25.47,10.5,14.97,Net Banking
+ORD00960,2025-05-31,C0318,P001,Wireless Mouse,Accessories,Brand1,South,Retail Store,Consumer,1,34.99,0.0,34.99,18.5,16.49,UPI
+ORD01252,2025-05-31,C0122,P001,Wireless Mouse,Accessories,Brand1,Central,Online,Corporate,2,34.99,0.1,62.98,37.0,25.98,UPI
+ORD00496,2025-05-31,C0100,P001,Wireless Mouse,Accessories,Brand1,East,Marketplace,Consumer,3,34.99,0.1,94.47,55.5,38.97,Cash on Delivery
+ORD01043,2025-06-01,C0087,P012,Phone Charger,Electronics,Brand2,North,Marketplace,Consumer,3,17.99,0.15,45.87,21.0,24.87,Net Banking
+ORD01191,2025-06-01,C0072,P009,HD Webcam,Electronics,Brand4,South,Retail Store,Consumer,1,64.99,0.0,64.99,31.0,33.99,Card
+ORD00572,2025-06-01,C0073,P008,Backpack,Lifestyle,Brand3,West,Retail Store,Corporate,2,59.99,0.1,107.98,56.0,51.98,Card
+ORD01309,2025-06-01,C0192,P010,Headphones,Electronics,Brand5,North,Retail Store,Consumer,2,74.99,0.0,149.98,74.0,75.98,Cash on Delivery
+ORD00248,2025-06-01,C0328,P005,Notebook Set,Stationery,Brand5,North,Online,Consumer,2,9.99,0.1,17.98,7.0,10.98,UPI
+ORD01485,2025-06-01,C0337,P009,HD Webcam,Electronics,Brand4,South,Marketplace,Corporate,2,64.99,0.0,129.98,62.0,67.98,Cash on Delivery
+ORD00732,2025-06-02,C0274,P001,Wireless Mouse,Accessories,Brand1,West,Online,Corporate,2,34.99,0.0,69.98,37.0,32.98,Cash on Delivery
+ORD00624,2025-06-02,C0141,P008,Backpack,Lifestyle,Brand3,South,Retail Store,Consumer,1,59.99,0.0,59.99,28.0,31.99,UPI
+ORD00165,2025-06-02,C0187,P007,Water Bottle,Lifestyle,Brand2,South,Marketplace,Consumer,2,19.99,0.05,37.98,16.0,21.98,UPI
+ORD00972,2025-06-02,C0079,P002,Mechanical Keyboard,Accessories,Brand2,East,Online,Small Business,3,79.99,0.0,239.97,126.0,113.97,Card
+ORD00425,2025-06-02,C0316,P005,Notebook Set,Stationery,Brand5,West,Marketplace,Consumer,2,9.99,0.0,19.98,7.0,12.98,Net Banking
+ORD00464,2025-06-02,C0289,P010,Headphones,Electronics,Brand5,Central,Retail Store,Consumer,5,74.99,0.1,337.45,185.0,152.45,UPI
+ORD01480,2025-06-02,C0390,P006,Desk Lamp,Office,Brand1,West,Online,Consumer,5,34.99,0.0,174.95,80.0,94.95,UPI
+ORD00929,2025-06-02,C0115,P010,Headphones,Electronics,Brand5,West,Retail Store,Small Business,1,74.99,0.05,71.24,37.0,34.24,Cash on Delivery
+ORD01079,2025-06-02,C0157,P012,Phone Charger,Electronics,Brand2,East,Marketplace,Consumer,5,17.99,0.1,80.95,35.0,45.95,Cash on Delivery
+ORD00275,2025-06-02,C0238,P010,Headphones,Electronics,Brand5,East,Marketplace,Consumer,1,74.99,0.0,74.99,37.0,37.99,Card
+ORD01225,2025-06-02,C0216,P010,Headphones,Electronics,Brand5,North,Marketplace,Corporate,1,74.99,0.05,71.24,37.0,34.24,Net Banking
+ORD01185,2025-06-03,C0301,P007,Water Bottle,Lifestyle,Brand2,East,Retail Store,Small Business,3,19.99,0.1,53.97,24.0,29.97,Card
+ORD01374,2025-06-03,C0365,P003,USB-C Hub,Accessories,Brand3,West,Marketplace,Small Business,10,49.99,0.2,399.92,240.0,159.92,UPI
+ORD00777,2025-06-04,C0265,P003,USB-C Hub,Accessories,Brand3,East,Online,Consumer,3,49.99,0.0,149.97,72.0,77.97,Cash on Delivery
+ORD01059,2025-06-04,C0181,P001,Wireless Mouse,Accessories,Brand1,West,Marketplace,Small Business,1,34.99,0.0,34.99,18.5,16.49,UPI
+ORD00500,2025-06-05,C0287,P004,Laptop Stand,Office,Brand4,West,Online,Small Business,1,44.99,0.15,38.24,21.0,17.24,Card
+ORD01333,2025-06-05,C0371,P004,Laptop Stand,Office,Brand4,South,Marketplace,Small Business,5,44.99,0.1,202.46,105.0,97.46,Net Banking
+ORD01437,2025-06-05,C0196,P010,Headphones,Electronics,Brand5,North,Online,Corporate,3,74.99,0.1,202.47,111.0,91.47,Net Banking
+ORD00547,2025-06-06,C0024,P006,Desk Lamp,Office,Brand1,South,Retail Store,Consumer,8,34.99,0.0,279.92,128.0,151.92,Net Banking
+ORD00954,2025-06-06,C0325,P006,Desk Lamp,Office,Brand1,North,Marketplace,Small Business,2,34.99,0.1,62.98,32.0,30.98,Card
+ORD01153,2025-06-07,C0011,P012,Phone Charger,Electronics,Brand2,Central,Marketplace,Corporate,1,17.99,0.0,17.99,7.0,10.99,UPI
+ORD00473,2025-06-07,C0311,P009,HD Webcam,Electronics,Brand4,Central,Online,Corporate,3,64.99,0.05,185.22,93.0,92.22,Cash on Delivery
+ORD01496,2025-06-07,C0066,P008,Backpack,Lifestyle,Brand3,North,Online,Small Business,8,59.99,0.1,431.93,224.0,207.93,Card
+ORD00795,2025-06-07,C0246,P009,HD Webcam,Electronics,Brand4,South,Retail Store,Small Business,2,64.99,0.2,103.98,62.0,41.98,UPI
+ORD00238,2025-06-07,C0017,P002,Mechanical Keyboard,Accessories,Brand2,North,Marketplace,Small Business,1,79.99,0.1,71.99,42.0,29.99,Card
+ORD00994,2025-06-07,C0249,P008,Backpack,Lifestyle,Brand3,South,Online,Corporate,4,59.99,0.0,239.96,112.0,127.96,Net Banking
+ORD01100,2025-06-08,C0062,P005,Notebook Set,Stationery,Brand5,North,Marketplace,Small Business,3,9.99,0.05,28.47,10.5,17.97,Cash on Delivery
+ORD00435,2025-06-08,C0254,P002,Mechanical Keyboard,Accessories,Brand2,West,Online,Corporate,1,79.99,0.2,63.99,42.0,21.99,Card
+ORD00633,2025-06-08,C0397,P007,Water Bottle,Lifestyle,Brand2,West,Retail Store,Corporate,3,19.99,0.2,47.98,24.0,23.98,Net Banking
+ORD00407,2025-06-08,C0232,P004,Laptop Stand,Office,Brand4,South,Online,Corporate,4,44.99,0.05,170.96,84.0,86.96,UPI
+ORD00155,2025-06-08,C0073,P002,Mechanical Keyboard,Accessories,Brand2,Central,Online,Consumer,1,79.99,0.05,75.99,42.0,33.99,Net Banking
+ORD00005,2025-06-08,C0159,P008,Backpack,Lifestyle,Brand3,South,Online,Small Business,1,59.99,0.0,59.99,28.0,31.99,Card
+ORD00354,2025-06-08,C0219,P002,Mechanical Keyboard,Accessories,Brand2,North,Marketplace,Consumer,5,79.99,0.15,339.96,210.0,129.96,Cash on Delivery
+ORD00091,2025-06-08,C0154,P009,HD Webcam,Electronics,Brand4,North,Retail Store,Corporate,2,64.99,0.05,123.48,62.0,61.48,Net Banking
+ORD01444,2025-06-08,C0346,P003,USB-C Hub,Accessories,Brand3,South,Online,Small Business,1,49.99,0.0,49.99,24.0,25.99,UPI
+ORD00621,2025-06-08,C0079,P010,Headphones,Electronics,Brand5,North,Marketplace,Small Business,1,74.99,0.0,74.99,37.0,37.99,Net Banking
+ORD00082,2025-06-09,C0256,P003,USB-C Hub,Accessories,Brand3,South,Online,Small Business,4,49.99,0.15,169.97,96.0,73.97,Net Banking
+ORD00140,2025-06-09,C0155,P004,Laptop Stand,Office,Brand4,South,Online,Small Business,1,44.99,0.0,44.99,21.0,23.99,Card
+ORD01039,2025-06-09,C0314,P007,Water Bottle,Lifestyle,Brand2,East,Marketplace,Small Business,2,19.99,0.0,39.98,16.0,23.98,Card
+ORD00756,2025-06-09,C0203,P009,HD Webcam,Electronics,Brand4,West,Retail Store,Small Business,5,64.99,0.1,292.45,155.0,137.45,UPI
+ORD00004,2025-06-10,C0299,P004,Laptop Stand,Office,Brand4,East,Online,Consumer,5,44.99,0.0,224.95,105.0,119.95,Cash on Delivery
+ORD00298,2025-06-10,C0260,P003,USB-C Hub,Accessories,Brand3,West,Online,Consumer,1,49.99,0.0,49.99,24.0,25.99,Cash on Delivery
+ORD01220,2025-06-10,C0252,P002,Mechanical Keyboard,Accessories,Brand2,North,Online,Small Business,2,79.99,0.0,159.98,84.0,75.98,Card
+ORD00121,2025-06-10,C0201,P004,Laptop Stand,Office,Brand4,West,Online,Corporate,1,44.99,0.1,40.49,21.0,19.49,Cash on Delivery
+ORD01418,2025-06-10,C0260,P012,Phone Charger,Electronics,Brand2,East,Marketplace,Consumer,4,17.99,0.2,57.57,28.0,29.57,UPI
+ORD00800,2025-06-11,C0223,P011,Monitor Arm,Office,Brand1,West,Marketplace,Corporate,3,84.99,0.1,229.47,117.0,112.47,Cash on Delivery
+ORD00285,2025-06-11,C0191,P009,HD Webcam,Electronics,Brand4,North,Marketplace,Consumer,1,64.99,0.0,64.99,31.0,33.99,Card
+ORD00935,2025-06-11,C0036,P006,Desk Lamp,Office,Brand1,East,Marketplace,Corporate,3,34.99,0.05,99.72,48.0,51.72,UPI
+ORD00030,2025-06-11,C0192,P012,Phone Charger,Electronics,Brand2,West,Marketplace,Consumer,5,17.99,0.1,80.95,35.0,45.95,Cash on Delivery
+ORD01293,2025-06-11,C0334,P009,HD Webcam,Electronics,Brand4,Central,Online,Corporate,1,64.99,0.0,64.99,31.0,33.99,Card
+ORD01263,2025-06-12,C0337,P005,Notebook Set,Stationery,Brand5,East,Retail Store,Corporate,1,9.99,0.0,9.99,3.5,6.49,UPI
+ORD00186,2025-06-12,C0331,P007,Water Bottle,Lifestyle,Brand2,North,Marketplace,Consumer,1,19.99,0.05,18.99,8.0,10.99,Cash on Delivery
+ORD00923,2025-06-12,C0053,P002,Mechanical Keyboard,Accessories,Brand2,East,Marketplace,Small Business,1,79.99,0.15,67.99,42.0,25.99,Card
+ORD00689,2025-06-12,C0367,P006,Desk Lamp,Office,Brand1,South,Online,Small Business,2,34.99,0.0,69.98,32.0,37.98,UPI
+ORD00047,2025-06-12,C0039,P009,HD Webcam,Electronics,Brand4,South,Retail Store,Corporate,2,64.99,0.15,110.48,62.0,48.48,Net Banking
+ORD00869,2025-06-12,C0303,P002,Mechanical Keyboard,Accessories,Brand2,South,Retail Store,Corporate,2,79.99,0.0,159.98,84.0,75.98,Cash on Delivery
+ORD00267,2025-06-13,C0375,P007,Water Bottle,Lifestyle,Brand2,Central,Marketplace,Corporate,1,19.99,0.0,19.99,8.0,11.99,Net Banking
+ORD01092,2025-06-13,C0085,P005,Notebook Set,Stationery,Brand5,East,Retail Store,Small Business,1,9.99,0.1,8.99,3.5,5.49,Cash on Delivery
+ORD01473,2025-06-13,C0166,P008,Backpack,Lifestyle,Brand3,East,Marketplace,Corporate,8,59.99,0.0,479.92,224.0,255.92,Card
+ORD00883,2025-06-13,C0259,P012,Phone Charger,Electronics,Brand2,North,Retail Store,Corporate,1,17.99,0.1,16.19,7.0,9.19,Cash on Delivery
+ORD01319,2025-06-13,C0256,P002,Mechanical Keyboard,Accessories,Brand2,North,Marketplace,Consumer,3,79.99,0.1,215.97,126.0,89.97,UPI
+ORD00219,2025-06-13,C0091,P005,Notebook Set,Stationery,Brand5,South,Online,Corporate,1,9.99,0.0,9.99,3.5,6.49,Cash on Delivery
+ORD01184,2025-06-13,C0014,P010,Headphones,Electronics,Brand5,West,Online,Small Business,2,74.99,0.05,142.48,74.0,68.48,Cash on Delivery
+ORD00214,2025-06-14,C0110,P009,HD Webcam,Electronics,Brand4,East,Marketplace,Consumer,2,64.99,0.15,110.48,62.0,48.48,Card
+ORD00020,2025-06-14,C0376,P006,Desk Lamp,Office,Brand1,West,Online,Consumer,1,34.99,0.05,33.24,16.0,17.24,Card
+ORD00031,2025-06-14,C0098,P002,Mechanical Keyboard,Accessories,Brand2,Central,Online,Consumer,2,79.99,0.05,151.98,84.0,67.98,Cash on Delivery
+ORD01331,2025-06-14,C0338,P012,Phone Charger,Electronics,Brand2,North,Retail Store,Consumer,4,17.99,0.0,71.96,28.0,43.96,Card
+ORD01057,2025-06-14,C0119,P010,Headphones,Electronics,Brand5,Central,Retail Store,Corporate,2,74.99,0.0,149.98,74.0,75.98,Cash on Delivery
+ORD01373,2025-06-14,C0108,P010,Headphones,Electronics,Brand5,South,Retail Store,Corporate,2,74.99,0.05,142.48,74.0,68.48,Card
+ORD01368,2025-06-15,C0089,P002,Mechanical Keyboard,Accessories,Brand2,East,Online,Consumer,2,79.99,0.0,159.98,84.0,75.98,Cash on Delivery
+ORD00833,2025-06-15,C0018,P004,Laptop Stand,Office,Brand4,East,Retail Store,Consumer,2,44.99,0.1,80.98,42.0,38.98,Net Banking
+ORD00506,2025-06-15,C0273,P002,Mechanical Keyboard,Accessories,Brand2,South,Retail Store,Small Business,4,79.99,0.1,287.96,168.0,119.96,Net Banking
+ORD00792,2025-06-15,C0023,P004,Laptop Stand,Office,Brand4,Central,Online,Small Business,1,44.99,0.0,44.99,21.0,23.99,Card
+ORD00537,2025-06-16,C0221,P008,Backpack,Lifestyle,Brand3,South,Online,Consumer,5,59.99,0.0,299.95,140.0,159.95,UPI
+ORD00205,2025-06-16,C0306,P012,Phone Charger,Electronics,Brand2,North,Online,Consumer,1,17.99,0.15,15.29,7.0,8.29,Cash on Delivery
+ORD00871,2025-06-16,C0051,P001,Wireless Mouse,Accessories,Brand1,Central,Retail Store,Consumer,2,34.99,0.0,69.98,37.0,32.98,Card
+ORD01458,2025-06-16,C0231,P006,Desk Lamp,Office,Brand1,East,Marketplace,Consumer,1,34.99,0.1,31.49,16.0,15.49,Net Banking
+ORD00222,2025-06-16,C0354,P009,HD Webcam,Electronics,Brand4,West,Online,Corporate,2,64.99,0.05,123.48,62.0,61.48,Cash on Delivery
+ORD00114,2025-06-17,C0062,P009,HD Webcam,Electronics,Brand4,East,Online,Small Business,3,64.99,0.0,194.97,93.0,101.97,Card
+ORD00335,2025-06-17,C0159,P005,Notebook Set,Stationery,Brand5,West,Retail Store,Small Business,3,9.99,0.0,29.97,10.5,19.47,Net Banking
+ORD00798,2025-06-17,C0314,P006,Desk Lamp,Office,Brand1,Central,Online,Corporate,2,34.99,0.15,59.48,32.0,27.48,UPI
+ORD00916,2025-06-17,C0335,P006,Desk Lamp,Office,Brand1,West,Retail Store,Consumer,3,34.99,0.0,104.97,48.0,56.97,UPI
+ORD00905,2025-06-17,C0025,P005,Notebook Set,Stationery,Brand5,North,Marketplace,Consumer,1,9.99,0.15,8.49,3.5,4.99,Net Banking
+ORD00073,2025-06-18,C0164,P009,HD Webcam,Electronics,Brand4,East,Marketplace,Small Business,3,64.99,0.0,194.97,93.0,101.97,Net Banking
+ORD00612,2025-06-18,C0321,P009,HD Webcam,Electronics,Brand4,North,Online,Small Business,1,64.99,0.0,64.99,31.0,33.99,Net Banking
+ORD00647,2025-06-18,C0303,P003,USB-C Hub,Accessories,Brand3,North,Retail Store,Small Business,2,49.99,0.15,84.98,48.0,36.98,Net Banking
+ORD00176,2025-06-18,C0306,P012,Phone Charger,Electronics,Brand2,North,Marketplace,Consumer,1,17.99,0.0,17.99,7.0,10.99,Net Banking
+ORD00485,2025-06-18,C0025,P008,Backpack,Lifestyle,Brand3,West,Online,Consumer,1,59.99,0.0,59.99,28.0,31.99,Cash on Delivery
+ORD00939,2025-06-18,C0269,P011,Monitor Arm,Office,Brand1,Central,Marketplace,Corporate,1,84.99,0.0,84.99,39.0,45.99,Cash on Delivery
+ORD01213,2025-06-18,C0107,P012,Phone Charger,Electronics,Brand2,South,Marketplace,Small Business,3,17.99,0.05,51.27,21.0,30.27,Card
+ORD01248,2025-06-19,C0234,P010,Headphones,Electronics,Brand5,West,Marketplace,Small Business,3,74.99,0.05,213.72,111.0,102.72,Cash on Delivery
+ORD00231,2025-06-19,C0058,P010,Headphones,Electronics,Brand5,South,Online,Consumer,2,74.99,0.1,134.98,74.0,60.98,Cash on Delivery
+ORD00474,2025-06-20,C0258,P005,Notebook Set,Stationery,Brand5,West,Marketplace,Small Business,1,9.99,0.0,9.99,3.5,6.49,Net Banking
+ORD00710,2025-06-20,C0189,P002,Mechanical Keyboard,Accessories,Brand2,West,Marketplace,Small Business,1,79.99,0.1,71.99,42.0,29.99,UPI
+ORD01075,2025-06-20,C0348,P010,Headphones,Electronics,Brand5,South,Online,Small Business,2,74.99,0.1,134.98,74.0,60.98,Net Banking
+ORD01499,2025-06-20,C0115,P006,Desk Lamp,Office,Brand1,South,Online,Corporate,8,34.99,0.2,223.94,128.0,95.94,UPI
+ORD00054,2025-06-20,C0213,P008,Backpack,Lifestyle,Brand3,West,Online,Small Business,4,59.99,0.0,239.96,112.0,127.96,Card
+ORD00277,2025-06-20,C0345,P004,Laptop Stand,Office,Brand4,South,Retail Store,Corporate,1,44.99,0.1,40.49,21.0,19.49,Card
+ORD01431,2025-06-21,C0310,P003,USB-C Hub,Accessories,Brand3,South,Online,Consumer,1,49.99,0.0,49.99,24.0,25.99,Card
+ORD00124,2025-06-21,C0338,P001,Wireless Mouse,Accessories,Brand1,North,Marketplace,Consumer,1,34.99,0.05,33.24,18.5,14.74,UPI
+ORD00367,2025-06-21,C0119,P002,Mechanical Keyboard,Accessories,Brand2,North,Retail Store,Consumer,3,79.99,0.15,203.97,126.0,77.97,Card
+ORD01102,2025-06-21,C0267,P003,USB-C Hub,Accessories,Brand3,North,Marketplace,Corporate,3,49.99,0.05,142.47,72.0,70.47,Net Banking
+ORD00070,2025-06-21,C0089,P012,Phone Charger,Electronics,Brand2,West,Online,Corporate,2,17.99,0.1,32.38,14.0,18.38,Cash on Delivery
+ORD00109,2025-06-22,C0258,P003,USB-C Hub,Accessories,Brand3,Central,Retail Store,Consumer,1,49.99,0.1,44.99,24.0,20.99,UPI
+ORD00290,2025-06-22,C0400,P010,Headphones,Electronics,Brand5,East,Retail Store,Small Business,2,74.99,0.0,149.98,74.0,75.98,Card
+ORD00076,2025-06-23,C0173,P004,Laptop Stand,Office,Brand4,West,Online,Consumer,4,44.99,0.1,161.96,84.0,77.96,Net Banking
+ORD00519,2025-06-23,C0227,P009,HD Webcam,Electronics,Brand4,East,Online,Consumer,3,64.99,0.05,185.22,93.0,92.22,Card
+ORD00974,2025-06-23,C0285,P003,USB-C Hub,Accessories,Brand3,South,Online,Small Business,1,49.99,0.0,49.99,24.0,25.99,Cash on Delivery
+ORD01420,2025-06-23,C0144,P005,Notebook Set,Stationery,Brand5,South,Marketplace,Small Business,1,9.99,0.0,9.99,3.5,6.49,Net Banking
+ORD00944,2025-06-23,C0359,P003,USB-C Hub,Accessories,Brand3,North,Online,Corporate,3,49.99,0.0,149.97,72.0,77.97,Cash on Delivery
+ORD00709,2025-06-23,C0169,P003,USB-C Hub,Accessories,Brand3,Central,Marketplace,Corporate,1,49.99,0.05,47.49,24.0,23.49,Card
+ORD01202,2025-06-24,C0192,P010,Headphones,Electronics,Brand5,Central,Marketplace,Corporate,4,74.99,0.1,269.96,148.0,121.96,Cash on Delivery
+ORD00768,2025-06-24,C0297,P009,HD Webcam,Electronics,Brand4,West,Online,Corporate,1,64.99,0.2,51.99,31.0,20.99,Card
+ORD00785,2025-06-24,C0045,P009,HD Webcam,Electronics,Brand4,North,Marketplace,Corporate,2,64.99,0.0,129.98,62.0,67.98,Card
+ORD00973,2025-06-24,C0219,P005,Notebook Set,Stationery,Brand5,West,Retail Store,Consumer,1,9.99,0.05,9.49,3.5,5.99,Card
+ORD00622,2025-06-24,C0324,P012,Phone Charger,Electronics,Brand2,North,Retail Store,Corporate,2,17.99,0.05,34.18,14.0,20.18,Net Banking
+ORD00644,2025-06-25,C0262,P008,Backpack,Lifestyle,Brand3,West,Online,Small Business,2,59.99,0.05,113.98,56.0,57.98,Cash on Delivery
+ORD01101,2025-06-25,C0370,P011,Monitor Arm,Office,Brand1,East,Retail Store,Consumer,1,84.99,0.0,84.99,39.0,45.99,UPI
+ORD01146,2025-06-26,C0268,P001,Wireless Mouse,Accessories,Brand1,Central,Retail Store,Consumer,2,34.99,0.05,66.48,37.0,29.48,Net Banking
+ORD00276,2025-06-26,C0212,P002,Mechanical Keyboard,Accessories,Brand2,Central,Online,Consumer,3,79.99,0.05,227.97,126.0,101.97,Cash on Delivery
+ORD00282,2025-06-27,C0029,P005,Notebook Set,Stationery,Brand5,North,Marketplace,Consumer,8,9.99,0.05,75.92,28.0,47.92,Cash on Delivery
+ORD01031,2025-06-27,C0262,P011,Monitor Arm,Office,Brand1,North,Marketplace,Consumer,1,84.99,0.2,67.99,39.0,28.99,Card
+ORD00444,2025-06-28,C0245,P001,Wireless Mouse,Accessories,Brand1,South,Marketplace,Corporate,1,34.99,0.1,31.49,18.5,12.99,Cash on Delivery
+ORD00651,2025-06-28,C0228,P004,Laptop Stand,Office,Brand4,North,Online,Consumer,2,44.99,0.0,89.98,42.0,47.98,UPI
+ORD01244,2025-06-28,C0308,P012,Phone Charger,Electronics,Brand2,West,Retail Store,Consumer,3,17.99,0.0,53.97,21.0,32.97,UPI
+ORD01492,2025-06-28,C0385,P008,Backpack,Lifestyle,Brand3,West,Marketplace,Corporate,2,59.99,0.2,95.98,56.0,39.98,Net Banking
+ORD00729,2025-06-28,C0302,P004,Laptop Stand,Office,Brand4,South,Marketplace,Small Business,2,44.99,0.0,89.98,42.0,47.98,Net Banking
+ORD01116,2025-06-28,C0261,P009,HD Webcam,Electronics,Brand4,North,Marketplace,Consumer,1,64.99,0.0,64.99,31.0,33.99,UPI
+ORD00563,2025-06-29,C0073,P002,Mechanical Keyboard,Accessories,Brand2,South,Marketplace,Small Business,5,79.99,0.05,379.95,210.0,169.95,Card
+ORD00284,2025-06-29,C0020,P012,Phone Charger,Electronics,Brand2,West,Retail Store,Small Business,3,17.99,0.0,53.97,21.0,32.97,Net Banking
+ORD00718,2025-06-29,C0322,P012,Phone Charger,Electronics,Brand2,West,Retail Store,Consumer,1,17.99,0.1,16.19,7.0,9.19,UPI
+ORD01477,2025-06-29,C0302,P006,Desk Lamp,Office,Brand1,West,Retail Store,Small Business,1,34.99,0.0,34.99,16.0,18.99,Cash on Delivery
+ORD00235,2025-06-29,C0220,P011,Monitor Arm,Office,Brand1,West,Marketplace,Consumer,8,84.99,0.0,679.92,312.0,367.92,Card
+ORD00252,2025-06-30,C0097,P011,Monitor Arm,Office,Brand1,Central,Marketplace,Small Business,1,84.99,0.05,80.74,39.0,41.74,Net Banking
+ORD01353,2025-06-30,C0011,P002,Mechanical Keyboard,Accessories,Brand2,North,Retail Store,Corporate,2,79.99,0.0,159.98,84.0,75.98,Net Banking
+ORD01018,2025-06-30,C0251,P007,Water Bottle,Lifestyle,Brand2,North,Marketplace,Consumer,2,19.99,0.0,39.98,16.0,23.98,Card
+ORD00203,2025-06-30,C0364,P009,HD Webcam,Electronics,Brand4,Central,Retail Store,Small Business,8,64.99,0.1,467.93,248.0,219.93,Card
+ORD01120,2025-06-30,C0069,P012,Phone Charger,Electronics,Brand2,North,Retail Store,Corporate,1,17.99,0.05,17.09,7.0,10.09,Net Banking
+ORD00185,2025-06-30,C0333,P005,Notebook Set,Stationery,Brand5,East,Online,Small Business,2,9.99,0.05,18.98,7.0,11.98,UPI
+ORD01356,2025-07-01,C0282,P001,Wireless Mouse,Accessories,Brand1,North,Marketplace,Consumer,2,34.99,0.05,66.48,37.0,29.48,Cash on Delivery
+ORD00055,2025-07-01,C0044,P006,Desk Lamp,Office,Brand1,West,Retail Store,Corporate,8,34.99,0.1,251.93,128.0,123.93,Cash on Delivery
+ORD00183,2025-07-01,C0382,P001,Wireless Mouse,Accessories,Brand1,North,Online,Small Business,5,34.99,0.0,174.95,92.5,82.45,Net Banking
+ORD01162,2025-07-02,C0170,P010,Headphones,Electronics,Brand5,South,Online,Consumer,2,74.99,0.0,149.98,74.0,75.98,Cash on Delivery
+ORD00405,2025-07-02,C0131,P004,Laptop Stand,Office,Brand4,North,Marketplace,Small Business,1,44.99,0.0,44.99,21.0,23.99,Cash on Delivery
+ORD00406,2025-07-02,C0284,P003,USB-C Hub,Accessories,Brand3,South,Marketplace,Corporate,4,49.99,0.1,179.96,96.0,83.96,UPI
+ORD00453,2025-07-02,C0244,P001,Wireless Mouse,Accessories,Brand1,South,Marketplace,Small Business,3,34.99,0.1,94.47,55.5,38.97,Cash on Delivery
+ORD00180,2025-07-02,C0130,P007,Water Bottle,Lifestyle,Brand2,South,Retail Store,Small Business,2,19.99,0.05,37.98,16.0,21.98,Cash on Delivery
+ORD00021,2025-07-02,C0252,P011,Monitor Arm,Office,Brand1,Central,Marketplace,Small Business,1,84.99,0.0,84.99,39.0,45.99,Card
+ORD01053,2025-07-03,C0249,P003,USB-C Hub,Accessories,Brand3,East,Marketplace,Corporate,2,49.99,0.0,99.98,48.0,51.98,Card
+ORD01379,2025-07-03,C0370,P011,Monitor Arm,Office,Brand1,West,Online,Small Business,2,84.99,0.05,161.48,78.0,83.48,Cash on Delivery
+ORD00667,2025-07-03,C0037,P004,Laptop Stand,Office,Brand4,West,Retail Store,Consumer,2,44.99,0.15,76.48,42.0,34.48,Net Banking
+ORD01091,2025-07-03,C0045,P001,Wireless Mouse,Accessories,Brand1,South,Retail Store,Small Business,3,34.99,0.2,83.98,55.5,28.48,Card
+ORD01008,2025-07-03,C0183,P008,Backpack,Lifestyle,Brand3,Central,Marketplace,Small Business,1,59.99,0.0,59.99,28.0,31.99,Cash on Delivery
+ORD01152,2025-07-04,C0183,P011,Monitor Arm,Office,Brand1,East,Retail Store,Consumer,3,84.99,0.15,216.72,117.0,99.72,Cash on Delivery
+ORD00115,2025-07-04,C0217,P001,Wireless Mouse,Accessories,Brand1,East,Online,Consumer,2,34.99,0.05,66.48,37.0,29.48,UPI
+ORD00876,2025-07-04,C0082,P012,Phone Charger,Electronics,Brand2,North,Online,Small Business,8,17.99,0.0,143.92,56.0,87.92,Cash on Delivery
+ORD00159,2025-07-04,C0103,P011,Monitor Arm,Office,Brand1,East,Marketplace,Corporate,2,84.99,0.15,144.48,78.0,66.48,Cash on Delivery
+ORD00420,2025-07-04,C0275,P007,Water Bottle,Lifestyle,Brand2,East,Retail Store,Consumer,2,19.99,0.2,31.98,16.0,15.98,UPI
+ORD00556,2025-07-04,C0182,P005,Notebook Set,Stationery,Brand5,West,Marketplace,Consumer,1,9.99,0.0,9.99,3.5,6.49,UPI
+ORD00629,2025-07-04,C0151,P001,Wireless Mouse,Accessories,Brand1,Central,Online,Corporate,1,34.99,0.1,31.49,18.5,12.99,Cash on Delivery
+ORD00897,2025-07-05,C0166,P012,Phone Charger,Electronics,Brand2,Central,Retail Store,Corporate,2,17.99,0.0,35.98,14.0,21.98,UPI
+ORD01241,2025-07-05,C0158,P003,USB-C Hub,Accessories,Brand3,West,Marketplace,Consumer,4,49.99,0.15,169.97,96.0,73.97,Cash on Delivery
+ORD01051,2025-07-05,C0063,P008,Backpack,Lifestyle,Brand3,South,Online,Small Business,1,59.99,0.05,56.99,28.0,28.99,UPI
+ORD00445,2025-07-05,C0361,P005,Notebook Set,Stationery,Brand5,East,Marketplace,Small Business,2,9.99,0.15,16.98,7.0,9.98,UPI
+ORD01490,2025-07-05,C0009,P006,Desk Lamp,Office,Brand1,West,Retail Store,Corporate,10,34.99,0.0,349.9,160.0,189.9,UPI
+ORD01217,2025-07-05,C0118,P006,Desk Lamp,Office,Brand1,East,Marketplace,Consumer,1,34.99,0.2,27.99,16.0,11.99,Net Banking
+ORD00940,2025-07-05,C0353,P001,Wireless Mouse,Accessories,Brand1,East,Marketplace,Consumer,3,34.99,0.0,104.97,55.5,49.47,UPI
+ORD00608,2025-07-07,C0014,P002,Mechanical Keyboard,Accessories,Brand2,West,Online,Small Business,3,79.99,0.1,215.97,126.0,89.97,Card
+ORD01442,2025-07-07,C0308,P012,Phone Charger,Electronics,Brand2,West,Marketplace,Corporate,1,17.99,0.2,14.39,7.0,7.39,Net Banking
+ORD01000,2025-07-07,C0151,P012,Phone Charger,Electronics,Brand2,North,Marketplace,Small Business,2,17.99,0.1,32.38,14.0,18.38,Cash on Delivery
+ORD00017,2025-07-07,C0396,P006,Desk Lamp,Office,Brand1,North,Marketplace,Consumer,2,34.99,0.15,59.48,32.0,27.48,Card
+ORD00344,2025-07-07,C0179,P011,Monitor Arm,Office,Brand1,North,Retail Store,Consumer,3,84.99,0.2,203.98,117.0,86.98,Net Banking
+ORD01296,2025-07-07,C0172,P011,Monitor Arm,Office,Brand1,East,Online,Consumer,1,84.99,0.05,80.74,39.0,41.74,Cash on Delivery
+ORD01207,2025-07-08,C0020,P009,HD Webcam,Electronics,Brand4,Central,Marketplace,Consumer,5,64.99,0.0,324.95,155.0,169.95,UPI
+ORD01460,2025-07-08,C0063,P006,Desk Lamp,Office,Brand1,Central,Online,Consumer,1,34.99,0.05,33.24,16.0,17.24,Cash on Delivery
+ORD01165,2025-07-08,C0116,P003,USB-C Hub,Accessories,Brand3,East,Online,Small Business,4,49.99,0.0,199.96,96.0,103.96,UPI
+ORD00717,2025-07-08,C0310,P006,Desk Lamp,Office,Brand1,North,Marketplace,Small Business,1,34.99,0.1,31.49,16.0,15.49,Net Banking
+ORD00549,2025-07-08,C0076,P010,Headphones,Electronics,Brand5,East,Online,Consumer,2,74.99,0.0,149.98,74.0,75.98,Net Banking
+ORD00803,2025-07-08,C0170,P007,Water Bottle,Lifestyle,Brand2,West,Marketplace,Corporate,4,19.99,0.0,79.96,32.0,47.96,UPI
+ORD01015,2025-07-09,C0382,P002,Mechanical Keyboard,Accessories,Brand2,Central,Online,Small Business,2,79.99,0.0,159.98,84.0,75.98,Cash on Delivery
+ORD01010,2025-07-09,C0182,P002,Mechanical Keyboard,Accessories,Brand2,Central,Marketplace,Corporate,1,79.99,0.1,71.99,42.0,29.99,Net Banking
+ORD00701,2025-07-09,C0181,P005,Notebook Set,Stationery,Brand5,North,Marketplace,Consumer,4,9.99,0.1,35.96,14.0,21.96,Net Banking
+ORD00366,2025-07-09,C0399,P005,Notebook Set,Stationery,Brand5,East,Retail Store,Consumer,1,9.99,0.15,8.49,3.5,4.99,Net Banking
+ORD00449,2025-07-10,C0029,P001,Wireless Mouse,Accessories,Brand1,East,Marketplace,Corporate,3,34.99,0.0,104.97,55.5,49.47,Net Banking
+ORD00712,2025-07-10,C0311,P010,Headphones,Electronics,Brand5,West,Retail Store,Corporate,10,74.99,0.05,712.4,370.0,342.4,UPI
+ORD00893,2025-07-10,C0249,P008,Backpack,Lifestyle,Brand3,North,Retail Store,Consumer,1,59.99,0.2,47.99,28.0,19.99,UPI
+ORD00679,2025-07-10,C0190,P008,Backpack,Lifestyle,Brand3,West,Retail Store,Consumer,3,59.99,0.0,179.97,84.0,95.97,Card
+ORD00296,2025-07-10,C0088,P003,USB-C Hub,Accessories,Brand3,North,Online,Corporate,4,49.99,0.1,179.96,96.0,83.96,UPI
+ORD01195,2025-07-11,C0168,P012,Phone Charger,Electronics,Brand2,East,Marketplace,Consumer,2,17.99,0.0,35.98,14.0,21.98,Cash on Delivery
+ORD00578,2025-07-11,C0237,P006,Desk Lamp,Office,Brand1,East,Marketplace,Small Business,3,34.99,0.1,94.47,48.0,46.47,UPI
+ORD01074,2025-07-11,C0162,P005,Notebook Set,Stationery,Brand5,North,Marketplace,Consumer,1,9.99,0.05,9.49,3.5,5.99,Net Banking
+ORD01311,2025-07-11,C0260,P007,Water Bottle,Lifestyle,Brand2,South,Retail Store,Corporate,5,19.99,0.0,99.95,40.0,59.95,Card
+ORD00997,2025-07-12,C0250,P010,Headphones,Electronics,Brand5,West,Marketplace,Small Business,4,74.99,0.0,299.96,148.0,151.96,Net Banking
+ORD00011,2025-07-12,C0364,P005,Notebook Set,Stationery,Brand5,West,Online,Consumer,2,9.99,0.0,19.98,7.0,12.98,Card
+ORD01392,2025-07-13,C0227,P007,Water Bottle,Lifestyle,Brand2,West,Online,Corporate,2,19.99,0.2,31.98,16.0,15.98,UPI
+ORD01147,2025-07-13,C0101,P007,Water Bottle,Lifestyle,Brand2,East,Retail Store,Consumer,8,19.99,0.1,143.93,64.0,79.93,Net Banking
+ORD00507,2025-07-13,C0042,P006,Desk Lamp,Office,Brand1,Central,Retail Store,Consumer,1,34.99,0.1,31.49,16.0,15.49,UPI
+ORD01299,2025-07-13,C0096,P009,HD Webcam,Electronics,Brand4,North,Retail Store,Consumer,1,64.99,0.15,55.24,31.0,24.24,Net Banking
+ORD01164,2025-07-13,C0319,P006,Desk Lamp,Office,Brand1,North,Online,Corporate,1,34.99,0.2,27.99,16.0,11.99,Net Banking
+ORD00995,2025-07-13,C0273,P006,Desk Lamp,Office,Brand1,South,Marketplace,Corporate,10,34.99,0.2,279.92,160.0,119.92,UPI
+ORD00488,2025-07-13,C0241,P003,USB-C Hub,Accessories,Brand3,South,Marketplace,Corporate,1,49.99,0.05,47.49,24.0,23.49,UPI
+ORD01341,2025-07-14,C0087,P006,Desk Lamp,Office,Brand1,South,Marketplace,Consumer,1,34.99,0.0,34.99,16.0,18.99,UPI
+ORD00656,2025-07-14,C0196,P006,Desk Lamp,Office,Brand1,North,Marketplace,Small Business,2,34.99,0.0,69.98,32.0,37.98,Cash on Delivery
+ORD00747,2025-07-14,C0221,P007,Water Bottle,Lifestyle,Brand2,South,Marketplace,Small Business,3,19.99,0.0,59.97,24.0,35.97,Card
+ORD00351,2025-07-14,C0003,P001,Wireless Mouse,Accessories,Brand1,West,Online,Small Business,5,34.99,0.0,174.95,92.5,82.45,Cash on Delivery
+ORD01335,2025-07-14,C0254,P005,Notebook Set,Stationery,Brand5,West,Retail Store,Corporate,2,9.99,0.05,18.98,7.0,11.98,Net Banking
+ORD00561,2025-07-15,C0167,P011,Monitor Arm,Office,Brand1,South,Retail Store,Corporate,1,84.99,0.0,84.99,39.0,45.99,Net Banking
+ORD00606,2025-07-15,C0134,P004,Laptop Stand,Office,Brand4,East,Marketplace,Corporate,1,44.99,0.0,44.99,21.0,23.99,Net Banking
+ORD00648,2025-07-15,C0021,P012,Phone Charger,Electronics,Brand2,West,Online,Corporate,3,17.99,0.0,53.97,21.0,32.97,Cash on Delivery
+ORD00931,2025-07-16,C0257,P002,Mechanical Keyboard,Accessories,Brand2,North,Marketplace,Corporate,1,79.99,0.0,79.99,42.0,37.99,Card
+ORD01140,2025-07-16,C0364,P011,Monitor Arm,Office,Brand1,South,Online,Small Business,3,84.99,0.05,242.22,117.0,125.22,Net Banking
+ORD00877,2025-07-17,C0113,P011,Monitor Arm,Office,Brand1,Central,Retail Store,Consumer,4,84.99,0.1,305.96,156.0,149.96,Card
+ORD01259,2025-07-17,C0171,P005,Notebook Set,Stationery,Brand5,West,Online,Corporate,2,9.99,0.05,18.98,7.0,11.98,Card
+ORD00927,2025-07-17,C0278,P002,Mechanical Keyboard,Accessories,Brand2,Central,Marketplace,Small Business,5,79.99,0.1,359.95,210.0,149.95,Net Banking
+ORD00289,2025-07-17,C0214,P006,Desk Lamp,Office,Brand1,West,Marketplace,Corporate,3,34.99,0.0,104.97,48.0,56.97,UPI
+ORD00539,2025-07-17,C0109,P012,Phone Charger,Electronics,Brand2,Central,Online,Consumer,5,17.99,0.0,89.95,35.0,54.95,UPI
+ORD01380,2025-07-17,C0204,P012,Phone Charger,Electronics,Brand2,East,Retail Store,Small Business,1,17.99,0.05,17.09,7.0,10.09,Net Banking
+ORD00917,2025-07-18,C0371,P008,Backpack,Lifestyle,Brand3,North,Marketplace,Small Business,3,59.99,0.1,161.97,84.0,77.97,UPI
+ORD00305,2025-07-18,C0301,P002,Mechanical Keyboard,Accessories,Brand2,West,Marketplace,Small Business,8,79.99,0.0,639.92,336.0,303.92,Card
+ORD00789,2025-07-18,C0387,P012,Phone Charger,Electronics,Brand2,North,Retail Store,Corporate,1,17.99,0.15,15.29,7.0,8.29,Cash on Delivery
+ORD00807,2025-07-18,C0204,P004,Laptop Stand,Office,Brand4,Central,Online,Consumer,1,44.99,0.15,38.24,21.0,17.24,Cash on Delivery
+ORD00295,2025-07-18,C0372,P006,Desk Lamp,Office,Brand1,West,Online,Small Business,8,34.99,0.2,223.94,128.0,95.94,Card
+ORD00331,2025-07-19,C0386,P005,Notebook Set,Stationery,Brand5,East,Marketplace,Consumer,1,9.99,0.0,9.99,3.5,6.49,Card
+ORD00229,2025-07-19,C0379,P006,Desk Lamp,Office,Brand1,Central,Online,Small Business,5,34.99,0.15,148.71,80.0,68.71,Net Banking
+ORD00983,2025-07-19,C0281,P003,USB-C Hub,Accessories,Brand3,North,Online,Corporate,1,49.99,0.05,47.49,24.0,23.49,Cash on Delivery
+ORD00029,2025-07-19,C0070,P001,Wireless Mouse,Accessories,Brand1,North,Retail Store,Small Business,2,34.99,0.0,69.98,37.0,32.98,UPI
+ORD00057,2025-07-19,C0024,P011,Monitor Arm,Office,Brand1,South,Marketplace,Small Business,5,84.99,0.1,382.45,195.0,187.45,Card
+ORD01323,2025-07-20,C0256,P002,Mechanical Keyboard,Accessories,Brand2,South,Online,Small Business,2,79.99,0.0,159.98,84.0,75.98,Card
+ORD00879,2025-07-20,C0358,P012,Phone Charger,Electronics,Brand2,North,Marketplace,Corporate,2,17.99,0.1,32.38,14.0,18.38,Net Banking
+ORD00992,2025-07-20,C0124,P004,Laptop Stand,Office,Brand4,Central,Retail Store,Consumer,1,44.99,0.0,44.99,21.0,23.99,UPI
+ORD01497,2025-07-21,C0367,P004,Laptop Stand,Office,Brand4,Central,Online,Consumer,5,44.99,0.1,202.46,105.0,97.46,Cash on Delivery
+ORD00762,2025-07-21,C0190,P012,Phone Charger,Electronics,Brand2,West,Retail Store,Consumer,1,17.99,0.0,17.99,7.0,10.99,Net Banking
+ORD00655,2025-07-21,C0362,P009,HD Webcam,Electronics,Brand4,East,Marketplace,Small Business,5,64.99,0.0,324.95,155.0,169.95,UPI
+ORD01222,2025-07-21,C0319,P009,HD Webcam,Electronics,Brand4,East,Retail Store,Corporate,4,64.99,0.1,233.96,124.0,109.96,Cash on Delivery
+ORD00308,2025-07-22,C0038,P006,Desk Lamp,Office,Brand1,East,Retail Store,Consumer,2,34.99,0.0,69.98,32.0,37.98,Card
+ORD00456,2025-07-22,C0400,P005,Notebook Set,Stationery,Brand5,East,Marketplace,Small Business,1,9.99,0.15,8.49,3.5,4.99,Net Banking
+ORD01365,2025-07-22,C0036,P002,Mechanical Keyboard,Accessories,Brand2,North,Marketplace,Corporate,2,79.99,0.0,159.98,84.0,75.98,Card
+ORD00113,2025-07-22,C0276,P009,HD Webcam,Electronics,Brand4,East,Online,Consumer,1,64.99,0.15,55.24,31.0,24.24,UPI
+ORD01084,2025-07-22,C0282,P008,Backpack,Lifestyle,Brand3,South,Online,Corporate,1,59.99,0.0,59.99,28.0,31.99,Cash on Delivery
+ORD00330,2025-07-22,C0246,P012,Phone Charger,Electronics,Brand2,West,Retail Store,Consumer,1,17.99,0.0,17.99,7.0,10.99,Card
+ORD00034,2025-07-22,C0364,P003,USB-C Hub,Accessories,Brand3,West,Online,Consumer,4,49.99,0.0,199.96,96.0,103.96,UPI
+ORD00755,2025-07-22,C0081,P004,Laptop Stand,Office,Brand4,East,Online,Consumer,1,44.99,0.1,40.49,21.0,19.49,Cash on Delivery
+ORD01258,2025-07-22,C0343,P008,Backpack,Lifestyle,Brand3,North,Online,Corporate,8,59.99,0.0,479.92,224.0,255.92,Net Banking
+ORD00132,2025-07-22,C0187,P011,Monitor Arm,Office,Brand1,North,Retail Store,Consumer,2,84.99,0.15,144.48,78.0,66.48,Card
+ORD01003,2025-07-23,C0389,P010,Headphones,Electronics,Brand5,West,Marketplace,Consumer,4,74.99,0.1,269.96,148.0,121.96,Card
+ORD01129,2025-07-23,C0166,P008,Backpack,Lifestyle,Brand3,Central,Online,Corporate,2,59.99,0.1,107.98,56.0,51.98,UPI
+ORD00158,2025-07-23,C0288,P011,Monitor Arm,Office,Brand1,West,Online,Corporate,2,84.99,0.0,169.98,78.0,91.98,Cash on Delivery
+ORD01387,2025-07-24,C0015,P012,Phone Charger,Electronics,Brand2,East,Retail Store,Small Business,2,17.99,0.0,35.98,14.0,21.98,Cash on Delivery
+ORD01412,2025-07-24,C0282,P002,Mechanical Keyboard,Accessories,Brand2,North,Retail Store,Corporate,2,79.99,0.15,135.98,84.0,51.98,UPI
+ORD00134,2025-07-24,C0050,P011,Monitor Arm,Office,Brand1,South,Online,Consumer,1,84.99,0.1,76.49,39.0,37.49,Cash on Delivery
+ORD01434,2025-07-25,C0115,P006,Desk Lamp,Office,Brand1,West,Retail Store,Consumer,5,34.99,0.1,157.46,80.0,77.46,Cash on Delivery
+ORD00079,2025-07-26,C0063,P002,Mechanical Keyboard,Accessories,Brand2,West,Retail Store,Corporate,5,79.99,0.05,379.95,210.0,169.95,UPI
+ORD01029,2025-07-26,C0380,P002,Mechanical Keyboard,Accessories,Brand2,East,Online,Consumer,1,79.99,0.0,79.99,42.0,37.99,Card
+ORD00980,2025-07-26,C0353,P002,Mechanical Keyboard,Accessories,Brand2,East,Online,Corporate,3,79.99,0.1,215.97,126.0,89.97,Card
+ORD01189,2025-07-26,C0233,P008,Backpack,Lifestyle,Brand3,South,Retail Store,Corporate,1,59.99,0.05,56.99,28.0,28.99,UPI
+ORD00126,2025-07-26,C0202,P012,Phone Charger,Electronics,Brand2,North,Marketplace,Corporate,1,17.99,0.05,17.09,7.0,10.09,Net Banking
+ORD00131,2025-07-26,C0161,P007,Water Bottle,Lifestyle,Brand2,South,Online,Corporate,1,19.99,0.0,19.99,8.0,11.99,UPI
+ORD00706,2025-07-26,C0014,P010,Headphones,Electronics,Brand5,West,Online,Consumer,1,74.99,0.1,67.49,37.0,30.49,Card
+ORD00116,2025-07-27,C0013,P003,USB-C Hub,Accessories,Brand3,South,Retail Store,Corporate,3,49.99,0.0,149.97,72.0,77.97,Card
+ORD00437,2025-07-27,C0293,P005,Notebook Set,Stationery,Brand5,West,Online,Corporate,1,9.99,0.0,9.99,3.5,6.49,Card
+ORD00708,2025-07-28,C0019,P011,Monitor Arm,Office,Brand1,West,Marketplace,Consumer,4,84.99,0.1,305.96,156.0,149.96,UPI
+ORD00570,2025-07-28,C0387,P006,Desk Lamp,Office,Brand1,East,Retail Store,Consumer,3,34.99,0.0,104.97,48.0,56.97,Card
+ORD00288,2025-07-28,C0031,P002,Mechanical Keyboard,Accessories,Brand2,Central,Marketplace,Consumer,3,79.99,0.2,191.98,126.0,65.98,Net Banking
+ORD00978,2025-07-28,C0047,P003,USB-C Hub,Accessories,Brand3,Central,Online,Consumer,4,49.99,0.05,189.96,96.0,93.96,Cash on Delivery
+ORD00922,2025-07-28,C0250,P010,Headphones,Electronics,Brand5,Central,Online,Corporate,1,74.99,0.05,71.24,37.0,34.24,UPI
+ORD01455,2025-07-28,C0311,P004,Laptop Stand,Office,Brand4,South,Marketplace,Corporate,2,44.99,0.15,76.48,42.0,34.48,Card
+ORD01344,2025-07-29,C0391,P006,Desk Lamp,Office,Brand1,East,Retail Store,Consumer,2,34.99,0.0,69.98,32.0,37.98,Card
+ORD00129,2025-07-29,C0283,P005,Notebook Set,Stationery,Brand5,South,Online,Consumer,10,9.99,0.0,99.9,35.0,64.9,UPI
+ORD00930,2025-07-30,C0348,P004,Laptop Stand,Office,Brand4,West,Retail Store,Corporate,2,44.99,0.0,89.98,42.0,47.98,UPI
+ORD00535,2025-07-30,C0203,P012,Phone Charger,Electronics,Brand2,West,Online,Corporate,2,17.99,0.0,35.98,14.0,21.98,UPI
+ORD00228,2025-07-31,C0226,P007,Water Bottle,Lifestyle,Brand2,South,Marketplace,Small Business,2,19.99,0.1,35.98,16.0,19.98,Card
+ORD00677,2025-07-31,C0058,P002,Mechanical Keyboard,Accessories,Brand2,South,Retail Store,Consumer,10,79.99,0.05,759.9,420.0,339.9,Net Banking
+ORD00597,2025-07-31,C0196,P012,Phone Charger,Electronics,Brand2,Central,Marketplace,Corporate,3,17.99,0.05,51.27,21.0,30.27,Net Banking
+ORD01161,2025-08-01,C0157,P006,Desk Lamp,Office,Brand1,East,Online,Consumer,2,34.99,0.0,69.98,32.0,37.98,UPI
+ORD00424,2025-08-01,C0363,P006,Desk Lamp,Office,Brand1,East,Retail Store,Small Business,5,34.99,0.1,157.46,80.0,77.46,UPI
+ORD00266,2025-08-01,C0351,P012,Phone Charger,Electronics,Brand2,North,Online,Corporate,10,17.99,0.15,152.91,70.0,82.91,Cash on Delivery
+ORD01415,2025-08-02,C0300,P005,Notebook Set,Stationery,Brand5,East,Online,Consumer,2,9.99,0.1,17.98,7.0,10.98,Cash on Delivery
+ORD00242,2025-08-02,C0002,P009,HD Webcam,Electronics,Brand4,South,Online,Consumer,2,64.99,0.0,129.98,62.0,67.98,UPI
+ORD01118,2025-08-03,C0122,P001,Wireless Mouse,Accessories,Brand1,South,Online,Consumer,1,34.99,0.05,33.24,18.5,14.74,UPI
+ORD00966,2025-08-03,C0109,P003,USB-C Hub,Accessories,Brand3,North,Marketplace,Corporate,2,49.99,0.05,94.98,48.0,46.98,Cash on Delivery
+ORD00260,2025-08-03,C0323,P007,Water Bottle,Lifestyle,Brand2,West,Retail Store,Small Business,5,19.99,0.0,99.95,40.0,59.95,UPI
+ORD01423,2025-08-03,C0282,P002,Mechanical Keyboard,Accessories,Brand2,West,Marketplace,Corporate,1,79.99,0.0,79.99,42.0,37.99,UPI
+ORD00985,2025-08-03,C0046,P005,Notebook Set,Stationery,Brand5,Central,Retail Store,Consumer,5,9.99,0.0,49.95,17.5,32.45,Cash on Delivery
+ORD00786,2025-08-03,C0019,P010,Headphones,Electronics,Brand5,South,Online,Small Business,2,74.99,0.1,134.98,74.0,60.98,Cash on Delivery
+ORD01156,2025-08-03,C0050,P007,Water Bottle,Lifestyle,Brand2,Central,Online,Consumer,3,19.99,0.05,56.97,24.0,32.97,Net Banking
+ORD00548,2025-08-04,C0052,P007,Water Bottle,Lifestyle,Brand2,Central,Retail Store,Small Business,3,19.99,0.0,59.97,24.0,35.97,Card
+ORD01396,2025-08-04,C0350,P007,Water Bottle,Lifestyle,Brand2,North,Marketplace,Consumer,1,19.99,0.1,17.99,8.0,9.99,UPI
+ORD01318,2025-08-04,C0398,P011,Monitor Arm,Office,Brand1,Central,Marketplace,Corporate,1,84.99,0.05,80.74,39.0,41.74,Cash on Delivery
+ORD00698,2025-08-04,C0137,P011,Monitor Arm,Office,Brand1,Central,Online,Small Business,3,84.99,0.0,254.97,117.0,137.97,Card
+ORD00270,2025-08-04,C0389,P003,USB-C Hub,Accessories,Brand3,Central,Online,Consumer,1,49.99,0.0,49.99,24.0,25.99,Cash on Delivery
+ORD00981,2025-08-04,C0222,P008,Backpack,Lifestyle,Brand3,East,Retail Store,Consumer,8,59.99,0.0,479.92,224.0,255.92,Net Banking
+ORD00915,2025-08-05,C0349,P005,Notebook Set,Stationery,Brand5,South,Online,Small Business,3,9.99,0.1,26.97,10.5,16.47,Card
+ORD00520,2025-08-05,C0176,P006,Desk Lamp,Office,Brand1,West,Marketplace,Small Business,3,34.99,0.0,104.97,48.0,56.97,UPI
+ORD00688,2025-08-05,C0199,P004,Laptop Stand,Office,Brand4,East,Online,Consumer,3,44.99,0.0,134.97,63.0,71.97,Cash on Delivery
+ORD00455,2025-08-06,C0262,P012,Phone Charger,Electronics,Brand2,East,Retail Store,Small Business,1,17.99,0.0,17.99,7.0,10.99,Cash on Delivery
+ORD01350,2025-08-06,C0261,P005,Notebook Set,Stationery,Brand5,South,Retail Store,Consumer,8,9.99,0.0,79.92,28.0,51.92,Card
+ORD00468,2025-08-06,C0053,P006,Desk Lamp,Office,Brand1,East,Marketplace,Corporate,2,34.99,0.0,69.98,32.0,37.98,Card
+ORD00531,2025-08-07,C0035,P007,Water Bottle,Lifestyle,Brand2,Central,Marketplace,Corporate,1,19.99,0.2,15.99,8.0,7.99,UPI
+ORD00720,2025-08-07,C0299,P003,USB-C Hub,Accessories,Brand3,South,Online,Consumer,3,49.99,0.0,149.97,72.0,77.97,Net Banking
+ORD00394,2025-08-07,C0381,P009,HD Webcam,Electronics,Brand4,South,Retail Store,Consumer,1,64.99,0.2,51.99,31.0,20.99,Net Banking
+ORD01188,2025-08-07,C0397,P007,Water Bottle,Lifestyle,Brand2,South,Retail Store,Corporate,3,19.99,0.0,59.97,24.0,35.97,Card
+ORD00665,2025-08-07,C0400,P012,Phone Charger,Electronics,Brand2,East,Marketplace,Corporate,1,17.99,0.05,17.09,7.0,10.09,Card
+ORD00967,2025-08-08,C0385,P004,Laptop Stand,Office,Brand4,West,Marketplace,Corporate,1,44.99,0.0,44.99,21.0,23.99,Cash on Delivery
+ORD01048,2025-08-08,C0300,P008,Backpack,Lifestyle,Brand3,Central,Online,Consumer,2,59.99,0.05,113.98,56.0,57.98,Card
+ORD00494,2025-08-09,C0374,P008,Backpack,Lifestyle,Brand3,East,Retail Store,Corporate,2,59.99,0.1,107.98,56.0,51.98,Cash on Delivery
+ORD00137,2025-08-09,C0140,P002,Mechanical Keyboard,Accessories,Brand2,North,Online,Corporate,1,79.99,0.1,71.99,42.0,29.99,Net Banking
+ORD00625,2025-08-09,C0011,P009,HD Webcam,Electronics,Brand4,East,Marketplace,Corporate,8,64.99,0.1,467.93,248.0,219.93,Card
+ORD00193,2025-08-10,C0306,P008,Backpack,Lifestyle,Brand3,South,Marketplace,Small Business,3,59.99,0.1,161.97,84.0,77.97,Card
+ORD00490,2025-08-10,C0354,P012,Phone Charger,Electronics,Brand2,Central,Marketplace,Small Business,1,17.99,0.05,17.09,7.0,10.09,Card
+ORD00850,2025-08-10,C0035,P007,Water Bottle,Lifestyle,Brand2,South,Online,Small Business,3,19.99,0.15,50.97,24.0,26.97,Card
+ORD01181,2025-08-10,C0032,P002,Mechanical Keyboard,Accessories,Brand2,South,Online,Consumer,1,79.99,0.0,79.99,42.0,37.99,Net Banking
+ORD01305,2025-08-11,C0199,P003,USB-C Hub,Accessories,Brand3,South,Online,Corporate,5,49.99,0.15,212.46,120.0,92.46,Cash on Delivery
+ORD00767,2025-08-12,C0263,P009,HD Webcam,Electronics,Brand4,West,Retail Store,Consumer,4,64.99,0.1,233.96,124.0,109.96,UPI
+ORD00956,2025-08-12,C0363,P006,Desk Lamp,Office,Brand1,Central,Retail Store,Corporate,3,34.99,0.0,104.97,48.0,56.97,Net Banking
+ORD00269,2025-08-12,C0141,P001,Wireless Mouse,Accessories,Brand1,North,Retail Store,Small Business,5,34.99,0.0,174.95,92.5,82.45,Cash on Delivery
+ORD00896,2025-08-12,C0080,P008,Backpack,Lifestyle,Brand3,West,Retail Store,Small Business,8,59.99,0.1,431.93,224.0,207.93,Cash on Delivery
+ORD00672,2025-08-13,C0099,P009,HD Webcam,Electronics,Brand4,Central,Marketplace,Corporate,1,64.99,0.05,61.74,31.0,30.74,Cash on Delivery
+ORD01135,2025-08-13,C0032,P001,Wireless Mouse,Accessories,Brand1,North,Retail Store,Corporate,1,34.99,0.1,31.49,18.5,12.99,Card
+ORD00702,2025-08-13,C0167,P001,Wireless Mouse,Accessories,Brand1,North,Online,Corporate,5,34.99,0.15,148.71,92.5,56.21,Net Banking
+ORD00601,2025-08-13,C0339,P011,Monitor Arm,Office,Brand1,North,Online,Small Business,1,84.99,0.1,76.49,39.0,37.49,Card
+ORD00953,2025-08-13,C0325,P002,Mechanical Keyboard,Accessories,Brand2,Central,Marketplace,Corporate,1,79.99,0.1,71.99,42.0,29.99,Cash on Delivery
+ORD00900,2025-08-13,C0117,P009,HD Webcam,Electronics,Brand4,West,Marketplace,Consumer,10,64.99,0.1,584.91,310.0,274.91,UPI
+ORD00323,2025-08-13,C0038,P004,Laptop Stand,Office,Brand4,West,Online,Consumer,5,44.99,0.0,224.95,105.0,119.95,UPI
+ORD00987,2025-08-14,C0387,P003,USB-C Hub,Accessories,Brand3,Central,Online,Corporate,2,49.99,0.1,89.98,48.0,41.98,Net Banking
+ORD01290,2025-08-15,C0183,P011,Monitor Arm,Office,Brand1,Central,Retail Store,Small Business,3,84.99,0.15,216.72,117.0,99.72,Net Banking
+ORD00343,2025-08-15,C0095,P010,Headphones,Electronics,Brand5,Central,Marketplace,Corporate,3,74.99,0.0,224.97,111.0,113.97,UPI
+ORD01397,2025-08-15,C0103,P008,Backpack,Lifestyle,Brand3,South,Marketplace,Corporate,2,59.99,0.0,119.98,56.0,63.98,UPI
+ORD00675,2025-08-15,C0046,P003,USB-C Hub,Accessories,Brand3,North,Online,Small Business,2,49.99,0.05,94.98,48.0,46.98,UPI
+ORD01200,2025-08-15,C0050,P002,Mechanical Keyboard,Accessories,Brand2,Central,Retail Store,Small Business,5,79.99,0.0,399.95,210.0,189.95,Cash on Delivery
+ORD00825,2025-08-16,C0360,P009,HD Webcam,Electronics,Brand4,East,Marketplace,Consumer,1,64.99,0.0,64.99,31.0,33.99,Card
+ORD01211,2025-08-16,C0369,P001,Wireless Mouse,Accessories,Brand1,West,Marketplace,Corporate,4,34.99,0.1,125.96,74.0,51.96,Cash on Delivery
+ORD00996,2025-08-17,C0138,P003,USB-C Hub,Accessories,Brand3,Central,Retail Store,Consumer,1,49.99,0.1,44.99,24.0,20.99,Net Banking
+ORD00240,2025-08-17,C0248,P003,USB-C Hub,Accessories,Brand3,Central,Online,Consumer,3,49.99,0.15,127.47,72.0,55.47,Cash on Delivery
+ORD00245,2025-08-18,C0175,P003,USB-C Hub,Accessories,Brand3,East,Marketplace,Corporate,8,49.99,0.2,319.94,192.0,127.94,Net Banking
+ORD00599,2025-08-18,C0243,P010,Headphones,Electronics,Brand5,Central,Marketplace,Consumer,3,74.99,0.05,213.72,111.0,102.72,Cash on Delivery
+ORD01171,2025-08-18,C0144,P010,Headphones,Electronics,Brand5,East,Retail Store,Corporate,3,74.99,0.15,191.22,111.0,80.22,UPI
+ORD00085,2025-08-18,C0070,P008,Backpack,Lifestyle,Brand3,East,Retail Store,Small Business,2,59.99,0.05,113.98,56.0,57.98,UPI
+ORD00880,2025-08-18,C0213,P008,Backpack,Lifestyle,Brand3,East,Online,Consumer,1,59.99,0.1,53.99,28.0,25.99,Card
+ORD01111,2025-08-19,C0102,P012,Phone Charger,Electronics,Brand2,East,Online,Small Business,1,17.99,0.05,17.09,7.0,10.09,Card
+ORD00192,2025-08-19,C0061,P011,Monitor Arm,Office,Brand1,South,Retail Store,Consumer,4,84.99,0.0,339.96,156.0,183.96,Cash on Delivery
+ORD00040,2025-08-19,C0376,P008,Backpack,Lifestyle,Brand3,North,Marketplace,Consumer,3,59.99,0.05,170.97,84.0,86.97,Net Banking
+ORD01172,2025-08-19,C0157,P011,Monitor Arm,Office,Brand1,Central,Retail Store,Corporate,1,84.99,0.05,80.74,39.0,41.74,Cash on Delivery
+ORD00958,2025-08-20,C0283,P012,Phone Charger,Electronics,Brand2,South,Marketplace,Corporate,4,17.99,0.0,71.96,28.0,43.96,Net Banking
+ORD00743,2025-08-20,C0176,P006,Desk Lamp,Office,Brand1,East,Retail Store,Consumer,1,34.99,0.15,29.74,16.0,13.74,Net Banking
+ORD00130,2025-08-20,C0157,P002,Mechanical Keyboard,Accessories,Brand2,East,Online,Small Business,1,79.99,0.1,71.99,42.0,29.99,Net Banking
+ORD00475,2025-08-20,C0122,P007,Water Bottle,Lifestyle,Brand2,North,Retail Store,Corporate,2,19.99,0.05,37.98,16.0,21.98,Card
+ORD00458,2025-08-20,C0200,P007,Water Bottle,Lifestyle,Brand2,East,Retail Store,Small Business,5,19.99,0.1,89.95,40.0,49.95,Net Banking
+ORD01467,2025-08-20,C0091,P003,USB-C Hub,Accessories,Brand3,Central,Marketplace,Consumer,2,49.99,0.05,94.98,48.0,46.98,Net Banking
+ORD01196,2025-08-20,C0132,P005,Notebook Set,Stationery,Brand5,Central,Online,Corporate,3,9.99,0.0,29.97,10.5,19.47,Net Banking
+ORD00341,2025-08-20,C0150,P006,Desk Lamp,Office,Brand1,South,Retail Store,Consumer,4,34.99,0.0,139.96,64.0,75.96,Card
+ORD01417,2025-08-20,C0185,P008,Backpack,Lifestyle,Brand3,East,Marketplace,Consumer,1,59.99,0.0,59.99,28.0,31.99,Card
+ORD00658,2025-08-20,C0060,P008,Backpack,Lifestyle,Brand3,West,Marketplace,Corporate,2,59.99,0.0,119.98,56.0,63.98,UPI
+ORD01370,2025-08-20,C0170,P003,USB-C Hub,Accessories,Brand3,West,Marketplace,Small Business,10,49.99,0.1,449.91,240.0,209.91,Card
+ORD00782,2025-08-21,C0079,P005,Notebook Set,Stationery,Brand5,West,Retail Store,Small Business,1,9.99,0.05,9.49,3.5,5.99,Net Banking
+ORD01235,2025-08-21,C0030,P006,Desk Lamp,Office,Brand1,South,Online,Corporate,2,34.99,0.0,69.98,32.0,37.98,Cash on Delivery
+ORD01128,2025-08-21,C0213,P001,Wireless Mouse,Accessories,Brand1,South,Retail Store,Consumer,3,34.99,0.1,94.47,55.5,38.97,Net Banking
+ORD00920,2025-08-21,C0268,P006,Desk Lamp,Office,Brand1,East,Online,Consumer,1,34.99,0.1,31.49,16.0,15.49,Net Banking
+ORD01337,2025-08-21,C0192,P012,Phone Charger,Electronics,Brand2,West,Marketplace,Small Business,1,17.99,0.1,16.19,7.0,9.19,Card
+ORD00673,2025-08-21,C0019,P012,Phone Charger,Electronics,Brand2,West,Marketplace,Corporate,3,17.99,0.05,51.27,21.0,30.27,Cash on Delivery
+ORD00099,2025-08-21,C0034,P011,Monitor Arm,Office,Brand1,North,Online,Corporate,2,84.99,0.05,161.48,78.0,83.48,Net Banking
+ORD01068,2025-08-22,C0200,P008,Backpack,Lifestyle,Brand3,South,Marketplace,Corporate,2,59.99,0.0,119.98,56.0,63.98,Card
+ORD00616,2025-08-22,C0327,P003,USB-C Hub,Accessories,Brand3,East,Marketplace,Small Business,4,49.99,0.1,179.96,96.0,83.96,UPI
+ORD00600,2025-08-23,C0208,P003,USB-C Hub,Accessories,Brand3,West,Online,Corporate,1,49.99,0.15,42.49,24.0,18.49,Card
+ORD00569,2025-08-23,C0048,P004,Laptop Stand,Office,Brand4,South,Retail Store,Corporate,1,44.99,0.2,35.99,21.0,14.99,UPI
+ORD00026,2025-08-24,C0309,P001,Wireless Mouse,Accessories,Brand1,Central,Online,Corporate,2,34.99,0.15,59.48,37.0,22.48,Card
+ORD00934,2025-08-25,C0342,P004,Laptop Stand,Office,Brand4,North,Online,Corporate,1,44.99,0.15,38.24,21.0,17.24,Card
+ORD01130,2025-08-25,C0329,P001,Wireless Mouse,Accessories,Brand1,South,Online,Small Business,3,34.99,0.1,94.47,55.5,38.97,UPI
+ORD00984,2025-08-25,C0121,P004,Laptop Stand,Office,Brand4,East,Marketplace,Corporate,2,44.99,0.0,89.98,42.0,47.98,Cash on Delivery
+ORD00771,2025-08-26,C0008,P004,Laptop Stand,Office,Brand4,South,Retail Store,Consumer,1,44.99,0.0,44.99,21.0,23.99,Net Banking
+ORD00244,2025-08-26,C0050,P001,Wireless Mouse,Accessories,Brand1,East,Online,Small Business,1,34.99,0.15,29.74,18.5,11.24,UPI
+ORD00824,2025-08-26,C0184,P008,Backpack,Lifestyle,Brand3,Central,Online,Small Business,1,59.99,0.0,59.99,28.0,31.99,Cash on Delivery
+ORD01205,2025-08-26,C0243,P001,Wireless Mouse,Accessories,Brand1,West,Online,Corporate,1,34.99,0.05,33.24,18.5,14.74,Net Banking
+ORD01221,2025-08-26,C0306,P008,Backpack,Lifestyle,Brand3,Central,Online,Small Business,1,59.99,0.0,59.99,28.0,31.99,Cash on Delivery
+ORD01089,2025-08-26,C0009,P012,Phone Charger,Electronics,Brand2,East,Retail Store,Corporate,4,17.99,0.0,71.96,28.0,43.96,Cash on Delivery
+ORD01255,2025-08-26,C0226,P012,Phone Charger,Electronics,Brand2,West,Online,Small Business,1,17.99,0.15,15.29,7.0,8.29,UPI
+ORD00502,2025-08-26,C0186,P001,Wireless Mouse,Accessories,Brand1,South,Online,Consumer,1,34.99,0.0,34.99,18.5,16.49,Cash on Delivery
+ORD00652,2025-08-27,C0012,P004,Laptop Stand,Office,Brand4,Central,Marketplace,Consumer,1,44.99,0.15,38.24,21.0,17.24,UPI
+ORD00003,2025-08-27,C0155,P003,USB-C Hub,Accessories,Brand3,North,Retail Store,Small Business,3,49.99,0.0,149.97,72.0,77.97,Card
+ORD00986,2025-08-27,C0124,P005,Notebook Set,Stationery,Brand5,South,Retail Store,Consumer,1,9.99,0.0,9.99,3.5,6.49,Card
+ORD00123,2025-08-27,C0077,P012,Phone Charger,Electronics,Brand2,North,Online,Small Business,1,17.99,0.2,14.39,7.0,7.39,Card
+ORD01398,2025-08-27,C0278,P008,Backpack,Lifestyle,Brand3,Central,Online,Small Business,4,59.99,0.05,227.96,112.0,115.96,Net Banking
+ORD01224,2025-08-27,C0212,P005,Notebook Set,Stationery,Brand5,Central,Marketplace,Consumer,5,9.99,0.05,47.45,17.5,29.95,Card
+ORD01438,2025-08-27,C0205,P009,HD Webcam,Electronics,Brand4,South,Online,Small Business,4,64.99,0.0,259.96,124.0,135.96,Net Banking
+ORD00842,2025-08-28,C0080,P005,Notebook Set,Stationery,Brand5,West,Retail Store,Corporate,1,9.99,0.1,8.99,3.5,5.49,UPI
+ORD01277,2025-08-28,C0012,P007,Water Bottle,Lifestyle,Brand2,East,Marketplace,Corporate,3,19.99,0.15,50.97,24.0,26.97,Card
+ORD00730,2025-08-29,C0124,P012,Phone Charger,Electronics,Brand2,South,Retail Store,Small Business,10,17.99,0.15,152.91,70.0,82.91,Cash on Delivery
+ORD00316,2025-08-29,C0342,P002,Mechanical Keyboard,Accessories,Brand2,West,Marketplace,Small Business,1,79.99,0.1,71.99,42.0,29.99,Card
+ORD00446,2025-08-30,C0001,P002,Mechanical Keyboard,Accessories,Brand2,North,Retail Store,Corporate,3,79.99,0.1,215.97,126.0,89.97,UPI
+ORD00156,2025-08-30,C0205,P003,USB-C Hub,Accessories,Brand3,South,Online,Small Business,1,49.99,0.1,44.99,24.0,20.99,Cash on Delivery
+ORD00372,2025-08-30,C0242,P003,USB-C Hub,Accessories,Brand3,North,Marketplace,Small Business,10,49.99,0.1,449.91,240.0,209.91,Cash on Delivery
+ORD00255,2025-08-30,C0332,P008,Backpack,Lifestyle,Brand3,Central,Retail Store,Corporate,5,59.99,0.0,299.95,140.0,159.95,Cash on Delivery
+ORD00819,2025-08-31,C0098,P011,Monitor Arm,Office,Brand1,West,Retail Store,Consumer,2,84.99,0.0,169.98,78.0,91.98,Card
+ORD00822,2025-08-31,C0353,P001,Wireless Mouse,Accessories,Brand1,South,Retail Store,Corporate,10,34.99,0.05,332.41,185.0,147.41,Cash on Delivery
+ORD00162,2025-08-31,C0360,P008,Backpack,Lifestyle,Brand3,West,Online,Small Business,1,59.99,0.1,53.99,28.0,25.99,Card
+ORD00479,2025-08-31,C0217,P001,Wireless Mouse,Accessories,Brand1,South,Marketplace,Consumer,1,34.99,0.0,34.99,18.5,16.49,Cash on Delivery
+ORD00237,2025-08-31,C0271,P007,Water Bottle,Lifestyle,Brand2,West,Online,Small Business,3,19.99,0.05,56.97,24.0,32.97,UPI
+ORD00108,2025-08-31,C0152,P008,Backpack,Lifestyle,Brand3,East,Retail Store,Small Business,4,59.99,0.0,239.96,112.0,127.96,Cash on Delivery
+ORD00311,2025-09-01,C0162,P003,USB-C Hub,Accessories,Brand3,South,Marketplace,Small Business,1,49.99,0.2,39.99,24.0,15.99,Net Banking
+ORD00122,2025-09-01,C0393,P001,Wireless Mouse,Accessories,Brand1,Central,Retail Store,Small Business,1,34.99,0.05,33.24,18.5,14.74,Card
+ORD01049,2025-09-01,C0151,P006,Desk Lamp,Office,Brand1,North,Retail Store,Small Business,2,34.99,0.1,62.98,32.0,30.98,UPI
+ORD01132,2025-09-02,C0206,P009,HD Webcam,Electronics,Brand4,East,Retail Store,Consumer,1,64.99,0.1,58.49,31.0,27.49,Cash on Delivery
+ORD00641,2025-09-02,C0120,P009,HD Webcam,Electronics,Brand4,South,Online,Small Business,2,64.99,0.0,129.98,62.0,67.98,Card
+ORD00736,2025-09-02,C0238,P010,Headphones,Electronics,Brand5,North,Retail Store,Consumer,2,74.99,0.05,142.48,74.0,68.48,Net Banking
+ORD00080,2025-09-02,C0400,P008,Backpack,Lifestyle,Brand3,South,Online,Corporate,1,59.99,0.0,59.99,28.0,31.99,UPI
+ORD00859,2025-09-02,C0319,P008,Backpack,Lifestyle,Brand3,Central,Retail Store,Corporate,1,59.99,0.0,59.99,28.0,31.99,UPI
+ORD00283,2025-09-02,C0120,P001,Wireless Mouse,Accessories,Brand1,West,Online,Corporate,10,34.99,0.0,349.9,185.0,164.9,Card
+ORD01306,2025-09-03,C0215,P012,Phone Charger,Electronics,Brand2,West,Online,Consumer,4,17.99,0.05,68.36,28.0,40.36,Card
+ORD01427,2025-09-03,C0125,P008,Backpack,Lifestyle,Brand3,East,Retail Store,Small Business,1,59.99,0.15,50.99,28.0,22.99,Net Banking
+ORD00312,2025-09-03,C0169,P008,Backpack,Lifestyle,Brand3,South,Online,Small Business,2,59.99,0.15,101.98,56.0,45.98,Cash on Delivery
+ORD01329,2025-09-04,C0143,P008,Backpack,Lifestyle,Brand3,East,Retail Store,Corporate,2,59.99,0.0,119.98,56.0,63.98,Net Banking
+ORD01424,2025-09-04,C0266,P007,Water Bottle,Lifestyle,Brand2,South,Retail Store,Corporate,8,19.99,0.0,159.92,64.0,95.92,Cash on Delivery
+ORD01274,2025-09-04,C0077,P009,HD Webcam,Electronics,Brand4,North,Online,Corporate,10,64.99,0.0,649.9,310.0,339.9,Card
+ORD01071,2025-09-04,C0141,P010,Headphones,Electronics,Brand5,West,Marketplace,Small Business,2,74.99,0.05,142.48,74.0,68.48,Net Banking
+ORD00416,2025-09-05,C0259,P007,Water Bottle,Lifestyle,Brand2,North,Marketplace,Small Business,1,19.99,0.05,18.99,8.0,10.99,Card
+ORD00049,2025-09-05,C0118,P006,Desk Lamp,Office,Brand1,West,Marketplace,Corporate,1,34.99,0.1,31.49,16.0,15.49,Cash on Delivery
+ORD00257,2025-09-05,C0027,P005,Notebook Set,Stationery,Brand5,East,Marketplace,Corporate,4,9.99,0.1,35.96,14.0,21.96,Card
+ORD01298,2025-09-05,C0257,P007,Water Bottle,Lifestyle,Brand2,West,Marketplace,Consumer,2,19.99,0.0,39.98,16.0,23.98,Net Banking
+ORD01327,2025-09-05,C0111,P005,Notebook Set,Stationery,Brand5,East,Retail Store,Consumer,1,9.99,0.1,8.99,3.5,5.49,Cash on Delivery
+ORD00711,2025-09-05,C0068,P009,HD Webcam,Electronics,Brand4,East,Online,Small Business,3,64.99,0.05,185.22,93.0,92.22,Cash on Delivery
+ORD00827,2025-09-06,C0029,P005,Notebook Set,Stationery,Brand5,North,Retail Store,Consumer,1,9.99,0.0,9.99,3.5,6.49,UPI
+ORD00550,2025-09-06,C0382,P008,Backpack,Lifestyle,Brand3,West,Online,Small Business,1,59.99,0.05,56.99,28.0,28.99,Card
+ORD00098,2025-09-07,C0191,P009,HD Webcam,Electronics,Brand4,North,Online,Corporate,3,64.99,0.0,194.97,93.0,101.97,Card
+ORD00060,2025-09-07,C0029,P011,Monitor Arm,Office,Brand1,North,Online,Small Business,10,84.99,0.0,849.9,390.0,459.9,Cash on Delivery
+ORD00813,2025-09-07,C0169,P007,Water Bottle,Lifestyle,Brand2,South,Retail Store,Small Business,1,19.99,0.0,19.99,8.0,11.99,UPI
+ORD00191,2025-09-07,C0012,P010,Headphones,Electronics,Brand5,East,Marketplace,Corporate,4,74.99,0.05,284.96,148.0,136.96,UPI
+ORD00075,2025-09-08,C0058,P002,Mechanical Keyboard,Accessories,Brand2,North,Retail Store,Consumer,1,79.99,0.0,79.99,42.0,37.99,Net Banking
+ORD00788,2025-09-08,C0061,P010,Headphones,Electronics,Brand5,East,Online,Consumer,1,74.99,0.0,74.99,37.0,37.99,Cash on Delivery
+ORD00615,2025-09-08,C0283,P009,HD Webcam,Electronics,Brand4,East,Online,Small Business,4,64.99,0.1,233.96,124.0,109.96,UPI
+ORD00636,2025-09-08,C0126,P009,HD Webcam,Electronics,Brand4,West,Online,Corporate,2,64.99,0.1,116.98,62.0,54.98,Net Banking
+ORD01062,2025-09-08,C0015,P005,Notebook Set,Stationery,Brand5,West,Retail Store,Consumer,3,9.99,0.0,29.97,10.5,19.47,Net Banking
+ORD00587,2025-09-09,C0069,P009,HD Webcam,Electronics,Brand4,West,Retail Store,Small Business,4,64.99,0.1,233.96,124.0,109.96,Card
+ORD01149,2025-09-09,C0031,P012,Phone Charger,Electronics,Brand2,North,Marketplace,Corporate,4,17.99,0.05,68.36,28.0,40.36,Card
+ORD00941,2025-09-10,C0055,P005,Notebook Set,Stationery,Brand5,West,Marketplace,Corporate,1,9.99,0.15,8.49,3.5,4.99,Cash on Delivery
+ORD01183,2025-09-10,C0393,P005,Notebook Set,Stationery,Brand5,Central,Online,Small Business,8,9.99,0.1,71.93,28.0,43.93,UPI
+ORD00666,2025-09-11,C0399,P012,Phone Charger,Electronics,Brand2,North,Retail Store,Corporate,1,17.99,0.0,17.99,7.0,10.99,UPI
+ORD00422,2025-09-11,C0297,P007,Water Bottle,Lifestyle,Brand2,West,Online,Consumer,5,19.99,0.0,99.95,40.0,59.95,Net Banking
+ORD01472,2025-09-12,C0291,P001,Wireless Mouse,Accessories,Brand1,Central,Marketplace,Corporate,2,34.99,0.05,66.48,37.0,29.48,Card
+ORD00175,2025-09-12,C0277,P009,HD Webcam,Electronics,Brand4,North,Retail Store,Corporate,3,64.99,0.0,194.97,93.0,101.97,Net Banking
+ORD00008,2025-09-12,C0051,P006,Desk Lamp,Office,Brand1,North,Online,Small Business,2,34.99,0.1,62.98,32.0,30.98,UPI
+ORD00875,2025-09-12,C0107,P009,HD Webcam,Electronics,Brand4,North,Retail Store,Corporate,2,64.99,0.1,116.98,62.0,54.98,UPI
+ORD00866,2025-09-12,C0392,P002,Mechanical Keyboard,Accessories,Brand2,West,Retail Store,Consumer,2,79.99,0.05,151.98,84.0,67.98,UPI
+ORD00184,2025-09-12,C0033,P010,Headphones,Electronics,Brand5,South,Online,Consumer,1,74.99,0.2,59.99,37.0,22.99,Card
+ORD00086,2025-09-13,C0164,P004,Laptop Stand,Office,Brand4,East,Online,Small Business,3,44.99,0.0,134.97,63.0,71.97,Card
+ORD00043,2025-09-13,C0385,P002,Mechanical Keyboard,Accessories,Brand2,Central,Marketplace,Consumer,2,79.99,0.1,143.98,84.0,59.98,Cash on Delivery
+ORD00204,2025-09-13,C0215,P003,USB-C Hub,Accessories,Brand3,South,Online,Corporate,2,49.99,0.0,99.98,48.0,51.98,Net Banking
+ORD00932,2025-09-13,C0357,P007,Water Bottle,Lifestyle,Brand2,South,Retail Store,Small Business,2,19.99,0.0,39.98,16.0,23.98,Cash on Delivery
+ORD01303,2025-09-13,C0290,P012,Phone Charger,Electronics,Brand2,West,Marketplace,Corporate,3,17.99,0.05,51.27,21.0,30.27,UPI
+ORD01348,2025-09-13,C0118,P005,Notebook Set,Stationery,Brand5,North,Online,Corporate,1,9.99,0.05,9.49,3.5,5.99,Cash on Delivery
+ORD00982,2025-09-14,C0106,P011,Monitor Arm,Office,Brand1,Central,Marketplace,Corporate,2,84.99,0.1,152.98,78.0,74.98,Cash on Delivery
+ORD01194,2025-09-14,C0260,P006,Desk Lamp,Office,Brand1,South,Retail Store,Consumer,2,34.99,0.1,62.98,32.0,30.98,UPI
+ORD00223,2025-09-14,C0251,P008,Backpack,Lifestyle,Brand3,West,Marketplace,Corporate,2,59.99,0.0,119.98,56.0,63.98,UPI
+ORD00110,2025-09-15,C0036,P002,Mechanical Keyboard,Accessories,Brand2,South,Online,Small Business,3,79.99,0.0,239.97,126.0,113.97,UPI
+ORD01041,2025-09-15,C0156,P004,Laptop Stand,Office,Brand4,Central,Retail Store,Small Business,1,44.99,0.05,42.74,21.0,21.74,Net Banking
+ORD01064,2025-09-15,C0035,P005,Notebook Set,Stationery,Brand5,West,Retail Store,Consumer,4,9.99,0.05,37.96,14.0,23.96,Cash on Delivery
+ORD00541,2025-09-16,C0095,P004,Laptop Stand,Office,Brand4,East,Marketplace,Consumer,2,44.99,0.05,85.48,42.0,43.48,Net Banking
+ORD01045,2025-09-16,C0021,P010,Headphones,Electronics,Brand5,East,Retail Store,Small Business,2,74.99,0.2,119.98,74.0,45.98,UPI
+ORD00906,2025-09-16,C0201,P010,Headphones,Electronics,Brand5,North,Online,Consumer,5,74.99,0.0,374.95,185.0,189.95,Cash on Delivery
+ORD01077,2025-09-17,C0165,P004,Laptop Stand,Office,Brand4,South,Marketplace,Small Business,5,44.99,0.05,213.7,105.0,108.7,Cash on Delivery
+ORD00892,2025-09-17,C0237,P003,USB-C Hub,Accessories,Brand3,North,Retail Store,Corporate,1,49.99,0.05,47.49,24.0,23.49,UPI
+ORD01317,2025-09-17,C0062,P009,HD Webcam,Electronics,Brand4,West,Retail Store,Consumer,1,64.99,0.05,61.74,31.0,30.74,Net Banking
+ORD01197,2025-09-18,C0292,P002,Mechanical Keyboard,Accessories,Brand2,Central,Marketplace,Corporate,2,79.99,0.1,143.98,84.0,59.98,Cash on Delivery
+ORD01276,2025-09-18,C0251,P004,Laptop Stand,Office,Brand4,Central,Retail Store,Consumer,2,44.99,0.15,76.48,42.0,34.48,UPI
+ORD00015,2025-09-19,C0144,P003,USB-C Hub,Accessories,Brand3,East,Marketplace,Consumer,5,49.99,0.1,224.96,120.0,104.96,Net Banking
+ORD00430,2025-09-19,C0226,P012,Phone Charger,Electronics,Brand2,East,Online,Corporate,2,17.99,0.2,28.78,14.0,14.78,Card
+ORD00177,2025-09-19,C0243,P002,Mechanical Keyboard,Accessories,Brand2,South,Marketplace,Consumer,3,79.99,0.0,239.97,126.0,113.97,Card
+ORD01332,2025-09-19,C0009,P010,Headphones,Electronics,Brand5,South,Marketplace,Consumer,8,74.99,0.2,479.94,296.0,183.94,Card
+ORD00774,2025-09-19,C0325,P006,Desk Lamp,Office,Brand1,West,Online,Small Business,5,34.99,0.15,148.71,80.0,68.71,UPI
+ORD00212,2025-09-19,C0235,P006,Desk Lamp,Office,Brand1,North,Retail Store,Consumer,3,34.99,0.1,94.47,48.0,46.47,Cash on Delivery
+ORD00395,2025-09-20,C0223,P002,Mechanical Keyboard,Accessories,Brand2,Central,Online,Small Business,3,79.99,0.1,215.97,126.0,89.97,UPI
+ORD00236,2025-09-20,C0105,P010,Headphones,Electronics,Brand5,Central,Retail Store,Small Business,2,74.99,0.0,149.98,74.0,75.98,Net Banking
+ORD00225,2025-09-21,C0353,P007,Water Bottle,Lifestyle,Brand2,East,Marketplace,Small Business,2,19.99,0.1,35.98,16.0,19.98,Cash on Delivery
+ORD01119,2025-09-21,C0308,P008,Backpack,Lifestyle,Brand3,North,Retail Store,Small Business,10,59.99,0.1,539.91,280.0,259.91,Net Banking
+ORD01208,2025-09-21,C0290,P004,Laptop Stand,Office,Brand4,West,Retail Store,Consumer,2,44.99,0.1,80.98,42.0,38.98,Net Banking
+ORD00793,2025-09-21,C0393,P003,USB-C Hub,Accessories,Brand3,West,Online,Small Business,5,49.99,0.05,237.45,120.0,117.45,UPI
+ORD00727,2025-09-21,C0220,P011,Monitor Arm,Office,Brand1,West,Online,Small Business,2,84.99,0.0,169.98,78.0,91.98,UPI
+ORD00697,2025-09-21,C0282,P004,Laptop Stand,Office,Brand4,West,Marketplace,Consumer,1,44.99,0.0,44.99,21.0,23.99,Cash on Delivery
+ORD00174,2025-09-21,C0345,P010,Headphones,Electronics,Brand5,North,Online,Corporate,3,74.99,0.05,213.72,111.0,102.72,UPI
+ORD00681,2025-09-22,C0004,P009,HD Webcam,Electronics,Brand4,South,Marketplace,Corporate,10,64.99,0.0,649.9,310.0,339.9,Card
+ORD00676,2025-09-22,C0347,P010,Headphones,Electronics,Brand5,Central,Online,Consumer,1,74.99,0.0,74.99,37.0,37.99,Card
+ORD01137,2025-09-22,C0073,P005,Notebook Set,Stationery,Brand5,Central,Marketplace,Consumer,2,9.99,0.0,19.98,7.0,12.98,UPI
+ORD00461,2025-09-22,C0094,P011,Monitor Arm,Office,Brand1,South,Marketplace,Small Business,4,84.99,0.0,339.96,156.0,183.96,UPI
+ORD00713,2025-09-23,C0326,P008,Backpack,Lifestyle,Brand3,North,Retail Store,Small Business,1,59.99,0.0,59.99,28.0,31.99,UPI
+ORD00318,2025-09-23,C0274,P004,Laptop Stand,Office,Brand4,South,Marketplace,Small Business,2,44.99,0.0,89.98,42.0,47.98,Net Banking
+ORD01033,2025-09-24,C0159,P012,Phone Charger,Electronics,Brand2,West,Marketplace,Consumer,3,17.99,0.1,48.57,21.0,27.57,Net Banking
+ORD00731,2025-09-24,C0285,P008,Backpack,Lifestyle,Brand3,West,Retail Store,Consumer,5,59.99,0.0,299.95,140.0,159.95,Card
+ORD00737,2025-09-24,C0264,P003,USB-C Hub,Accessories,Brand3,East,Online,Consumer,2,49.99,0.2,79.98,48.0,31.98,Card
+ORD00317,2025-09-24,C0242,P003,USB-C Hub,Accessories,Brand3,North,Online,Small Business,1,49.99,0.1,44.99,24.0,20.99,UPI
+ORD00760,2025-09-24,C0326,P012,Phone Charger,Electronics,Brand2,East,Marketplace,Consumer,3,17.99,0.1,48.57,21.0,27.57,UPI
+ORD01232,2025-09-25,C0371,P007,Water Bottle,Lifestyle,Brand2,East,Online,Small Business,3,19.99,0.0,59.97,24.0,35.97,Card
+ORD01218,2025-09-25,C0329,P009,HD Webcam,Electronics,Brand4,North,Marketplace,Small Business,1,64.99,0.1,58.49,31.0,27.49,Cash on Delivery
+ORD01009,2025-09-25,C0296,P005,Notebook Set,Stationery,Brand5,South,Marketplace,Small Business,5,9.99,0.0,49.95,17.5,32.45,UPI
+ORD00557,2025-09-26,C0121,P009,HD Webcam,Electronics,Brand4,East,Retail Store,Consumer,4,64.99,0.0,259.96,124.0,135.96,Card
+ORD01349,2025-09-26,C0054,P004,Laptop Stand,Office,Brand4,Central,Retail Store,Corporate,1,44.99,0.1,40.49,21.0,19.49,Card
+ORD00886,2025-09-26,C0141,P011,Monitor Arm,Office,Brand1,South,Marketplace,Corporate,2,84.99,0.15,144.48,78.0,66.48,Cash on Delivery
+ORD00631,2025-09-26,C0382,P009,HD Webcam,Electronics,Brand4,North,Marketplace,Small Business,1,64.99,0.0,64.99,31.0,33.99,Net Banking
+ORD01002,2025-09-26,C0025,P002,Mechanical Keyboard,Accessories,Brand2,Central,Marketplace,Small Business,2,79.99,0.1,143.98,84.0,59.98,Cash on Delivery
+ORD00662,2025-09-26,C0199,P003,USB-C Hub,Accessories,Brand3,Central,Online,Small Business,3,49.99,0.05,142.47,72.0,70.47,Cash on Delivery
+ORD00377,2025-09-26,C0087,P003,USB-C Hub,Accessories,Brand3,West,Marketplace,Small Business,2,49.99,0.1,89.98,48.0,41.98,UPI
+ORD00013,2025-09-26,C0024,P009,HD Webcam,Electronics,Brand4,Central,Retail Store,Small Business,1,64.99,0.1,58.49,31.0,27.49,Net Banking
+ORD00215,2025-09-26,C0006,P008,Backpack,Lifestyle,Brand3,West,Marketplace,Corporate,2,59.99,0.0,119.98,56.0,63.98,UPI
+ORD01449,2025-09-27,C0119,P007,Water Bottle,Lifestyle,Brand2,South,Retail Store,Small Business,4,19.99,0.1,71.96,32.0,39.96,Net Banking
+ORD00603,2025-09-27,C0096,P003,USB-C Hub,Accessories,Brand3,South,Online,Small Business,1,49.99,0.1,44.99,24.0,20.99,UPI
+ORD00739,2025-09-27,C0151,P006,Desk Lamp,Office,Brand1,West,Marketplace,Small Business,1,34.99,0.1,31.49,16.0,15.49,UPI
+ORD01282,2025-09-27,C0225,P012,Phone Charger,Electronics,Brand2,South,Retail Store,Small Business,1,17.99,0.0,17.99,7.0,10.99,Cash on Delivery
+ORD00757,2025-09-27,C0057,P010,Headphones,Electronics,Brand5,West,Marketplace,Small Business,1,74.99,0.15,63.74,37.0,26.74,UPI
+ORD00432,2025-09-27,C0239,P006,Desk Lamp,Office,Brand1,North,Online,Corporate,1,34.99,0.0,34.99,16.0,18.99,UPI
+ORD00471,2025-09-27,C0142,P010,Headphones,Electronics,Brand5,North,Marketplace,Consumer,3,74.99,0.0,224.97,111.0,113.97,UPI
+ORD00805,2025-09-27,C0279,P011,Monitor Arm,Office,Brand1,West,Retail Store,Consumer,1,84.99,0.05,80.74,39.0,41.74,Card
+ORD01281,2025-09-28,C0373,P004,Laptop Stand,Office,Brand4,East,Online,Consumer,5,44.99,0.15,191.21,105.0,86.21,Cash on Delivery
+ORD01394,2025-09-28,C0392,P011,Monitor Arm,Office,Brand1,South,Online,Corporate,3,84.99,0.0,254.97,117.0,137.97,Card
+ORD00062,2025-09-29,C0256,P004,Laptop Stand,Office,Brand4,East,Retail Store,Corporate,2,44.99,0.1,80.98,42.0,38.98,UPI
+ORD01139,2025-09-29,C0006,P002,Mechanical Keyboard,Accessories,Brand2,East,Retail Store,Consumer,1,79.99,0.0,79.99,42.0,37.99,Card
+ORD00059,2025-09-29,C0054,P012,Phone Charger,Electronics,Brand2,North,Online,Consumer,1,17.99,0.0,17.99,7.0,10.99,UPI
+ORD00878,2025-09-29,C0331,P002,Mechanical Keyboard,Accessories,Brand2,West,Retail Store,Consumer,2,79.99,0.05,151.98,84.0,67.98,Card
+ORD01036,2025-09-29,C0018,P012,Phone Charger,Electronics,Brand2,North,Marketplace,Consumer,1,17.99,0.15,15.29,7.0,8.29,Net Banking
+ORD00378,2025-09-30,C0223,P011,Monitor Arm,Office,Brand1,East,Marketplace,Small Business,1,84.99,0.0,84.99,39.0,45.99,Cash on Delivery
+ORD00391,2025-09-30,C0324,P003,USB-C Hub,Accessories,Brand3,South,Online,Small Business,4,49.99,0.0,199.96,96.0,103.96,Card
+ORD00512,2025-09-30,C0110,P005,Notebook Set,Stationery,Brand5,North,Online,Small Business,1,9.99,0.0,9.99,3.5,6.49,Card
+ORD00463,2025-10-01,C0251,P002,Mechanical Keyboard,Accessories,Brand2,West,Retail Store,Small Business,1,79.99,0.1,71.99,42.0,29.99,Net Banking
+ORD01234,2025-10-01,C0205,P003,USB-C Hub,Accessories,Brand3,South,Online,Small Business,1,49.99,0.2,39.99,24.0,15.99,UPI
+ORD00895,2025-10-01,C0342,P006,Desk Lamp,Office,Brand1,Central,Marketplace,Consumer,3,34.99,0.0,104.97,48.0,56.97,Card
+ORD00360,2025-10-01,C0253,P009,HD Webcam,Electronics,Brand4,Central,Online,Corporate,1,64.99,0.1,58.49,31.0,27.49,UPI
+ORD00493,2025-10-02,C0153,P004,Laptop Stand,Office,Brand4,West,Retail Store,Corporate,4,44.99,0.15,152.97,84.0,68.97,Cash on Delivery
+ORD01065,2025-10-02,C0201,P006,Desk Lamp,Office,Brand1,West,Marketplace,Corporate,1,34.99,0.15,29.74,16.0,13.74,Cash on Delivery
+ORD01378,2025-10-02,C0128,P012,Phone Charger,Electronics,Brand2,South,Retail Store,Corporate,4,17.99,0.0,71.96,28.0,43.96,Card
+ORD01098,2025-10-03,C0203,P009,HD Webcam,Electronics,Brand4,South,Retail Store,Corporate,1,64.99,0.15,55.24,31.0,24.24,UPI
+ORD00247,2025-10-04,C0021,P012,Phone Charger,Electronics,Brand2,South,Online,Corporate,1,17.99,0.1,16.19,7.0,9.19,Cash on Delivery
+ORD00234,2025-10-04,C0128,P011,Monitor Arm,Office,Brand1,South,Retail Store,Consumer,1,84.99,0.05,80.74,39.0,41.74,Net Banking
+ORD01073,2025-10-04,C0340,P009,HD Webcam,Electronics,Brand4,Central,Marketplace,Small Business,2,64.99,0.0,129.98,62.0,67.98,UPI
+ORD00042,2025-10-04,C0048,P003,USB-C Hub,Accessories,Brand3,West,Retail Store,Small Business,1,49.99,0.05,47.49,24.0,23.49,Net Banking
+ORD01204,2025-10-05,C0296,P011,Monitor Arm,Office,Brand1,Central,Retail Store,Consumer,3,84.99,0.15,216.72,117.0,99.72,Net Banking
+ORD00014,2025-10-05,C0258,P004,Laptop Stand,Office,Brand4,East,Retail Store,Small Business,5,44.99,0.2,179.96,105.0,74.96,Cash on Delivery
+ORD01301,2025-10-05,C0230,P010,Headphones,Electronics,Brand5,Central,Marketplace,Small Business,1,74.99,0.0,74.99,37.0,37.99,Card
+ORD00051,2025-10-05,C0328,P004,Laptop Stand,Office,Brand4,Central,Marketplace,Consumer,1,44.99,0.0,44.99,21.0,23.99,Cash on Delivery
+ORD00742,2025-10-06,C0133,P008,Backpack,Lifestyle,Brand3,East,Online,Corporate,4,59.99,0.0,239.96,112.0,127.96,Card
+ORD00714,2025-10-06,C0067,P002,Mechanical Keyboard,Accessories,Brand2,East,Online,Consumer,1,79.99,0.1,71.99,42.0,29.99,Net Banking
+ORD00207,2025-10-06,C0105,P012,Phone Charger,Electronics,Brand2,West,Online,Corporate,3,17.99,0.1,48.57,21.0,27.57,Cash on Delivery
+ORD01134,2025-10-06,C0038,P007,Water Bottle,Lifestyle,Brand2,Central,Online,Corporate,2,19.99,0.0,39.98,16.0,23.98,UPI
+ORD01275,2025-10-06,C0235,P007,Water Bottle,Lifestyle,Brand2,West,Marketplace,Small Business,2,19.99,0.1,35.98,16.0,19.98,Net Banking
+ORD00128,2025-10-07,C0180,P008,Backpack,Lifestyle,Brand3,Central,Retail Store,Consumer,1,59.99,0.15,50.99,28.0,22.99,Net Banking
+ORD00489,2025-10-07,C0194,P003,USB-C Hub,Accessories,Brand3,North,Online,Small Business,1,49.99,0.0,49.99,24.0,25.99,Net Banking
+ORD00423,2025-10-07,C0212,P010,Headphones,Electronics,Brand5,Central,Retail Store,Small Business,3,74.99,0.0,224.97,111.0,113.97,UPI
+ORD00657,2025-10-07,C0132,P006,Desk Lamp,Office,Brand1,East,Online,Small Business,3,34.99,0.1,94.47,48.0,46.47,Net Banking
+ORD00089,2025-10-08,C0275,P011,Monitor Arm,Office,Brand1,North,Online,Consumer,3,84.99,0.0,254.97,117.0,137.97,Cash on Delivery
+ORD01148,2025-10-08,C0354,P010,Headphones,Electronics,Brand5,Central,Online,Corporate,1,74.99,0.15,63.74,37.0,26.74,Net Banking
+ORD00320,2025-10-08,C0189,P004,Laptop Stand,Office,Brand4,Central,Online,Small Business,1,44.99,0.0,44.99,21.0,23.99,Card
+ORD00911,2025-10-09,C0014,P007,Water Bottle,Lifestyle,Brand2,East,Online,Small Business,3,19.99,0.15,50.97,24.0,26.97,Net Banking
+ORD00370,2025-10-09,C0393,P010,Headphones,Electronics,Brand5,North,Marketplace,Consumer,8,74.99,0.0,599.92,296.0,303.92,Net Banking
+ORD00645,2025-10-09,C0273,P005,Notebook Set,Stationery,Brand5,West,Marketplace,Corporate,1,9.99,0.1,8.99,3.5,5.49,Net Banking
+ORD01058,2025-10-09,C0261,P011,Monitor Arm,Office,Brand1,West,Online,Consumer,1,84.99,0.05,80.74,39.0,41.74,Cash on Delivery
+ORD01061,2025-10-09,C0247,P007,Water Bottle,Lifestyle,Brand2,East,Marketplace,Consumer,2,19.99,0.0,39.98,16.0,23.98,Card
+ORD00173,2025-10-09,C0040,P004,Laptop Stand,Office,Brand4,East,Marketplace,Consumer,5,44.99,0.0,224.95,105.0,119.95,Card
+ORD00864,2025-10-09,C0076,P002,Mechanical Keyboard,Accessories,Brand2,West,Online,Consumer,1,79.99,0.1,71.99,42.0,29.99,Card
+ORD01339,2025-10-10,C0375,P003,USB-C Hub,Accessories,Brand3,North,Online,Consumer,2,49.99,0.05,94.98,48.0,46.98,Card
+ORD00002,2025-10-10,C0325,P004,Laptop Stand,Office,Brand4,East,Retail Store,Small Business,2,44.99,0.1,80.98,42.0,38.98,Card
+ORD00734,2025-10-10,C0338,P002,Mechanical Keyboard,Accessories,Brand2,North,Online,Small Business,3,79.99,0.05,227.97,126.0,101.97,Card
+ORD01278,2025-10-10,C0352,P011,Monitor Arm,Office,Brand1,Central,Retail Store,Small Business,1,84.99,0.1,76.49,39.0,37.49,Net Banking
+ORD01469,2025-10-11,C0078,P009,HD Webcam,Electronics,Brand4,West,Retail Store,Small Business,1,64.99,0.15,55.24,31.0,24.24,Net Banking
+ORD00836,2025-10-11,C0170,P007,Water Bottle,Lifestyle,Brand2,Central,Retail Store,Consumer,2,19.99,0.0,39.98,16.0,23.98,Net Banking
+ORD01242,2025-10-11,C0254,P002,Mechanical Keyboard,Accessories,Brand2,South,Online,Consumer,3,79.99,0.1,215.97,126.0,89.97,Card
+ORD00815,2025-10-11,C0124,P003,USB-C Hub,Accessories,Brand3,West,Retail Store,Small Business,2,49.99,0.1,89.98,48.0,41.98,UPI
+ORD00402,2025-10-11,C0288,P007,Water Bottle,Lifestyle,Brand2,South,Online,Small Business,1,19.99,0.0,19.99,8.0,11.99,Net Banking
+ORD01498,2025-10-12,C0371,P005,Notebook Set,Stationery,Brand5,West,Retail Store,Corporate,2,9.99,0.1,17.98,7.0,10.98,Card
+ORD00598,2025-10-12,C0042,P011,Monitor Arm,Office,Brand1,Central,Retail Store,Consumer,1,84.99,0.0,84.99,39.0,45.99,Card
+ORD00050,2025-10-12,C0010,P001,Wireless Mouse,Accessories,Brand1,South,Retail Store,Small Business,1,34.99,0.1,31.49,18.5,12.99,UPI
+ORD01441,2025-10-12,C0182,P009,HD Webcam,Electronics,Brand4,Central,Retail Store,Corporate,2,64.99,0.15,110.48,62.0,48.48,Net Banking
+ORD00112,2025-10-12,C0209,P002,Mechanical Keyboard,Accessories,Brand2,Central,Marketplace,Consumer,4,79.99,0.05,303.96,168.0,135.96,Net Banking
+ORD00766,2025-10-12,C0239,P002,Mechanical Keyboard,Accessories,Brand2,East,Marketplace,Consumer,10,79.99,0.05,759.9,420.0,339.9,Net Banking
+ORD01313,2025-10-12,C0009,P003,USB-C Hub,Accessories,Brand3,Central,Marketplace,Small Business,2,49.99,0.0,99.98,48.0,51.98,Cash on Delivery
+ORD00107,2025-10-12,C0040,P002,Mechanical Keyboard,Accessories,Brand2,South,Marketplace,Corporate,8,79.99,0.1,575.93,336.0,239.93,Net Banking
+ORD00210,2025-10-12,C0400,P003,USB-C Hub,Accessories,Brand3,West,Retail Store,Small Business,1,49.99,0.0,49.99,24.0,25.99,UPI
+ORD00602,2025-10-12,C0299,P009,HD Webcam,Electronics,Brand4,West,Online,Small Business,3,64.99,0.0,194.97,93.0,101.97,UPI
+ORD00025,2025-10-13,C0280,P008,Backpack,Lifestyle,Brand3,South,Marketplace,Corporate,2,59.99,0.05,113.98,56.0,57.98,Net Banking
+ORD01212,2025-10-13,C0357,P001,Wireless Mouse,Accessories,Brand1,South,Online,Corporate,2,34.99,0.2,55.98,37.0,18.98,Net Banking
+ORD00278,2025-10-13,C0083,P002,Mechanical Keyboard,Accessories,Brand2,Central,Online,Corporate,1,79.99,0.05,75.99,42.0,33.99,Card
+ORD00806,2025-10-13,C0173,P002,Mechanical Keyboard,Accessories,Brand2,East,Online,Small Business,2,79.99,0.05,151.98,84.0,67.98,UPI
+ORD00690,2025-10-13,C0250,P008,Backpack,Lifestyle,Brand3,South,Retail Store,Small Business,5,59.99,0.2,239.96,140.0,99.96,Net Banking
+ORD00476,2025-10-14,C0087,P001,Wireless Mouse,Accessories,Brand1,West,Online,Corporate,4,34.99,0.05,132.96,74.0,58.96,Card
+ORD00725,2025-10-14,C0129,P005,Notebook Set,Stationery,Brand5,East,Marketplace,Small Business,1,9.99,0.15,8.49,3.5,4.99,UPI
+ORD01416,2025-10-14,C0074,P006,Desk Lamp,Office,Brand1,Central,Online,Corporate,2,34.99,0.1,62.98,32.0,30.98,Card
+ORD00613,2025-10-14,C0338,P011,Monitor Arm,Office,Brand1,North,Retail Store,Small Business,4,84.99,0.0,339.96,156.0,183.96,Net Banking
+ORD00016,2025-10-14,C0007,P012,Phone Charger,Electronics,Brand2,East,Retail Store,Small Business,2,17.99,0.05,34.18,14.0,20.18,Net Banking
+ORD00955,2025-10-14,C0041,P010,Headphones,Electronics,Brand5,West,Retail Store,Small Business,1,74.99,0.1,67.49,37.0,30.49,Net Banking
+ORD00918,2025-10-14,C0294,P004,Laptop Stand,Office,Brand4,West,Online,Consumer,4,44.99,0.0,179.96,84.0,95.96,UPI
+ORD00160,2025-10-14,C0036,P004,Laptop Stand,Office,Brand4,West,Marketplace,Small Business,1,44.99,0.15,38.24,21.0,17.24,UPI
+ORD01430,2025-10-15,C0119,P008,Backpack,Lifestyle,Brand3,West,Online,Consumer,2,59.99,0.0,119.98,56.0,63.98,Net Banking
+ORD00249,2025-10-15,C0224,P010,Headphones,Electronics,Brand5,Central,Marketplace,Corporate,1,74.99,0.15,63.74,37.0,26.74,UPI
+ORD00990,2025-10-15,C0139,P005,Notebook Set,Stationery,Brand5,Central,Online,Small Business,2,9.99,0.05,18.98,7.0,11.98,UPI
+ORD00213,2025-10-15,C0011,P011,Monitor Arm,Office,Brand1,West,Marketplace,Consumer,3,84.99,0.05,242.22,117.0,125.22,Card
+ORD00106,2025-10-15,C0294,P011,Monitor Arm,Office,Brand1,South,Online,Corporate,2,84.99,0.0,169.98,78.0,91.98,UPI
+ORD01461,2025-10-16,C0390,P012,Phone Charger,Electronics,Brand2,South,Retail Store,Small Business,2,17.99,0.05,34.18,14.0,20.18,Cash on Delivery
+ORD01133,2025-10-17,C0313,P011,Monitor Arm,Office,Brand1,South,Marketplace,Consumer,10,84.99,0.0,849.9,390.0,459.9,UPI
+ORD00559,2025-10-17,C0221,P005,Notebook Set,Stationery,Brand5,North,Retail Store,Small Business,1,9.99,0.15,8.49,3.5,4.99,UPI
+ORD01414,2025-10-17,C0337,P003,USB-C Hub,Accessories,Brand3,Central,Online,Corporate,3,49.99,0.1,134.97,72.0,62.97,Card
+ORD01254,2025-10-17,C0285,P008,Backpack,Lifestyle,Brand3,South,Marketplace,Consumer,1,59.99,0.05,56.99,28.0,28.99,Cash on Delivery
+ORD00639,2025-10-17,C0034,P007,Water Bottle,Lifestyle,Brand2,North,Marketplace,Small Business,1,19.99,0.05,18.99,8.0,10.99,Card
+ORD00261,2025-10-17,C0115,P005,Notebook Set,Stationery,Brand5,South,Retail Store,Small Business,3,9.99,0.05,28.47,10.5,17.97,UPI
+ORD00745,2025-10-18,C0014,P009,HD Webcam,Electronics,Brand4,South,Retail Store,Corporate,1,64.99,0.1,58.49,31.0,27.49,Card
+ORD00135,2025-10-18,C0061,P005,Notebook Set,Stationery,Brand5,West,Retail Store,Corporate,8,9.99,0.1,71.93,28.0,43.93,Net Banking
+ORD00484,2025-10-18,C0139,P010,Headphones,Electronics,Brand5,South,Online,Corporate,4,74.99,0.15,254.97,148.0,106.97,Net Banking
+ORD00105,2025-10-18,C0218,P002,Mechanical Keyboard,Accessories,Brand2,South,Marketplace,Corporate,2,79.99,0.05,151.98,84.0,67.98,Card
+ORD00692,2025-10-18,C0390,P005,Notebook Set,Stationery,Brand5,North,Marketplace,Corporate,5,9.99,0.0,49.95,17.5,32.45,UPI
+ORD00071,2025-10-18,C0385,P001,Wireless Mouse,Accessories,Brand1,East,Retail Store,Small Business,2,34.99,0.1,62.98,37.0,25.98,Card
+ORD00716,2025-10-19,C0237,P005,Notebook Set,Stationery,Brand5,East,Retail Store,Consumer,2,9.99,0.0,19.98,7.0,12.98,Net Banking
+ORD01012,2025-10-19,C0201,P011,Monitor Arm,Office,Brand1,North,Marketplace,Corporate,2,84.99,0.05,161.48,78.0,83.48,Card
+ORD00591,2025-10-20,C0015,P011,Monitor Arm,Office,Brand1,North,Marketplace,Small Business,1,84.99,0.15,72.24,39.0,33.24,Card
+ORD00852,2025-10-20,C0138,P010,Headphones,Electronics,Brand5,South,Online,Small Business,4,74.99,0.1,269.96,148.0,121.96,Card
+ORD01284,2025-10-20,C0096,P011,Monitor Arm,Office,Brand1,North,Retail Store,Small Business,3,84.99,0.1,229.47,117.0,112.47,Net Banking
+ORD00686,2025-10-20,C0340,P004,Laptop Stand,Office,Brand4,East,Marketplace,Consumer,10,44.99,0.1,404.91,210.0,194.91,Net Banking
+ORD01260,2025-10-20,C0167,P006,Desk Lamp,Office,Brand1,East,Retail Store,Small Business,3,34.99,0.0,104.97,48.0,56.97,Card
+ORD00596,2025-10-20,C0395,P010,Headphones,Electronics,Brand5,North,Marketplace,Corporate,3,74.99,0.15,191.22,111.0,80.22,Card
+ORD01087,2025-10-20,C0158,P005,Notebook Set,Stationery,Brand5,South,Retail Store,Consumer,1,9.99,0.2,7.99,3.5,4.49,Net Banking
+ORD00860,2025-10-20,C0381,P003,USB-C Hub,Accessories,Brand3,North,Marketplace,Consumer,2,49.99,0.1,89.98,48.0,41.98,UPI
+ORD00428,2025-10-21,C0137,P002,Mechanical Keyboard,Accessories,Brand2,South,Online,Small Business,3,79.99,0.05,227.97,126.0,101.97,Net Banking
+ORD00103,2025-10-21,C0193,P010,Headphones,Electronics,Brand5,East,Retail Store,Small Business,3,74.99,0.1,202.47,111.0,91.47,Net Banking
+ORD00472,2025-10-21,C0386,P012,Phone Charger,Electronics,Brand2,West,Retail Store,Consumer,3,17.99,0.0,53.97,21.0,32.97,Cash on Delivery
+ORD01199,2025-10-21,C0304,P002,Mechanical Keyboard,Accessories,Brand2,South,Online,Consumer,1,79.99,0.0,79.99,42.0,37.99,Card
+ORD00092,2025-10-21,C0358,P005,Notebook Set,Stationery,Brand5,East,Marketplace,Small Business,1,9.99,0.0,9.99,3.5,6.49,Net Banking
+ORD00551,2025-10-21,C0262,P003,USB-C Hub,Accessories,Brand3,North,Marketplace,Small Business,1,49.99,0.0,49.99,24.0,25.99,Cash on Delivery
+ORD00654,2025-10-21,C0119,P007,Water Bottle,Lifestyle,Brand2,South,Online,Consumer,1,19.99,0.0,19.99,8.0,11.99,Cash on Delivery
+ORD01334,2025-10-22,C0265,P007,Water Bottle,Lifestyle,Brand2,East,Marketplace,Small Business,1,19.99,0.05,18.99,8.0,10.99,Card
+ORD00291,2025-10-22,C0229,P008,Backpack,Lifestyle,Brand3,West,Marketplace,Consumer,1,59.99,0.0,59.99,28.0,31.99,Cash on Delivery
+ORD01001,2025-10-23,C0239,P009,HD Webcam,Electronics,Brand4,East,Retail Store,Consumer,2,64.99,0.0,129.98,62.0,67.98,Net Banking
+ORD00227,2025-10-23,C0398,P012,Phone Charger,Electronics,Brand2,South,Retail Store,Consumer,1,17.99,0.05,17.09,7.0,10.09,UPI
+ORD00837,2025-10-23,C0334,P006,Desk Lamp,Office,Brand1,South,Online,Consumer,1,34.99,0.15,29.74,16.0,13.74,Net Banking
+ORD01219,2025-10-23,C0155,P007,Water Bottle,Lifestyle,Brand2,West,Marketplace,Consumer,8,19.99,0.0,159.92,64.0,95.92,Cash on Delivery
+ORD00336,2025-10-23,C0045,P002,Mechanical Keyboard,Accessories,Brand2,South,Online,Consumer,1,79.99,0.1,71.99,42.0,29.99,Cash on Delivery
+ORD00885,2025-10-24,C0304,P003,USB-C Hub,Accessories,Brand3,North,Online,Consumer,2,49.99,0.2,79.98,48.0,31.98,UPI
+ORD01426,2025-10-25,C0165,P003,USB-C Hub,Accessories,Brand3,West,Marketplace,Corporate,5,49.99,0.15,212.46,120.0,92.46,Cash on Delivery
+ORD00166,2025-10-25,C0148,P005,Notebook Set,Stationery,Brand5,North,Online,Corporate,1,9.99,0.0,9.99,3.5,6.49,UPI
+ORD00514,2025-10-26,C0375,P012,Phone Charger,Electronics,Brand2,Central,Online,Corporate,4,17.99,0.05,68.36,28.0,40.36,Net Banking
+ORD00741,2025-10-26,C0017,P003,USB-C Hub,Accessories,Brand3,West,Retail Store,Corporate,2,49.99,0.0,99.98,48.0,51.98,Card
+ORD00849,2025-10-27,C0015,P003,USB-C Hub,Accessories,Brand3,East,Marketplace,Consumer,1,49.99,0.15,42.49,24.0,18.49,UPI
+ORD00867,2025-10-27,C0039,P005,Notebook Set,Stationery,Brand5,North,Retail Store,Corporate,1,9.99,0.1,8.99,3.5,5.49,UPI
+ORD00149,2025-10-27,C0303,P012,Phone Charger,Electronics,Brand2,South,Marketplace,Small Business,5,17.99,0.05,85.45,35.0,50.45,Card
+ORD01231,2025-10-27,C0323,P012,Phone Charger,Electronics,Brand2,West,Online,Corporate,3,17.99,0.0,53.97,21.0,32.97,Card
+ORD01025,2025-10-27,C0247,P001,Wireless Mouse,Accessories,Brand1,North,Retail Store,Small Business,2,34.99,0.1,62.98,37.0,25.98,UPI
+ORD01264,2025-10-28,C0143,P001,Wireless Mouse,Accessories,Brand1,Central,Online,Small Business,1,34.99,0.05,33.24,18.5,14.74,UPI
+ORD00028,2025-10-28,C0208,P002,Mechanical Keyboard,Accessories,Brand2,North,Retail Store,Small Business,4,79.99,0.0,319.96,168.0,151.96,Net Banking
+ORD00794,2025-10-29,C0111,P009,HD Webcam,Electronics,Brand4,East,Retail Store,Consumer,2,64.99,0.0,129.98,62.0,67.98,UPI
+ORD00605,2025-10-29,C0188,P011,Monitor Arm,Office,Brand1,North,Online,Consumer,10,84.99,0.1,764.91,390.0,374.91,Net Banking
+ORD00433,2025-10-29,C0009,P011,Monitor Arm,Office,Brand1,West,Marketplace,Corporate,5,84.99,0.0,424.95,195.0,229.95,UPI
+ORD00524,2025-10-29,C0157,P008,Backpack,Lifestyle,Brand3,South,Marketplace,Consumer,3,59.99,0.0,179.97,84.0,95.97,UPI
+ORD00302,2025-10-29,C0304,P006,Desk Lamp,Office,Brand1,Central,Retail Store,Consumer,8,34.99,0.1,251.93,128.0,123.93,Net Banking
+ORD01040,2025-10-29,C0397,P006,Desk Lamp,Office,Brand1,Central,Retail Store,Corporate,3,34.99,0.0,104.97,48.0,56.97,UPI
+ORD00482,2025-10-30,C0097,P008,Backpack,Lifestyle,Brand3,South,Online,Corporate,2,59.99,0.0,119.98,56.0,63.98,UPI
+ORD00038,2025-10-30,C0340,P002,Mechanical Keyboard,Accessories,Brand2,Central,Marketplace,Small Business,1,79.99,0.0,79.99,42.0,37.99,UPI
+ORD00334,2025-10-30,C0392,P001,Wireless Mouse,Accessories,Brand1,West,Retail Store,Small Business,1,34.99,0.15,29.74,18.5,11.24,Card
+ORD00553,2025-10-30,C0174,P005,Notebook Set,Stationery,Brand5,South,Online,Small Business,2,9.99,0.0,19.98,7.0,12.98,Card
+ORD00388,2025-10-31,C0226,P005,Notebook Set,Stationery,Brand5,North,Online,Corporate,5,9.99,0.0,49.95,17.5,32.45,Net Banking
+ORD00545,2025-10-31,C0046,P004,Laptop Stand,Office,Brand4,East,Retail Store,Corporate,5,44.99,0.0,224.95,105.0,119.95,Net Banking
+ORD00101,2025-10-31,C0350,P004,Laptop Stand,Office,Brand4,West,Marketplace,Corporate,8,44.99,0.0,359.92,168.0,191.92,Card
+ORD00084,2025-10-31,C0395,P005,Notebook Set,Stationery,Brand5,Central,Online,Consumer,5,9.99,0.1,44.96,17.5,27.46,UPI
+ORD00090,2025-10-31,C0233,P001,Wireless Mouse,Accessories,Brand1,North,Online,Small Business,1,34.99,0.15,29.74,18.5,11.24,Net Banking
+ORD01097,2025-11-01,C0209,P007,Water Bottle,Lifestyle,Brand2,East,Retail Store,Small Business,1,19.99,0.15,16.99,8.0,8.99,Card
+ORD00611,2025-11-01,C0125,P004,Laptop Stand,Office,Brand4,North,Marketplace,Consumer,1,44.99,0.15,38.24,21.0,17.24,Net Banking
+ORD00582,2025-11-01,C0308,P002,Mechanical Keyboard,Accessories,Brand2,South,Marketplace,Corporate,1,79.99,0.05,75.99,42.0,33.99,UPI
+ORD01080,2025-11-02,C0200,P007,Water Bottle,Lifestyle,Brand2,North,Retail Store,Corporate,1,19.99,0.2,15.99,8.0,7.99,UPI
+ORD01016,2025-11-02,C0091,P010,Headphones,Electronics,Brand5,South,Marketplace,Consumer,1,74.99,0.0,74.99,37.0,37.99,Card
+ORD00816,2025-11-02,C0299,P001,Wireless Mouse,Accessories,Brand1,West,Marketplace,Corporate,1,34.99,0.0,34.99,18.5,16.49,Net Banking
+ORD00868,2025-11-02,C0081,P003,USB-C Hub,Accessories,Brand3,North,Retail Store,Small Business,2,49.99,0.0,99.98,48.0,51.98,Net Banking
+ORD00589,2025-11-02,C0315,P004,Laptop Stand,Office,Brand4,East,Online,Small Business,1,44.99,0.1,40.49,21.0,19.49,Cash on Delivery
+ORD00019,2025-11-03,C0300,P006,Desk Lamp,Office,Brand1,South,Marketplace,Small Business,1,34.99,0.05,33.24,16.0,17.24,Net Banking
+ORD01125,2025-11-03,C0052,P012,Phone Charger,Electronics,Brand2,East,Retail Store,Small Business,5,17.99,0.0,89.95,35.0,54.95,Card
+ORD00513,2025-11-03,C0182,P002,Mechanical Keyboard,Accessories,Brand2,West,Marketplace,Small Business,1,79.99,0.0,79.99,42.0,37.99,Net Banking
+ORD00963,2025-11-03,C0354,P006,Desk Lamp,Office,Brand1,South,Marketplace,Consumer,4,34.99,0.1,125.96,64.0,61.96,UPI
+ORD01086,2025-11-03,C0264,P007,Water Bottle,Lifestyle,Brand2,North,Marketplace,Small Business,3,19.99,0.0,59.97,24.0,35.97,UPI
+ORD00459,2025-11-03,C0356,P008,Backpack,Lifestyle,Brand3,North,Online,Corporate,2,59.99,0.15,101.98,56.0,45.98,UPI
+ORD01500,2025-11-04,C0068,P008,Backpack,Lifestyle,Brand3,East,Retail Store,Consumer,1,59.99,0.0,59.99,28.0,31.99,Card
+ORD01093,2025-11-04,C0039,P007,Water Bottle,Lifestyle,Brand2,East,Online,Consumer,2,19.99,0.0,39.98,16.0,23.98,Card
+ORD00590,2025-11-04,C0100,P001,Wireless Mouse,Accessories,Brand1,East,Retail Store,Corporate,2,34.99,0.05,66.48,37.0,29.48,Net Banking
+ORD01024,2025-11-04,C0335,P005,Notebook Set,Stationery,Brand5,South,Marketplace,Consumer,2,9.99,0.2,15.98,7.0,8.98,Card
+ORD01126,2025-11-04,C0048,P007,Water Bottle,Lifestyle,Brand2,Central,Marketplace,Corporate,8,19.99,0.05,151.92,64.0,87.92,Net Banking
+ORD00093,2025-11-04,C0324,P005,Notebook Set,Stationery,Brand5,West,Online,Corporate,1,9.99,0.0,9.99,3.5,6.49,Card
+ORD00361,2025-11-05,C0321,P009,HD Webcam,Electronics,Brand4,South,Marketplace,Small Business,1,64.99,0.0,64.99,31.0,33.99,Card
+ORD00723,2025-11-05,C0100,P001,Wireless Mouse,Accessories,Brand1,East,Online,Small Business,1,34.99,0.0,34.99,18.5,16.49,Card
+ORD00865,2025-11-05,C0086,P010,Headphones,Electronics,Brand5,East,Retail Store,Small Business,2,74.99,0.15,127.48,74.0,53.48,Cash on Delivery
+ORD00775,2025-11-05,C0080,P003,USB-C Hub,Accessories,Brand3,South,Retail Store,Small Business,1,49.99,0.0,49.99,24.0,25.99,Net Banking
+ORD01144,2025-11-05,C0136,P006,Desk Lamp,Office,Brand1,North,Online,Consumer,3,34.99,0.0,104.97,48.0,56.97,Card
+ORD00477,2025-11-06,C0176,P012,Phone Charger,Electronics,Brand2,North,Marketplace,Corporate,4,17.99,0.0,71.96,28.0,43.96,UPI
+ORD01163,2025-11-06,C0219,P002,Mechanical Keyboard,Accessories,Brand2,East,Marketplace,Corporate,2,79.99,0.1,143.98,84.0,59.98,Card
+ORD00650,2025-11-06,C0122,P011,Monitor Arm,Office,Brand1,South,Online,Small Business,1,84.99,0.1,76.49,39.0,37.49,Net Banking
+ORD00856,2025-11-07,C0300,P005,Notebook Set,Stationery,Brand5,East,Marketplace,Small Business,3,9.99,0.0,29.97,10.5,19.47,Cash on Delivery
+ORD00780,2025-11-07,C0176,P009,HD Webcam,Electronics,Brand4,Central,Marketplace,Corporate,4,64.99,0.1,233.96,124.0,109.96,UPI
+ORD00560,2025-11-07,C0220,P005,Notebook Set,Stationery,Brand5,Central,Online,Consumer,1,9.99,0.05,9.49,3.5,5.99,Net Banking
+ORD01465,2025-11-07,C0058,P009,HD Webcam,Electronics,Brand4,South,Marketplace,Consumer,2,64.99,0.0,129.98,62.0,67.98,Card
+ORD01158,2025-11-07,C0067,P004,Laptop Stand,Office,Brand4,East,Online,Consumer,2,44.99,0.1,80.98,42.0,38.98,Card
+ORD01007,2025-11-07,C0083,P006,Desk Lamp,Office,Brand1,North,Retail Store,Small Business,1,34.99,0.15,29.74,16.0,13.74,Card
+ORD01150,2025-11-07,C0148,P004,Laptop Stand,Office,Brand4,East,Retail Store,Small Business,1,44.99,0.05,42.74,21.0,21.74,Net Banking
+ORD00297,2025-11-07,C0304,P012,Phone Charger,Electronics,Brand2,West,Retail Store,Small Business,2,17.99,0.15,30.58,14.0,16.58,Cash on Delivery
+ORD00882,2025-11-07,C0023,P006,Desk Lamp,Office,Brand1,East,Online,Corporate,4,34.99,0.1,125.96,64.0,61.96,Net Banking
+ORD01401,2025-11-08,C0353,P007,Water Bottle,Lifestyle,Brand2,South,Marketplace,Small Business,1,19.99,0.1,17.99,8.0,9.99,Card
+ORD00643,2025-11-08,C0049,P012,Phone Charger,Electronics,Brand2,West,Online,Small Business,2,17.99,0.0,35.98,14.0,21.98,Card
+ORD01127,2025-11-08,C0302,P012,Phone Charger,Electronics,Brand2,Central,Online,Corporate,2,17.99,0.1,32.38,14.0,18.38,Card
+ORD01314,2025-11-08,C0236,P012,Phone Charger,Electronics,Brand2,South,Marketplace,Corporate,1,17.99,0.1,16.19,7.0,9.19,Card
+ORD00835,2025-11-08,C0235,P007,Water Bottle,Lifestyle,Brand2,Central,Marketplace,Small Business,4,19.99,0.1,71.96,32.0,39.96,UPI
+ORD01310,2025-11-08,C0105,P003,USB-C Hub,Accessories,Brand3,South,Marketplace,Corporate,1,49.99,0.0,49.99,24.0,25.99,Cash on Delivery
+ORD00146,2025-11-08,C0309,P004,Laptop Stand,Office,Brand4,East,Marketplace,Small Business,4,44.99,0.1,161.96,84.0,77.96,Card
+ORD00151,2025-11-09,C0194,P003,USB-C Hub,Accessories,Brand3,Central,Marketplace,Consumer,2,49.99,0.05,94.98,48.0,46.98,Net Banking
+ORD01042,2025-11-09,C0080,P012,Phone Charger,Electronics,Brand2,North,Online,Corporate,3,17.99,0.1,48.57,21.0,27.57,Net Banking
+ORD00125,2025-11-09,C0291,P007,Water Bottle,Lifestyle,Brand2,Central,Marketplace,Consumer,1,19.99,0.0,19.99,8.0,11.99,Cash on Delivery
+ORD01347,2025-11-09,C0104,P011,Monitor Arm,Office,Brand1,Central,Marketplace,Corporate,1,84.99,0.15,72.24,39.0,33.24,Card
+ORD00232,2025-11-09,C0204,P011,Monitor Arm,Office,Brand1,East,Retail Store,Corporate,2,84.99,0.05,161.48,78.0,83.48,Card
+ORD00006,2025-11-10,C0354,P003,USB-C Hub,Accessories,Brand3,Central,Online,Corporate,4,49.99,0.1,179.96,96.0,83.96,UPI
+ORD00610,2025-11-10,C0314,P004,Laptop Stand,Office,Brand4,East,Retail Store,Small Business,4,44.99,0.05,170.96,84.0,86.96,Net Banking
+ORD00037,2025-11-10,C0158,P002,Mechanical Keyboard,Accessories,Brand2,Central,Retail Store,Corporate,4,79.99,0.0,319.96,168.0,151.96,Card
+ORD01247,2025-11-10,C0176,P003,USB-C Hub,Accessories,Brand3,North,Marketplace,Corporate,2,49.99,0.0,99.98,48.0,51.98,Net Banking
+ORD01292,2025-11-10,C0158,P002,Mechanical Keyboard,Accessories,Brand2,North,Retail Store,Corporate,2,79.99,0.0,159.98,84.0,75.98,Net Banking
+ORD00668,2025-11-11,C0183,P011,Monitor Arm,Office,Brand1,North,Online,Small Business,3,84.99,0.05,242.22,117.0,125.22,UPI
+ORD01419,2025-11-11,C0295,P011,Monitor Arm,Office,Brand1,West,Online,Consumer,1,84.99,0.0,84.99,39.0,45.99,Net Banking
+ORD01486,2025-11-11,C0204,P008,Backpack,Lifestyle,Brand3,North,Marketplace,Corporate,1,59.99,0.0,59.99,28.0,31.99,UPI
+ORD00829,2025-11-12,C0143,P001,Wireless Mouse,Accessories,Brand1,North,Online,Consumer,1,34.99,0.0,34.99,18.5,16.49,Cash on Delivery
+ORD01280,2025-11-12,C0020,P001,Wireless Mouse,Accessories,Brand1,Central,Marketplace,Small Business,2,34.99,0.15,59.48,37.0,22.48,Card
+ORD00427,2025-11-12,C0026,P005,Notebook Set,Stationery,Brand5,Central,Online,Corporate,4,9.99,0.0,39.96,14.0,25.96,UPI
+ORD00504,2025-11-13,C0100,P006,Desk Lamp,Office,Brand1,Central,Retail Store,Consumer,1,34.99,0.1,31.49,16.0,15.49,UPI
+ORD01325,2025-11-13,C0218,P008,Backpack,Lifestyle,Brand3,East,Online,Small Business,1,59.99,0.1,53.99,28.0,25.99,Net Banking
+ORD00492,2025-11-13,C0294,P006,Desk Lamp,Office,Brand1,Central,Marketplace,Small Business,5,34.99,0.1,157.46,80.0,77.46,Cash on Delivery
+ORD01214,2025-11-13,C0146,P007,Water Bottle,Lifestyle,Brand2,South,Online,Corporate,5,19.99,0.0,99.95,40.0,59.95,Net Banking
+ORD01023,2025-11-14,C0299,P003,USB-C Hub,Accessories,Brand3,North,Retail Store,Corporate,1,49.99,0.05,47.49,24.0,23.49,UPI
+ORD00921,2025-11-15,C0253,P004,Laptop Stand,Office,Brand4,West,Online,Small Business,2,44.99,0.1,80.98,42.0,38.98,UPI
+ORD01408,2025-11-16,C0275,P012,Phone Charger,Electronics,Brand2,South,Retail Store,Small Business,1,17.99,0.1,16.19,7.0,9.19,UPI
+ORD01245,2025-11-16,C0335,P003,USB-C Hub,Accessories,Brand3,South,Marketplace,Consumer,1,49.99,0.0,49.99,24.0,25.99,Cash on Delivery
+ORD00396,2025-11-16,C0214,P011,Monitor Arm,Office,Brand1,West,Retail Store,Small Business,1,84.99,0.0,84.99,39.0,45.99,Card
+ORD00558,2025-11-16,C0199,P009,HD Webcam,Electronics,Brand4,South,Retail Store,Consumer,1,64.99,0.0,64.99,31.0,33.99,UPI
+ORD00812,2025-11-17,C0111,P001,Wireless Mouse,Accessories,Brand1,Central,Retail Store,Small Business,3,34.99,0.0,104.97,55.5,49.47,Card
+ORD00781,2025-11-17,C0031,P010,Headphones,Electronics,Brand5,South,Marketplace,Corporate,1,74.99,0.05,71.24,37.0,34.24,Cash on Delivery
+ORD01201,2025-11-17,C0287,P011,Monitor Arm,Office,Brand1,West,Marketplace,Consumer,2,84.99,0.05,161.48,78.0,83.48,Card
+ORD00517,2025-11-18,C0220,P005,Notebook Set,Stationery,Brand5,West,Retail Store,Small Business,2,9.99,0.0,19.98,7.0,12.98,UPI
+ORD01371,2025-11-18,C0189,P004,Laptop Stand,Office,Brand4,South,Retail Store,Small Business,2,44.99,0.1,80.98,42.0,38.98,Net Banking
+ORD01141,2025-11-18,C0251,P003,USB-C Hub,Accessories,Brand3,Central,Retail Store,Small Business,3,49.99,0.0,149.97,72.0,77.97,Card
+ORD00904,2025-11-19,C0070,P007,Water Bottle,Lifestyle,Brand2,West,Retail Store,Corporate,8,19.99,0.0,159.92,64.0,95.92,Card
+ORD01324,2025-11-20,C0242,P012,Phone Charger,Electronics,Brand2,East,Marketplace,Small Business,8,17.99,0.05,136.72,56.0,80.72,Cash on Delivery
+ORD01375,2025-11-20,C0278,P005,Notebook Set,Stationery,Brand5,Central,Marketplace,Small Business,4,9.99,0.0,39.96,14.0,25.96,UPI
+ORD01004,2025-11-20,C0251,P002,Mechanical Keyboard,Accessories,Brand2,Central,Online,Small Business,1,79.99,0.0,79.99,42.0,37.99,Cash on Delivery
+ORD00375,2025-11-20,C0397,P005,Notebook Set,Stationery,Brand5,North,Marketplace,Corporate,1,9.99,0.0,9.99,3.5,6.49,Card
+ORD00035,2025-11-21,C0206,P010,Headphones,Electronics,Brand5,East,Marketplace,Consumer,1,74.99,0.2,59.99,37.0,22.99,UPI
+ORD00565,2025-11-21,C0359,P008,Backpack,Lifestyle,Brand3,East,Retail Store,Corporate,2,59.99,0.15,101.98,56.0,45.98,Net Banking
+ORD00358,2025-11-22,C0133,P008,Backpack,Lifestyle,Brand3,North,Marketplace,Consumer,3,59.99,0.0,179.97,84.0,95.97,UPI
+ORD00048,2025-11-22,C0154,P011,Monitor Arm,Office,Brand1,West,Online,Consumer,10,84.99,0.15,722.41,390.0,332.41,Cash on Delivery
+ORD00362,2025-11-22,C0077,P004,Laptop Stand,Office,Brand4,South,Online,Small Business,1,44.99,0.05,42.74,21.0,21.74,Net Banking
+ORD01389,2025-11-22,C0003,P002,Mechanical Keyboard,Accessories,Brand2,South,Retail Store,Corporate,2,79.99,0.1,143.98,84.0,59.98,UPI
+ORD00389,2025-11-22,C0245,P001,Wireless Mouse,Accessories,Brand1,Central,Online,Small Business,1,34.99,0.1,31.49,18.5,12.99,Card
+ORD00364,2025-11-23,C0018,P005,Notebook Set,Stationery,Brand5,East,Marketplace,Small Business,3,9.99,0.1,26.97,10.5,16.47,Card
+ORD01304,2025-11-23,C0330,P001,Wireless Mouse,Accessories,Brand1,Central,Online,Corporate,1,34.99,0.0,34.99,18.5,16.49,Cash on Delivery
+ORD00579,2025-11-23,C0189,P004,Laptop Stand,Office,Brand4,South,Online,Corporate,3,44.99,0.05,128.22,63.0,65.22,Net Banking
+ORD01471,2025-11-24,C0320,P008,Backpack,Lifestyle,Brand3,South,Online,Small Business,8,59.99,0.05,455.92,224.0,231.92,UPI
+ORD00828,2025-11-24,C0225,P003,USB-C Hub,Accessories,Brand3,East,Retail Store,Corporate,1,49.99,0.0,49.99,24.0,25.99,UPI
+ORD00095,2025-11-24,C0294,P009,HD Webcam,Electronics,Brand4,North,Online,Small Business,2,64.99,0.0,129.98,62.0,67.98,UPI
+ORD00740,2025-11-24,C0161,P011,Monitor Arm,Office,Brand1,Central,Marketplace,Corporate,1,84.99,0.05,80.74,39.0,41.74,Cash on Delivery
+ORD00304,2025-11-24,C0042,P004,Laptop Stand,Office,Brand4,Central,Retail Store,Small Business,2,44.99,0.0,89.98,42.0,47.98,Net Banking
+ORD01384,2025-11-24,C0160,P001,Wireless Mouse,Accessories,Brand1,Central,Online,Small Business,4,34.99,0.0,139.96,74.0,65.96,UPI
+ORD00179,2025-11-25,C0097,P012,Phone Charger,Electronics,Brand2,East,Marketplace,Small Business,3,17.99,0.05,51.27,21.0,30.27,Card
+ORD01315,2025-11-26,C0150,P003,USB-C Hub,Accessories,Brand3,Central,Retail Store,Consumer,2,49.99,0.1,89.98,48.0,41.98,Card
+ORD01428,2025-11-26,C0158,P004,Laptop Stand,Office,Brand4,North,Marketplace,Consumer,4,44.99,0.05,170.96,84.0,86.96,Card
+ORD01206,2025-11-26,C0169,P004,Laptop Stand,Office,Brand4,South,Online,Small Business,2,44.99,0.0,89.98,42.0,47.98,UPI
+ORD01037,2025-11-26,C0112,P004,Laptop Stand,Office,Brand4,Central,Marketplace,Small Business,1,44.99,0.05,42.74,21.0,21.74,Net Banking
+ORD00220,2025-11-26,C0154,P007,Water Bottle,Lifestyle,Brand2,East,Online,Corporate,4,19.99,0.1,71.96,32.0,39.96,Net Banking
+ORD00592,2025-11-26,C0083,P004,Laptop Stand,Office,Brand4,East,Marketplace,Consumer,2,44.99,0.0,89.98,42.0,47.98,UPI
+ORD00067,2025-11-27,C0114,P012,Phone Charger,Electronics,Brand2,West,Retail Store,Small Business,1,17.99,0.05,17.09,7.0,10.09,Card
+ORD00345,2025-11-27,C0083,P009,HD Webcam,Electronics,Brand4,Central,Retail Store,Consumer,5,64.99,0.0,324.95,155.0,169.95,Cash on Delivery
+ORD01154,2025-11-28,C0224,P005,Notebook Set,Stationery,Brand5,West,Online,Consumer,2,9.99,0.05,18.98,7.0,11.98,Cash on Delivery
+ORD01108,2025-11-28,C0187,P004,Laptop Stand,Office,Brand4,North,Marketplace,Corporate,5,44.99,0.1,202.46,105.0,97.46,Cash on Delivery
+ORD01390,2025-11-28,C0343,P003,USB-C Hub,Accessories,Brand3,East,Marketplace,Corporate,1,49.99,0.15,42.49,24.0,18.49,UPI
+ORD01287,2025-11-28,C0347,P004,Laptop Stand,Office,Brand4,North,Online,Small Business,1,44.99,0.05,42.74,21.0,21.74,Card
+ORD00843,2025-11-28,C0254,P007,Water Bottle,Lifestyle,Brand2,East,Retail Store,Corporate,3,19.99,0.0,59.97,24.0,35.97,UPI
+ORD00202,2025-11-28,C0323,P003,USB-C Hub,Accessories,Brand3,West,Online,Corporate,1,49.99,0.05,47.49,24.0,23.49,UPI
+ORD00840,2025-11-29,C0303,P002,Mechanical Keyboard,Accessories,Brand2,West,Online,Small Business,2,79.99,0.1,143.98,84.0,59.98,Net Banking
+ORD00943,2025-11-30,C0012,P001,Wireless Mouse,Accessories,Brand1,West,Marketplace,Corporate,2,34.99,0.1,62.98,37.0,25.98,UPI
+ORD00642,2025-12-01,C0337,P011,Monitor Arm,Office,Brand1,East,Online,Corporate,5,84.99,0.0,424.95,195.0,229.95,Net Banking
+ORD01354,2025-12-01,C0248,P002,Mechanical Keyboard,Accessories,Brand2,West,Marketplace,Corporate,2,79.99,0.0,159.98,84.0,75.98,Cash on Delivery
+ORD00153,2025-12-01,C0091,P001,Wireless Mouse,Accessories,Brand1,Central,Online,Small Business,2,34.99,0.0,69.98,37.0,32.98,UPI
+ORD00324,2025-12-01,C0366,P011,Monitor Arm,Office,Brand1,West,Online,Small Business,2,84.99,0.0,169.98,78.0,91.98,Card
+ORD00529,2025-12-01,C0058,P007,Water Bottle,Lifestyle,Brand2,North,Marketplace,Small Business,1,19.99,0.2,15.99,8.0,7.99,UPI
+ORD01170,2025-12-01,C0018,P012,Phone Charger,Electronics,Brand2,Central,Marketplace,Small Business,2,17.99,0.15,30.58,14.0,16.58,UPI
+ORD00969,2025-12-02,C0179,P001,Wireless Mouse,Accessories,Brand1,East,Marketplace,Consumer,2,34.99,0.05,66.48,37.0,29.48,UPI
+ORD00669,2025-12-02,C0154,P012,Phone Charger,Electronics,Brand2,West,Online,Consumer,2,17.99,0.0,35.98,14.0,21.98,Cash on Delivery
+ORD00715,2025-12-02,C0026,P002,Mechanical Keyboard,Accessories,Brand2,North,Marketplace,Small Business,5,79.99,0.05,379.95,210.0,169.95,UPI
+ORD01103,2025-12-02,C0064,P010,Headphones,Electronics,Brand5,West,Online,Corporate,3,74.99,0.0,224.97,111.0,113.97,Net Banking
+ORD00804,2025-12-02,C0375,P011,Monitor Arm,Office,Brand1,North,Retail Store,Corporate,1,84.99,0.15,72.24,39.0,33.24,Cash on Delivery
+ORD01081,2025-12-02,C0368,P005,Notebook Set,Stationery,Brand5,East,Retail Store,Consumer,1,9.99,0.1,8.99,3.5,5.49,Cash on Delivery
+ORD01006,2025-12-03,C0054,P002,Mechanical Keyboard,Accessories,Brand2,North,Marketplace,Corporate,5,79.99,0.15,339.96,210.0,129.96,Card
+ORD00530,2025-12-03,C0287,P005,Notebook Set,Stationery,Brand5,Central,Retail Store,Consumer,5,9.99,0.1,44.96,17.5,27.46,Cash on Delivery
+ORD00061,2025-12-03,C0015,P004,Laptop Stand,Office,Brand4,West,Retail Store,Corporate,2,44.99,0.1,80.98,42.0,38.98,UPI
+ORD00733,2025-12-03,C0400,P012,Phone Charger,Electronics,Brand2,North,Retail Store,Small Business,1,17.99,0.0,17.99,7.0,10.99,Net Banking
+ORD00452,2025-12-04,C0194,P008,Backpack,Lifestyle,Brand3,North,Retail Store,Consumer,1,59.99,0.0,59.99,28.0,31.99,Card
+ORD00527,2025-12-04,C0268,P008,Backpack,Lifestyle,Brand3,East,Online,Small Business,1,59.99,0.1,53.99,28.0,25.99,Cash on Delivery
+ORD00586,2025-12-04,C0171,P008,Backpack,Lifestyle,Brand3,South,Online,Consumer,2,59.99,0.05,113.98,56.0,57.98,Net Banking
+ORD01262,2025-12-04,C0144,P006,Desk Lamp,Office,Brand1,Central,Marketplace,Corporate,1,34.99,0.0,34.99,16.0,18.99,Cash on Delivery
+ORD00577,2025-12-04,C0061,P006,Desk Lamp,Office,Brand1,South,Online,Consumer,4,34.99,0.0,139.96,64.0,75.96,Card
+ORD00264,2025-12-04,C0234,P008,Backpack,Lifestyle,Brand3,South,Online,Corporate,1,59.99,0.1,53.99,28.0,25.99,Net Banking
+ORD01067,2025-12-04,C0174,P010,Headphones,Electronics,Brand5,Central,Marketplace,Consumer,3,74.99,0.0,224.97,111.0,113.97,Cash on Delivery
+ORD00438,2025-12-05,C0248,P007,Water Bottle,Lifestyle,Brand2,West,Marketplace,Corporate,1,19.99,0.0,19.99,8.0,11.99,UPI
+ORD00024,2025-12-05,C0326,P002,Mechanical Keyboard,Accessories,Brand2,South,Marketplace,Small Business,1,79.99,0.0,79.99,42.0,37.99,UPI
+ORD01182,2025-12-05,C0201,P002,Mechanical Keyboard,Accessories,Brand2,East,Online,Consumer,1,79.99,0.1,71.99,42.0,29.99,Card
+ORD00499,2025-12-05,C0322,P004,Laptop Stand,Office,Brand4,East,Online,Consumer,1,44.99,0.15,38.24,21.0,17.24,Card
+ORD00862,2025-12-05,C0261,P010,Headphones,Electronics,Brand5,West,Marketplace,Consumer,3,74.99,0.0,224.97,111.0,113.97,Card
+ORD00421,2025-12-05,C0097,P005,Notebook Set,Stationery,Brand5,Central,Retail Store,Consumer,1,9.99,0.1,8.99,3.5,5.49,Card
+ORD01143,2025-12-06,C0284,P003,USB-C Hub,Accessories,Brand3,Central,Retail Store,Consumer,2,49.99,0.0,99.98,48.0,51.98,Net Banking
+ORD00722,2025-12-06,C0029,P002,Mechanical Keyboard,Accessories,Brand2,East,Retail Store,Small Business,1,79.99,0.05,75.99,42.0,33.99,Cash on Delivery
+ORD00693,2025-12-06,C0233,P004,Laptop Stand,Office,Brand4,North,Retail Store,Small Business,1,44.99,0.0,44.99,21.0,23.99,Net Banking
+ORD00491,2025-12-07,C0097,P007,Water Bottle,Lifestyle,Brand2,West,Marketplace,Small Business,1,19.99,0.0,19.99,8.0,11.99,Cash on Delivery
+ORD01273,2025-12-07,C0294,P003,USB-C Hub,Accessories,Brand3,North,Online,Consumer,3,49.99,0.0,149.97,72.0,77.97,Cash on Delivery
+ORD00470,2025-12-07,C0263,P002,Mechanical Keyboard,Accessories,Brand2,North,Marketplace,Corporate,1,79.99,0.1,71.99,42.0,29.99,Net Banking
+ORD00764,2025-12-08,C0101,P007,Water Bottle,Lifestyle,Brand2,West,Retail Store,Corporate,3,19.99,0.0,59.97,24.0,35.97,Net Banking
+ORD00409,2025-12-08,C0323,P001,Wireless Mouse,Accessories,Brand1,South,Marketplace,Small Business,2,34.99,0.15,59.48,37.0,22.48,Card
+ORD00382,2025-12-08,C0059,P004,Laptop Stand,Office,Brand4,West,Online,Corporate,3,44.99,0.0,134.97,63.0,71.97,UPI
+ORD00754,2025-12-08,C0158,P007,Water Bottle,Lifestyle,Brand2,Central,Online,Small Business,10,19.99,0.0,199.9,80.0,119.9,UPI
+ORD00680,2025-12-08,C0299,P006,Desk Lamp,Office,Brand1,South,Online,Small Business,4,34.99,0.1,125.96,64.0,61.96,Net Banking
+ORD01443,2025-12-08,C0327,P010,Headphones,Electronics,Brand5,Central,Online,Consumer,4,74.99,0.05,284.96,148.0,136.96,UPI
+ORD00348,2025-12-08,C0177,P007,Water Bottle,Lifestyle,Brand2,South,Retail Store,Consumer,1,19.99,0.15,16.99,8.0,8.99,UPI
+ORD00286,2025-12-09,C0256,P003,USB-C Hub,Accessories,Brand3,West,Marketplace,Consumer,2,49.99,0.0,99.98,48.0,51.98,Net Banking
+ORD00319,2025-12-09,C0288,P002,Mechanical Keyboard,Accessories,Brand2,Central,Marketplace,Corporate,1,79.99,0.05,75.99,42.0,33.99,Cash on Delivery
+ORD00181,2025-12-09,C0157,P012,Phone Charger,Electronics,Brand2,South,Online,Consumer,10,17.99,0.0,179.9,70.0,109.9,Cash on Delivery
+ORD01447,2025-12-09,C0060,P008,Backpack,Lifestyle,Brand3,East,Online,Corporate,4,59.99,0.15,203.97,112.0,91.97,Net Banking
+ORD00936,2025-12-10,C0336,P007,Water Bottle,Lifestyle,Brand2,East,Marketplace,Corporate,1,19.99,0.1,17.99,8.0,9.99,Net Banking
+ORD01109,2025-12-10,C0184,P007,Water Bottle,Lifestyle,Brand2,North,Online,Corporate,1,19.99,0.1,17.99,8.0,9.99,UPI
+ORD00081,2025-12-10,C0004,P004,Laptop Stand,Office,Brand4,Central,Online,Small Business,2,44.99,0.2,71.98,42.0,29.98,UPI
+ORD00694,2025-12-12,C0179,P003,USB-C Hub,Accessories,Brand3,West,Marketplace,Corporate,2,49.99,0.0,99.98,48.0,51.98,Net Banking
+ORD00926,2025-12-12,C0212,P007,Water Bottle,Lifestyle,Brand2,Central,Marketplace,Corporate,1,19.99,0.0,19.99,8.0,11.99,UPI
+ORD00383,2025-12-12,C0216,P003,USB-C Hub,Accessories,Brand3,Central,Online,Corporate,1,49.99,0.0,49.99,24.0,25.99,UPI
+ORD00949,2025-12-12,C0258,P010,Headphones,Electronics,Brand5,South,Marketplace,Corporate,2,74.99,0.1,134.98,74.0,60.98,Cash on Delivery
+ORD00763,2025-12-13,C0346,P001,Wireless Mouse,Accessories,Brand1,West,Retail Store,Corporate,1,34.99,0.1,31.49,18.5,12.99,UPI
+ORD01421,2025-12-13,C0170,P004,Laptop Stand,Office,Brand4,North,Marketplace,Consumer,2,44.99,0.15,76.48,42.0,34.48,Cash on Delivery
+ORD00965,2025-12-13,C0110,P006,Desk Lamp,Office,Brand1,South,Marketplace,Consumer,2,34.99,0.0,69.98,32.0,37.98,Net Banking
+ORD00640,2025-12-13,C0068,P005,Notebook Set,Stationery,Brand5,West,Marketplace,Consumer,3,9.99,0.0,29.97,10.5,19.47,Card
+ORD00571,2025-12-13,C0295,P003,USB-C Hub,Accessories,Brand3,West,Marketplace,Corporate,4,49.99,0.0,199.96,96.0,103.96,Cash on Delivery
+ORD00776,2025-12-14,C0076,P006,Desk Lamp,Office,Brand1,East,Online,Small Business,5,34.99,0.0,174.95,80.0,94.95,Cash on Delivery
+ORD01295,2025-12-14,C0218,P001,Wireless Mouse,Accessories,Brand1,South,Online,Corporate,8,34.99,0.1,251.93,148.0,103.93,UPI
+ORD00340,2025-12-14,C0057,P007,Water Bottle,Lifestyle,Brand2,North,Retail Store,Small Business,1,19.99,0.15,16.99,8.0,8.99,UPI
+ORD00671,2025-12-14,C0346,P001,Wireless Mouse,Accessories,Brand1,South,Retail Store,Corporate,1,34.99,0.05,33.24,18.5,14.74,Cash on Delivery
+ORD01269,2025-12-14,C0359,P006,Desk Lamp,Office,Brand1,North,Retail Store,Small Business,2,34.99,0.0,69.98,32.0,37.98,Net Banking
+ORD01440,2025-12-15,C0360,P003,USB-C Hub,Accessories,Brand3,East,Marketplace,Small Business,4,49.99,0.2,159.97,96.0,63.97,UPI
+ORD00293,2025-12-15,C0209,P005,Notebook Set,Stationery,Brand5,South,Marketplace,Small Business,1,9.99,0.05,9.49,3.5,5.99,UPI
+ORD00448,2025-12-15,C0283,P012,Phone Charger,Electronics,Brand2,East,Marketplace,Corporate,10,17.99,0.2,143.92,70.0,73.92,Cash on Delivery
+ORD01083,2025-12-16,C0112,P004,Laptop Stand,Office,Brand4,North,Online,Corporate,3,44.99,0.15,114.72,63.0,51.72,UPI
+ORD00274,2025-12-16,C0158,P005,Notebook Set,Stationery,Brand5,West,Online,Consumer,5,9.99,0.0,49.95,17.5,32.45,Net Banking
+ORD01054,2025-12-16,C0336,P003,USB-C Hub,Accessories,Brand3,North,Online,Small Business,2,49.99,0.1,89.98,48.0,41.98,Card
+ORD00684,2025-12-16,C0146,P008,Backpack,Lifestyle,Brand3,South,Marketplace,Corporate,4,59.99,0.0,239.96,112.0,127.96,Card
+ORD00751,2025-12-17,C0230,P007,Water Bottle,Lifestyle,Brand2,West,Online,Small Business,2,19.99,0.0,39.98,16.0,23.98,Cash on Delivery
+ORD00451,2025-12-17,C0373,P011,Monitor Arm,Office,Brand1,North,Retail Store,Corporate,2,84.99,0.0,169.98,78.0,91.98,Cash on Delivery
+ORD00195,2025-12-17,C0017,P002,Mechanical Keyboard,Accessories,Brand2,North,Marketplace,Corporate,1,79.99,0.0,79.99,42.0,37.99,Card
+ORD01448,2025-12-17,C0288,P006,Desk Lamp,Office,Brand1,South,Online,Small Business,3,34.99,0.0,104.97,48.0,56.97,Card
+ORD00649,2025-12-17,C0116,P011,Monitor Arm,Office,Brand1,North,Marketplace,Small Business,2,84.99,0.0,169.98,78.0,91.98,UPI
+ORD01223,2025-12-17,C0036,P002,Mechanical Keyboard,Accessories,Brand2,Central,Retail Store,Small Business,3,79.99,0.1,215.97,126.0,89.97,Card
+ORD01376,2025-12-17,C0270,P007,Water Bottle,Lifestyle,Brand2,North,Online,Consumer,2,19.99,0.0,39.98,16.0,23.98,UPI
+ORD00683,2025-12-17,C0035,P008,Backpack,Lifestyle,Brand3,Central,Marketplace,Consumer,2,59.99,0.0,119.98,56.0,63.98,Net Banking
+ORD00515,2025-12-17,C0125,P008,Backpack,Lifestyle,Brand3,South,Marketplace,Small Business,1,59.99,0.05,56.99,28.0,28.99,Card
+ORD01377,2025-12-18,C0158,P008,Backpack,Lifestyle,Brand3,South,Online,Small Business,2,59.99,0.0,119.98,56.0,63.98,UPI
+ORD00853,2025-12-18,C0133,P009,HD Webcam,Electronics,Brand4,West,Marketplace,Small Business,2,64.99,0.1,116.98,62.0,54.98,UPI
+ORD01243,2025-12-18,C0286,P007,Water Bottle,Lifestyle,Brand2,East,Retail Store,Corporate,1,19.99,0.05,18.99,8.0,10.99,UPI
+ORD00337,2025-12-18,C0212,P012,Phone Charger,Electronics,Brand2,South,Marketplace,Corporate,4,17.99,0.1,64.76,28.0,36.76,Cash on Delivery
+ORD00503,2025-12-18,C0191,P005,Notebook Set,Stationery,Brand5,South,Retail Store,Consumer,1,9.99,0.2,7.99,3.5,4.49,UPI
+ORD00999,2025-12-18,C0187,P001,Wireless Mouse,Accessories,Brand1,Central,Marketplace,Small Business,3,34.99,0.2,83.98,55.5,28.48,Card
+ORD01210,2025-12-18,C0284,P011,Monitor Arm,Office,Brand1,South,Retail Store,Corporate,2,84.99,0.05,161.48,78.0,83.48,UPI
+ORD00200,2025-12-18,C0397,P012,Phone Charger,Electronics,Brand2,East,Online,Small Business,1,17.99,0.0,17.99,7.0,10.99,Net Banking
+ORD01369,2025-12-18,C0068,P011,Monitor Arm,Office,Brand1,North,Retail Store,Small Business,4,84.99,0.1,305.96,156.0,149.96,Cash on Delivery
+ORD00466,2025-12-19,C0323,P009,HD Webcam,Electronics,Brand4,East,Marketplace,Small Business,1,64.99,0.0,64.99,31.0,33.99,Cash on Delivery
+ORD00609,2025-12-19,C0185,P004,Laptop Stand,Office,Brand4,East,Retail Store,Small Business,2,44.99,0.15,76.48,42.0,34.48,Net Banking
+ORD00797,2025-12-20,C0343,P003,USB-C Hub,Accessories,Brand3,Central,Online,Small Business,2,49.99,0.0,99.98,48.0,51.98,Net Banking
+ORD00208,2025-12-20,C0288,P011,Monitor Arm,Office,Brand1,Central,Marketplace,Consumer,2,84.99,0.0,169.98,78.0,91.98,Cash on Delivery
+ORD00417,2025-12-20,C0146,P004,Laptop Stand,Office,Brand4,East,Marketplace,Small Business,4,44.99,0.0,179.96,84.0,95.96,Net Banking
+ORD00861,2025-12-20,C0330,P008,Backpack,Lifestyle,Brand3,North,Retail Store,Small Business,1,59.99,0.2,47.99,28.0,19.99,Card
+ORD00064,2025-12-20,C0062,P012,Phone Charger,Electronics,Brand2,West,Online,Corporate,1,17.99,0.15,15.29,7.0,8.29,Net Banking
+ORD00355,2025-12-20,C0361,P002,Mechanical Keyboard,Accessories,Brand2,North,Online,Consumer,8,79.99,0.05,607.92,336.0,271.92,UPI
+ORD01226,2025-12-20,C0003,P008,Backpack,Lifestyle,Brand3,Central,Marketplace,Small Business,3,59.99,0.0,179.97,84.0,95.97,UPI
+ORD00404,2025-12-21,C0247,P003,USB-C Hub,Accessories,Brand3,North,Marketplace,Corporate,1,49.99,0.0,49.99,24.0,25.99,Card
+ORD01233,2025-12-21,C0062,P012,Phone Charger,Electronics,Brand2,South,Online,Consumer,8,17.99,0.2,115.14,56.0,59.14,UPI
+ORD00959,2025-12-21,C0204,P006,Desk Lamp,Office,Brand1,West,Retail Store,Small Business,1,34.99,0.1,31.49,16.0,15.49,Net Banking
+ORD00046,2025-12-21,C0141,P008,Backpack,Lifestyle,Brand3,North,Marketplace,Consumer,3,59.99,0.05,170.97,84.0,86.97,Card
+ORD00947,2025-12-22,C0008,P010,Headphones,Electronics,Brand5,North,Marketplace,Consumer,2,74.99,0.0,149.98,74.0,75.98,Card
+ORD00325,2025-12-22,C0059,P010,Headphones,Electronics,Brand5,West,Retail Store,Corporate,1,74.99,0.15,63.74,37.0,26.74,Cash on Delivery
+ORD00441,2025-12-22,C0033,P002,Mechanical Keyboard,Accessories,Brand2,Central,Marketplace,Small Business,2,79.99,0.1,143.98,84.0,59.98,Net Banking
+ORD01250,2025-12-23,C0160,P012,Phone Charger,Electronics,Brand2,East,Marketplace,Consumer,1,17.99,0.2,14.39,7.0,7.39,UPI
+ORD01475,2025-12-23,C0027,P001,Wireless Mouse,Accessories,Brand1,East,Online,Small Business,4,34.99,0.0,139.96,74.0,65.96,Card
+ORD00012,2025-12-23,C0110,P003,USB-C Hub,Accessories,Brand3,West,Online,Corporate,1,49.99,0.05,47.49,24.0,23.49,UPI
+ORD01381,2025-12-24,C0292,P001,Wireless Mouse,Accessories,Brand1,East,Online,Consumer,2,34.99,0.1,62.98,37.0,25.98,Card
+ORD00594,2025-12-24,C0215,P003,USB-C Hub,Accessories,Brand3,South,Marketplace,Consumer,2,49.99,0.2,79.98,48.0,31.98,Cash on Delivery
+ORD00914,2025-12-24,C0172,P008,Backpack,Lifestyle,Brand3,East,Marketplace,Corporate,3,59.99,0.0,179.97,84.0,95.97,UPI
+ORD00894,2025-12-24,C0059,P003,USB-C Hub,Accessories,Brand3,South,Online,Consumer,2,49.99,0.05,94.98,48.0,46.98,UPI
+ORD00851,2025-12-24,C0102,P007,Water Bottle,Lifestyle,Brand2,Central,Marketplace,Small Business,1,19.99,0.1,17.99,8.0,9.99,Card
+ORD01198,2025-12-25,C0171,P006,Desk Lamp,Office,Brand1,East,Retail Store,Consumer,1,34.99,0.1,31.49,16.0,15.49,Net Banking
+ORD00141,2025-12-25,C0240,P009,HD Webcam,Electronics,Brand4,Central,Retail Store,Corporate,1,64.99,0.1,58.49,31.0,27.49,Card
+ORD01246,2025-12-26,C0229,P005,Notebook Set,Stationery,Brand5,South,Online,Corporate,1,9.99,0.0,9.99,3.5,6.49,Net Banking
+ORD00555,2025-12-26,C0097,P009,HD Webcam,Electronics,Brand4,North,Marketplace,Consumer,1,64.99,0.0,64.99,31.0,33.99,Cash on Delivery
+ORD01457,2025-12-26,C0308,P002,Mechanical Keyboard,Accessories,Brand2,Central,Online,Small Business,5,79.99,0.1,359.95,210.0,149.95,Card
+ORD01228,2025-12-26,C0392,P001,Wireless Mouse,Accessories,Brand1,East,Online,Consumer,1,34.99,0.05,33.24,18.5,14.74,Net Banking
+ORD01203,2025-12-26,C0095,P003,USB-C Hub,Accessories,Brand3,West,Retail Store,Small Business,2,49.99,0.1,89.98,48.0,41.98,UPI
+ORD01393,2025-12-26,C0335,P005,Notebook Set,Stationery,Brand5,West,Online,Small Business,3,9.99,0.0,29.97,10.5,19.47,UPI
+ORD00772,2025-12-27,C0249,P004,Laptop Stand,Office,Brand4,North,Online,Corporate,3,44.99,0.0,134.97,63.0,71.97,Cash on Delivery
+ORD00347,2025-12-28,C0202,P005,Notebook Set,Stationery,Brand5,South,Online,Small Business,1,9.99,0.0,9.99,3.5,6.49,Cash on Delivery
+ORD01088,2025-12-28,C0251,P004,Laptop Stand,Office,Brand4,South,Retail Store,Consumer,1,44.99,0.0,44.99,21.0,23.99,Cash on Delivery
+ORD01082,2025-12-28,C0348,P006,Desk Lamp,Office,Brand1,South,Online,Small Business,2,34.99,0.05,66.48,32.0,34.48,Net Banking
+ORD00265,2025-12-28,C0067,P007,Water Bottle,Lifestyle,Brand2,Central,Retail Store,Small Business,1,19.99,0.05,18.99,8.0,10.99,Card
+ORD00145,2025-12-29,C0111,P002,Mechanical Keyboard,Accessories,Brand2,West,Online,Consumer,4,79.99,0.0,319.96,168.0,151.96,Net Banking
+ORD00356,2025-12-29,C0157,P011,Monitor Arm,Office,Brand1,Central,Marketplace,Consumer,1,84.99,0.0,84.99,39.0,45.99,Card
+ORD00691,2025-12-30,C0358,P005,Notebook Set,Stationery,Brand5,South,Marketplace,Consumer,1,9.99,0.15,8.49,3.5,4.99,Card
+ORD00511,2025-12-30,C0197,P006,Desk Lamp,Office,Brand1,West,Retail Store,Small Business,3,34.99,0.1,94.47,48.0,46.47,Card
+ORD01117,2025-12-30,C0041,P012,Phone Charger,Electronics,Brand2,South,Online,Corporate,1,17.99,0.0,17.99,7.0,10.99,Card
+ORD01056,2025-12-30,C0386,P002,Mechanical Keyboard,Accessories,Brand2,North,Marketplace,Consumer,3,79.99,0.0,239.97,126.0,113.97,Card
+ORD00810,2025-12-30,C0249,P007,Water Bottle,Lifestyle,Brand2,West,Marketplace,Consumer,2,19.99,0.0,39.98,16.0,23.98,UPI
+ORD01422,2025-12-30,C0154,P010,Headphones,Electronics,Brand5,North,Online,Corporate,3,74.99,0.05,213.72,111.0,102.72,Cash on Delivery
+ORD00161,2025-12-30,C0295,P008,Backpack,Lifestyle,Brand3,East,Online,Consumer,2,59.99,0.05,113.98,56.0,57.98,Net Banking
+ORD00401,2025-12-31,C0179,P007,Water Bottle,Lifestyle,Brand2,South,Marketplace,Corporate,8,19.99,0.0,159.92,64.0,95.92,Card
+ORD01336,2025-12-31,C0340,P007,Water Bottle,Lifestyle,Brand2,North,Retail Store,Corporate,3,19.99,0.05,56.97,24.0,32.97,Net Banking
+ORD00820,2025-12-31,C0347,P010,Headphones,Electronics,Brand5,East,Marketplace,Consumer,1,74.99,0.05,71.24,37.0,34.24,Net Banking
+ORD01169,2025-12-31,C0114,P001,Wireless Mouse,Accessories,Brand1,East,Marketplace,Consumer,4,34.99,0.15,118.97,74.0,44.97,Cash on Delivery
+ORD01346,2025-12-31,C0120,P006,Desk Lamp,Office,Brand1,Central,Marketplace,Consumer,1,34.99,0.1,31.49,16.0,15.49,UPI
