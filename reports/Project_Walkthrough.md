@@ -8,7 +8,7 @@ A retailer needs a clear view of revenue, profitability, customer purchasing and
 2. Calculate core KPIs and group sales by month, category, region, channel, segment and product.
 3. Generate simple, transparent rule-based business insights.
 4. Use SQL queries to reproduce key business questions.
-5. Present the results in Power BI.
+5. Next step (not done yet): present the results in Power BI.
 
 ## Portfolio presentation
 Explain the business question, dataset fields, cleaning/validation checks, KPIs, charts, top findings, limitations and recommendations. Use the values from your own `outputs/` files.
